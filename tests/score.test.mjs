@@ -37,3 +37,10 @@ test('onsite outside India is penalised', () => {
   assert.equal(r.fit, 'elsewhere');
   assert.ok(r.score < s('Staff Technical Writer', 'Pune, India').score - 20);
 });
+
+test('engineering roles with DevEx in the title are dropped, docs engineers kept', () => {
+  assert.equal(s('Staff Software Engineer, Developer Experience', 'Bengaluru'), null);
+  assert.equal(s('Engineering Manager, APIs and DevEx', 'Remote'), null);
+  assert.ok(s('Documentation Engineer', 'Pune')?.score > 40);
+  assert.ok(s('Developer Advocate', 'Bengaluru'));
+});

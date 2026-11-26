@@ -1,55 +1,164 @@
 {
   "name": "Aman Talwar",
-  "headline": "Manager, Content Design · Content Operations · Technical Communication · Developer Experience",
+  "headline": "Manager, Content Design \u00b7 Content Operations \u00b7 Technical Communication \u00b7 Developer Experience",
   "summary": "20+ years in documentation, 10+ years managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Content operations, governance, API/developer docs, DITA, and AI/MCP-powered documentation tooling.",
   "homeCity": "Hyderabad",
   "maxAgeDays": 120,
   "minScore": 35,
-
   "titleRules": [
-    { "weight": 58, "label": "Docs/content leadership", "pattern": "\\b(head|director|vp|vice president)\\b.*\\b(documentation|docs|technical (writing|content|communication|publications)|content design|content strategy|content operations|developer (content|education|documentation)|information (development|experience))\\b" },
-    { "weight": 56, "label": "Docs/content manager", "pattern": "\\bmanager\\b.*\\b(documentation|docs|technical (writing|writers?|publications|content|communications?|documentation)|content design|content operations|content strategy|information (development|experience)|developer (content|documentation|docs))\\b|\\b(documentation|docs|technical writing|technical publications|technical content|content design|content operations|information development|tech pubs) (manager|management|lead|leader)\\b" },
-    { "weight": 46, "label": "Staff/principal/lead writer", "pattern": "\\b(staff|principal|lead|distinguished)\\b.*\\b(technical writer|content designer|documentation|information developer|api writer|technical author|technical content)" },
-    { "weight": 44, "label": "Content operations / strategy", "pattern": "\\b(content ?ops|content operations|docs ?ops|documentation (engineer|architect|strategist|program manager)|content (strategist|architect)|knowledge (manager|management lead|architect))\\b" },
-    { "weight": 42, "label": "Developer experience", "pattern": "\\b(developer experience|devex|dx (lead|manager)|developer (documentation|docs|education)|api documentation)\\b" },
-    { "weight": 34, "label": "Senior technical writing", "pattern": "\\b(senior|sr\\.?)\\b.*\\b(technical writer|content designer|information developer|api writer|technical author|documentation)" },
-    { "weight": 24, "label": "Technical writing", "pattern": "\\b(technical (writer|author|communicator|content)|information developer|documentation specialist|api writer|programmer writer|content designer|ux writer|docs engineer)\\b" },
-    { "weight": 16, "label": "Developer relations", "pattern": "\\b(developer advocate|developer relations|devrel)\\b" }
+    {
+      "weight": 58,
+      "label": "Docs/content leadership",
+      "pattern": "\\b(head|director|vp|vice president)\\b.*\\b(documentation|docs|technical (writing|content|communication|publications)|content design|content strategy|content operations|developer (content|education|documentation)|information (development|experience))\\b"
+    },
+    {
+      "weight": 56,
+      "label": "Docs/content manager",
+      "pattern": "\\bmanager\\b.*\\b(documentation|docs|technical (writing|writers?|publications|content|communications?|documentation)|content design|content operations|content strategy|information (development|experience)|developer (content|documentation|docs))\\b|\\b(documentation|docs|technical writing|technical publications|technical content|content design|content operations|information development|tech pubs) (manager|management|lead|leader)\\b"
+    },
+    {
+      "weight": 46,
+      "label": "Staff/principal/lead writer",
+      "pattern": "\\b(staff|principal|lead|distinguished)\\b.*\\b(technical writer|content designer|documentation|information developer|api writer|technical author|technical content)"
+    },
+    {
+      "weight": 44,
+      "label": "Content operations / strategy",
+      "pattern": "\\b(content ?ops|content operations|docs ?ops|documentation (engineer|architect|strategist|program manager)|content (strategist|architect)|knowledge (manager|management lead|architect))\\b"
+    },
+    {
+      "weight": 42,
+      "label": "Developer experience",
+      "pattern": "\\b(developer experience|devex|dx (lead|manager)|developer (documentation|docs|education)|api documentation)\\b"
+    },
+    {
+      "weight": 34,
+      "label": "Senior technical writing",
+      "pattern": "\\b(senior|sr\\.?)\\b.*\\b(technical writer|content designer|information developer|api writer|technical author|documentation)"
+    },
+    {
+      "weight": 24,
+      "label": "Technical writing",
+      "pattern": "\\b(technical (writer|author|communicator|content)|information developer|documentation specialist|api writer|programmer writer|content designer|ux writer|docs engineer)\\b"
+    },
+    {
+      "weight": 16,
+      "label": "Developer relations",
+      "pattern": "\\b(developer advocate|developer relations|devrel)\\b"
+    }
   ],
-
   "titleExclude": "\\b(intern|internship|trainee|fresher|apprentice|content moderat\\w*|medical|clinical|grant writer|proposal writer|regulatory writer|social media|copywriter|seo|video editor|scientific writer|legal|paralegal|content reviewer|data annotat\\w*|recruit\\w*)\\b",
-
   "titlePenalties": [
-    { "weight": -18, "label": "Junior/associate level", "pattern": "\\b(junior|jr\\.?|associate|entry[- ]level|graduate)\\b" },
-    { "weight": -12, "label": "Marketing content", "pattern": "\\b(marketing|brand|social|campaign|editorial|journalist|content writer|content creator|blog)\\b" },
-    { "weight": -8, "label": "Contract/temporary", "pattern": "\\b(contract|contractor|temporary|temp|freelance|part[- ]time)\\b" }
+    {
+      "weight": -18,
+      "label": "Junior/associate level",
+      "pattern": "\\b(junior|jr\\.?|associate|entry[- ]level|graduate)\\b"
+    },
+    {
+      "weight": -12,
+      "label": "Marketing content",
+      "pattern": "\\b(marketing|brand|social|campaign|editorial|journalist|content writer|content creator|blog)\\b"
+    },
+    {
+      "weight": -8,
+      "label": "Contract/temporary",
+      "pattern": "\\b(contract|contractor|temporary|temp|freelance|part[- ]time)\\b"
+    }
   ],
-
-  "seniority": { "weight": 8, "pattern": "\\b(senior manager|director|head|principal|staff|lead|manager|vp)\\b" },
-
+  "seniority": {
+    "weight": 8,
+    "pattern": "\\b(senior manager|director|head|principal|staff|lead|manager|vp)\\b"
+  },
   "keywords": [
-    { "weight": 5, "label": "MCP / agentic AI", "pattern": "\\b(mcp|model context protocol|agentic|ai agents?)\\b" },
-    { "weight": 4, "label": "GenAI / LLM", "pattern": "\\b(llm|large language model|generative ai|genai|gen ai|ai-assisted|ai assisted|claude|copilot|prompt)\\b" },
-    { "weight": 4, "label": "Content operations", "pattern": "\\b(content operations|content ops|docops|docs ?ops)\\b" },
-    { "weight": 4, "label": "People management", "pattern": "\\b(people manag\\w*|direct reports|manage a team|lead a team|team of \\d+|hire and develop|hiring|mentor\\w*)\\b" },
-    { "weight": 4, "label": "Developer experience", "pattern": "\\b(developer experience|developer portal|dev portal|devex)\\b" },
-    { "weight": 3, "label": "API / SDK docs", "pattern": "\\b(api|apis|sdk|openapi|swagger|rest)\\b" },
-    { "weight": 3, "label": "Governance / standards", "pattern": "\\b(governance|style guide|standards|raci|quality framework)\\b" },
-    { "weight": 3, "label": "Content strategy", "pattern": "\\b(content strategy|information architecture|content design system)\\b" },
-    { "weight": 3, "label": "Docs-as-code", "pattern": "\\b(docs[- ]as[- ]code|static site generator|sphinx|docusaurus|mkdocs|doxygen)\\b" },
-    { "weight": 3, "label": "Structured authoring", "pattern": "\\b(dita|xml|ccms|oxygen|framemaker|tridion|ixiasoft)\\b" },
-    { "weight": 2, "label": "Automation", "pattern": "\\b(automation|automate|python|scripting)\\b" },
-    { "weight": 2, "label": "Change management", "pattern": "\\b(change management|stakeholder|cross-functional|executive)\\b" },
-    { "weight": 1, "label": "Atlassian / GitHub", "pattern": "\\b(jira|confluence|github|gitlab|markdown)\\b" }
+    {
+      "weight": 5,
+      "label": "MCP / agentic AI",
+      "pattern": "\\b(mcp|model context protocol|agentic|ai agents?)\\b"
+    },
+    {
+      "weight": 4,
+      "label": "GenAI / LLM",
+      "pattern": "\\b(llm|large language model|generative ai|genai|gen ai|ai-assisted|ai assisted|claude|copilot|prompt)\\b"
+    },
+    {
+      "weight": 4,
+      "label": "Content operations",
+      "pattern": "\\b(content operations|content ops|docops|docs ?ops)\\b"
+    },
+    {
+      "weight": 4,
+      "label": "People management",
+      "pattern": "\\b(people manag\\w*|direct reports|manage a team|lead a team|team of \\d+|hire and develop|hiring|mentor\\w*)\\b"
+    },
+    {
+      "weight": 4,
+      "label": "Developer experience",
+      "pattern": "\\b(developer experience|developer portal|dev portal|devex)\\b"
+    },
+    {
+      "weight": 3,
+      "label": "API / SDK docs",
+      "pattern": "\\b(api|apis|sdk|openapi|swagger|rest)\\b"
+    },
+    {
+      "weight": 3,
+      "label": "Governance / standards",
+      "pattern": "\\b(governance|style guide|standards|raci|quality framework)\\b"
+    },
+    {
+      "weight": 3,
+      "label": "Content strategy",
+      "pattern": "\\b(content strategy|information architecture|content design system)\\b"
+    },
+    {
+      "weight": 3,
+      "label": "Docs-as-code",
+      "pattern": "\\b(docs[- ]as[- ]code|static site generator|sphinx|docusaurus|mkdocs|doxygen)\\b"
+    },
+    {
+      "weight": 3,
+      "label": "Structured authoring",
+      "pattern": "\\b(dita|xml|ccms|oxygen|framemaker|tridion|ixiasoft)\\b"
+    },
+    {
+      "weight": 2,
+      "label": "Automation",
+      "pattern": "\\b(automation|automate|python|scripting)\\b"
+    },
+    {
+      "weight": 2,
+      "label": "Change management",
+      "pattern": "\\b(change management|stakeholder|cross-functional|executive)\\b"
+    },
+    {
+      "weight": 1,
+      "label": "Atlassian / GitHub",
+      "pattern": "\\b(jira|confluence|github|gitlab|markdown)\\b"
+    }
   ],
   "keywordCap": 25,
-
   "locations": {
     "preferred": [
-      { "weight": 16, "label": "Hyderabad", "pattern": "\\b(hyderabad|secunderabad|telangana)\\b" },
-      { "weight": 11, "label": "Pune", "pattern": "\\bpune\\b" },
-      { "weight": 11, "label": "Bengaluru", "pattern": "\\b(bengaluru|bangalore)\\b" },
-      { "weight": 8, "label": "India", "pattern": "\\b(india|noida|gurgaon|gurugram|chennai|mumbai|delhi|ncr|kolkata|ahmedabad|kochi|trivandrum|coimbatore|mohali|chandigarh|jaipur|indore)\\b" }
+      {
+        "weight": 16,
+        "label": "Hyderabad",
+        "pattern": "\\b(hyderabad|secunderabad|telangana)\\b"
+      },
+      {
+        "weight": 11,
+        "label": "Pune",
+        "pattern": "\\bpune\\b"
+      },
+      {
+        "weight": 11,
+        "label": "Bengaluru",
+        "pattern": "\\b(bengaluru|bangalore)\\b"
+      },
+      {
+        "weight": 8,
+        "label": "India",
+        "pattern": "\\b(india|noida|gurgaon|gurugram|chennai|mumbai|delhi|ncr|kolkata|ahmedabad|kochi|trivandrum|coimbatore|mohali|chandigarh|jaipur|indore)\\b"
+      }
     ],
     "remoteOpen": "\\b(worldwide|anywhere|global|globally|apac|asia|asia[- ]pacific|emea and apac|india|any location|international)\\b",
     "remotePattern": "\\b(remote|work from home|wfh|distributed|anywhere)\\b",
@@ -57,7 +166,6 @@
     "remoteRestrictedWeight": -15,
     "elsewhereWeight": -25
   },
-
   "searchQueries": [
     "technical writer",
     "documentation manager",
@@ -67,5 +175,7 @@
     "content operations",
     "developer documentation",
     "information developer"
-  ]
+  ],
+  "engineeringExclude": "\\b(software engineer|engineering manager|engineer|devops|sre|site reliability|product manager|program manager|data scientist|software developer|solutions? architect|product designer)\\b",
+  "docsWords": "\\b(doc|docs|documentation|writer|writing|content|publications?|information|knowledge|editor)\\b"
 }

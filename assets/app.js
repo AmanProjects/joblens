@@ -200,13 +200,13 @@ function renderSources() {
   const s = data.stats || {};
   const ok = data.sources.filter((r) => r.ok);
   const bad = data.sources.filter((r) => !r.ok);
-  const row = (r) => `<tr><td>${esc(r.source)}</td><td class="${r.ok ? 'ok' : 'err'}">${r.ok ? 'OK' : esc(r.error)}</td><td class="n">${r.found}</td><td class="n">${(r.ms / 1000).toFixed(1)}s</td></tr>`;
+  const row = (r) => `<tr><td>${esc(r.source)}</td><td class="${r.ok ? 'ok' : 'err'}">${r.ok ? 'OK' : esc(r.error)}</td><td class="n">${r.scanned ?? ''}</td><td class="n">${r.found}</td><td class="n">${(r.ms / 1000).toFixed(1)}s</td></tr>`;
   $('#sources').innerHTML = `
     <p class="hint">The scan runs every 6 hours on GitHub Actions. It checked <b>${s.sourcesTried ?? 0}</b> sources (${s.sourcesOk ?? 0} responded),
     found <b>${s.rawMatches ?? 0}</b> postings with relevant titles, and kept <b>${s.kept ?? 0}</b> after scoring for fit, location and age.
     Edit <code>config/sources.json</code> to add companies and <code>config/profile.json</code> to tune scoring.</p>
     ${data.profile ? `<p class="hint"><b>Scoring profile:</b> ${esc(data.profile.summary)}</p>` : ''}
-    <div class="table-wrap"><table><thead><tr><th>Source</th><th>Status</th><th>Relevant</th><th>Time</th></tr></thead>
+    <div class="table-wrap"><table><thead><tr><th>Source</th><th>Status</th><th>Scanned</th><th>Relevant</th><th>Time</th></tr></thead>
     <tbody>${ok.map(row).join('')}${bad.map(row).join('')}</tbody></table></div>`;
 }
 

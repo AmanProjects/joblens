@@ -16,10 +16,34 @@ const profile = JSON.parse(await readFile(new URL('config/profile.json', ROOT), 
 const sources = JSON.parse(await readFile(new URL('config/sources.json', ROOT), 'utf8'));
 const cp = compileProfile(profile);
 const QUERIES = profile.searchQueries;
+const WORKDAY_QUERIES = ['technical writer', 'documentation', 'content design', 'technical publications'];
+const WORKDAY_GAP_MS = 1200;
+const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
+
+// Each source counts how many postings it looked at, so the Sources tab can
+// tell "responded but nothing relevant" apart from "returned nothing at all".
+import { AsyncLocalStorage } from 'node:async_hooks';
+const counter = new AsyncLocalStorage();
+const scanned = (arr) => { const c = counter.getStore(); if (c && Array.isArray(arr)) c.n += arr.length; };
 
 // ---------- helpers ----------
 
-async function http(url, { method = 'GET', body, headers = {}, type = 'json' } = {}) {
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Retries rate limits (429) and transient 5xx with backoff, honouring Retry-After.
+async function http(url, opts = {}) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await httpOnce(url, opts);
+    } catch (e) {
+      const retryable = e.status === 429 || e.status >= 500 || e.name === 'AbortError';
+      if (!retryable || attempt >= 3) throw e;
+      await sleep(Math.max(e.retryAfter || 0, 2500 * 2 ** attempt) + Math.random() * 1000);
+    }
+  }
+}
+
+async function httpOnce(url, { method = 'GET', body, headers = {}, type = 'json' } = {}) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
   try {
@@ -29,7 +53,12 @@ async function http(url, { method = 'GET', body, headers = {}, type = 'json' } =
       headers: { 'User-Agent': UA, Accept: 'application/json', ...(body ? { 'Content-Type': 'application/json' } : {}), ...headers },
       body: body ? JSON.stringify(body) : undefined,
     });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (!res.ok) {
+      const err = new Error(`HTTP ${res.status}`);
+      err.status = res.status;
+      err.retryAfter = Number(res.headers.get('retry-after')) * 1000 || 0;
+      throw err;
+    }
     return type === 'json' ? await res.json() : await res.text();
   } finally {
     clearTimeout(t);
@@ -79,6 +108,7 @@ const adapters = {
   async greenhouse(token) {
     const data = await http(`https://boards-api.greenhouse.io/v1/boards/${token}/jobs?content=true`);
     const company = data.meta?.name || token;
+    scanned(data.jobs);
     return (data.jobs || []).filter((j) => titleLooksRelevant(cp, j.title)).map((j) => ({
       id: `gh-${token}-${j.id}`,
       title: j.title,
@@ -92,6 +122,7 @@ const adapters = {
 
   async lever(slug) {
     const data = await http(`https://api.lever.co/v0/postings/${slug}?mode=json`);
+    scanned(data);
     return (Array.isArray(data) ? data : []).filter((j) => titleLooksRelevant(cp, j.text)).map((j) => ({
       id: `lv-${slug}-${j.id}`,
       title: j.text,
@@ -106,6 +137,7 @@ const adapters = {
 
   async ashby(org) {
     const data = await http(`https://api.ashbyhq.com/posting-api/job-board/${org}`);
+    scanned(data.jobs);
     return (data.jobs || []).filter((j) => j.isListed !== false && titleLooksRelevant(cp, j.title)).map((j) => ({
       id: `ab-${org}-${j.id}`,
       title: j.title,
@@ -122,6 +154,7 @@ const adapters = {
     const seen = new Map();
     for (const q of ['writer', 'documentation', 'content']) {
       const data = await http(`https://api.smartrecruiters.com/v1/companies/${encodeURIComponent(co)}/postings?q=${encodeURIComponent(q)}&limit=100`);
+      scanned(data.content);
       for (const j of data.content || []) if (titleLooksRelevant(cp, j.name)) seen.set(j.id, j);
     }
     return [...seen.values()].map((j) => ({
@@ -139,17 +172,21 @@ const adapters = {
   async workday(w) {
     const api = `https://${w.host}/wday/cxs/${w.tenant}/${w.site}`;
     const web = w.webBase || `https://${w.host}/en-US/${w.site}`;
+    const headers = { Origin: `https://${w.host}`, Referer: `${web}`, 'User-Agent': BROWSER_UA, 'Accept-Language': 'en-US,en;q=0.9' };
     const seen = new Map();
-    for (const q of QUERIES) {
-      const data = await http(`${api}/jobs`, { method: 'POST', body: { appliedFacets: {}, limit: 20, offset: 0, searchText: q } });
+    for (const q of WORKDAY_QUERIES) {
+      const data = await http(`${api}/jobs`, { method: 'POST', headers, body: { appliedFacets: {}, limit: 20, offset: 0, searchText: q } });
+      scanned(data.jobPostings);
+      await sleep(WORKDAY_GAP_MS);
       for (const j of data.jobPostings || []) if (j.externalPath && titleLooksRelevant(cp, j.title)) seen.set(j.externalPath, j);
     }
     const jobs = [...seen.values()];
     // Pull descriptions (one extra call each) so keyword and location scoring has something to read.
-    return pool(jobs, 4, async (j) => {
+    return pool(jobs, 1, async (j) => {
       let description = '', location = j.locationsText || '', remote = /remote/i.test(j.remoteType || '');
       try {
-        const d = await http(`${api}${j.externalPath}`);
+        await sleep(WORKDAY_GAP_MS);
+        const d = await http(`${api}${j.externalPath}`, { headers });
         const info = d.jobPostingInfo || {};
         description = plain(info.jobDescription);
         location = [info.location, ...(info.additionalLocations || [])].filter(Boolean).join('; ') || location;
@@ -173,6 +210,7 @@ const adapters = {
     const seen = new Map();
     for (const q of ['technical writer', 'documentation', 'content design', 'developer experience']) {
       const data = await http(`https://remotive.com/api/remote-jobs?search=${encodeURIComponent(q)}&limit=100`);
+      scanned(data.jobs);
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.id, j);
     }
     return [...seen.values()].map((j) => ({
@@ -186,6 +224,7 @@ const adapters = {
     const seen = new Map();
     for (const tag of ['technical writer', 'documentation', 'content design']) {
       const data = await http(`https://jobicy.com/api/v2/remote-jobs?count=50&tag=${encodeURIComponent(tag)}`);
+      scanned(data.jobs);
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.jobTitle)) seen.set(j.id, j);
     }
     return [...seen.values()].map((j) => ({
@@ -197,6 +236,7 @@ const adapters = {
 
   async remoteok() {
     const data = await http('https://remoteok.com/api');
+    scanned(data);
     return (Array.isArray(data) ? data : []).filter((j) => j.id && titleLooksRelevant(cp, j.position)).map((j) => ({
       id: `ro-${j.id}`, title: j.position, company: j.company,
       location: `Remote${j.location ? ` (${j.location})` : ''}`, url: j.url, postedAt: toISO(j.date),
@@ -208,6 +248,7 @@ const adapters = {
     const seen = new Map();
     for (const q of ['technical writer', 'documentation', 'content design']) {
       const data = await http(`https://himalayas.app/jobs/api/search?q=${encodeURIComponent(q)}`);
+      scanned(data.jobs);
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.guid || j.applicationLink, j);
     }
     return [...seen.values()].map((j) => {
@@ -225,7 +266,8 @@ const adapters = {
   async amazon() {
     const seen = new Map();
     for (const q of QUERIES.slice(0, 5)) {
-      const data = await http(`https://www.amazon.jobs/en/search.json?base_query=${encodeURIComponent(q)}&loc_query=India&country=IND&result_limit=100&sort=recent`);
+      const data = await http(`https://www.amazon.jobs/en/search.json?base_query=${encodeURIComponent(q)}&normalized_country_code%5B%5D=IND&result_limit=100&sort=recent`, { headers: { 'User-Agent': BROWSER_UA } });
+      scanned(data.jobs);
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.id_icims || j.id, j);
     }
     return [...seen.values()].map((j) => ({
@@ -238,7 +280,8 @@ const adapters = {
   async microsoft() {
     const seen = new Map();
     for (const q of QUERIES.slice(0, 5)) {
-      const data = await http(`https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=${encodeURIComponent(q)}&location=India&start=0&sort_by=timestamp`);
+      const data = await http(`https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=${encodeURIComponent(q)}&location=India&start=0&sort_by=timestamp`, { headers: { 'User-Agent': BROWSER_UA } });
+      scanned(data.data?.positions);
       for (const j of data.data?.positions || []) if (titleLooksRelevant(cp, j.name)) seen.set(j.id, j);
     }
     return [...seen.values()].map((j) => ({
@@ -254,6 +297,7 @@ const adapters = {
     for (const q of QUERIES.slice(0, 4)) {
       const finder = `findReqs;siteNumber=CX_45001,keyword="${q}",limit=50,sortBy=POSTING_DATES_DESC`;
       const data = await http(`https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=${encodeURIComponent(finder)}`);
+      scanned(data.items?.[0]?.requisitionList);
       for (const j of data.items?.[0]?.requisitionList || []) if (titleLooksRelevant(cp, j.Title)) seen.set(j.Id, j);
     }
     return [...seen.values()].map((j) => ({
@@ -286,16 +330,22 @@ const prevById = new Map((previous.jobs || []).map((j) => [j.id, j]));
 const started = Date.now();
 const report = [];
 const raw = [];
-await pool(selected, 8, async (t) => {
+async function runTask(t) {
   const t0 = Date.now();
+  const c = { n: 0 };
   try {
-    const jobs = await adapters[t.kind](t.key);
+    const jobs = await counter.run(c, () => adapters[t.kind](t.key));
     raw.push(...jobs.map((j) => ({ ...j, source: t.label })));
-    report.push({ source: t.label, ok: true, found: jobs.length, ms: Date.now() - t0 });
+    report.push({ source: t.label, ok: true, scanned: c.n, found: jobs.length, ms: Date.now() - t0 });
   } catch (e) {
-    report.push({ source: t.label, ok: false, found: 0, error: String(e.cause?.code || e.message || e).slice(0, 120), ms: Date.now() - t0 });
+    report.push({ source: t.label, ok: false, scanned: c.n, found: 0, error: String(e.cause?.code || e.message || e).slice(0, 120), ms: Date.now() - t0 });
   }
-});
+}
+// Workday rate-limits hard, so those tenants go one at a time (two lanes).
+await Promise.all([
+  pool(selected.filter((t) => t.kind !== 'workday'), 8, runTask),
+  pool(selected.filter((t) => t.kind === 'workday'), 2, runTask),
+]);
 
 const now = new Date();
 const cutoff = now.getTime() - profile.maxAgeDays * DAY;
@@ -362,6 +412,6 @@ if (only.length) {
 
 const failed = report.filter((r) => !r.ok);
 console.log(`Sources OK ${output.stats.sourcesOk}/${report.length}; raw title matches ${raw.length}; kept ${jobs.length} (dropped ${JSON.stringify(dropped)}) in ${(output.durationMs / 1000).toFixed(1)}s`);
-for (const r of report.filter((r) => r.ok && r.found)) console.log(`  ✓ ${r.source}: ${r.found}`);
+for (const r of report.filter((r) => r.ok)) console.log(`  ✓ ${r.source}: ${r.found} relevant of ${r.scanned} scanned`);
 if (failed.length) console.log(`Failed: ${failed.map((r) => `${r.source} (${r.error})`).join(', ')}`);
 for (const j of jobs.slice(0, 25)) console.log(`  ${String(j.score).padStart(3)} ${j.tier.padEnd(9)} ${j.title} — ${j.company} — ${j.locationLabel}`);

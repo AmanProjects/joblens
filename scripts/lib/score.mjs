@@ -11,6 +11,8 @@ export function compileProfile(profile) {
     titleRules: profile.titleRules.map(rule),
     titlePenalties: profile.titlePenalties.map(rule),
     titleExcludeRe: rx(profile.titleExclude),
+    engineeringRe: profile.engineeringExclude ? rx(profile.engineeringExclude) : null,
+    docsWordsRe: rx(profile.docsWords || 'doc'),
     seniorityRe: rx(profile.seniority.pattern),
     keywords: profile.keywords.map(rule),
     loc: {
@@ -22,10 +24,17 @@ export function compileProfile(profile) {
   };
 }
 
+// Engineering/product roles (e.g. "Staff Software Engineer, DevEx") are out
+// unless the title is also about docs or content ("Docs Engineer" stays).
+function excluded(cp, title) {
+  if (cp.titleExcludeRe.test(title)) return true;
+  return !!cp.engineeringRe && cp.engineeringRe.test(title) && !cp.docsWordsRe.test(title);
+}
+
 // Cheap pre-filter so we only pull descriptions for promising titles.
 export function titleLooksRelevant(cp, title) {
   if (!title) return false;
-  if (cp.titleExcludeRe.test(title)) return false;
+  if (excluded(cp, title)) return false;
   return cp.titleRules.some((r) => r.re.test(title));
 }
 
@@ -54,7 +63,7 @@ export function classifyLocation(cp, location, { remote = false, text = '' } = {
 
 export function scoreJob(cp, job) {
   const title = job.title || '';
-  if (cp.titleExcludeRe.test(title)) return null;
+  if (excluded(cp, title)) return null;
 
   let titleHit = null;
   for (const r of cp.titleRules) {
