@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-26T07:16:42.050Z",
- "durationMs": 10506,
+ "generatedAt": "2026-11-26T07:23:31.158Z",
+ "durationMs": 315161,
  "profile": {
   "headline": "Manager, Content Design · Content Operations · Technical Communication · Developer Experience",
   "summary": "20+ years in documentation, 10+ years managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Content operations, governance, API/developer docs, DITA, and AI/MCP-powered documentation tooling.",
@@ -17,1063 +17,906 @@
   ]
  },
  "stats": {
-  "sourcesTried": 163,
+  "sourcesTried": 123,
   "sourcesOk": 94,
-  "rawMatches": 130,
-  "kept": 23,
+  "rawMatches": 101,
+  "kept": 13,
   "dropped": {
-   "score": 98,
-   "age": 5,
-   "dup": 4
+   "score": 85,
+   "age": 1,
+   "dup": 2
   }
  },
  "sources": [
   {
-   "source": "Ashby · glean",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 13
-  },
-  {
-   "source": "Ashby · mistral",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 93
-  },
-  {
-   "source": "Ashby · retool",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 14
-  },
-  {
-   "source": "Ashby · sourcegraph",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 89
-  },
-  {
-   "source": "Greenhouse · amplitude",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 51
-  },
-  {
-   "source": "Greenhouse · browserstack",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 37
-  },
-  {
-   "source": "Greenhouse · clickhouse",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 41
-  },
-  {
-   "source": "Greenhouse · cohesity",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 33
-  },
-  {
-   "source": "Greenhouse · confluent",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 50
-  },
-  {
-   "source": "Greenhouse · couchbase",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 34
-  },
-  {
-   "source": "Greenhouse · dbtlabsinc",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 37
-  },
-  {
-   "source": "Greenhouse · harness",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 40
-  },
-  {
-   "source": "Greenhouse · hashicorp",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 34
-  },
-  {
-   "source": "Greenhouse · hasura",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 37
-  },
-  {
-   "source": "Greenhouse · highspot",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 34
-  },
-  {
-   "source": "Greenhouse · instabase",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 43
-  },
-  {
-   "source": "Greenhouse · nutanix",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 35
-  },
-  {
-   "source": "Greenhouse · phonepe",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 43
-  },
-  {
-   "source": "Greenhouse · postman",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 74
-  },
-  {
-   "source": "Greenhouse · redis",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 39
-  },
-  {
-   "source": "Greenhouse · sprinklr",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 32
-  },
-  {
-   "source": "Greenhouse · tekion",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 44
-  },
-  {
-   "source": "Greenhouse · thoughtspot",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 91
-  },
-  {
-   "source": "Greenhouse · uipath",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 36
-  },
-  {
-   "source": "Lever · atlan",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 8
-  },
-  {
-   "source": "Lever · chargebee",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 7
-  },
-  {
-   "source": "Lever · clevertap",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 1917
-  },
-  {
-   "source": "Lever · gojek",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 9
-  },
-  {
-   "source": "Lever · jupiter",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 1980
-  },
-  {
-   "source": "Lever · kong",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 30
-  },
-  {
-   "source": "Lever · leadsquared",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 16
-  },
-  {
-   "source": "Lever · plaid",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 17
-  },
-  {
-   "source": "Lever · razorpay",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 165
-  },
-  {
-   "source": "Lever · sharechat",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 2814
-  },
-  {
-   "source": "Lever · swiggy",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 300
-  },
-  {
-   "source": "Lever · upstox",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 568
-  },
-  {
-   "source": "Lever · whatfix",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 9
-  },
-  {
-   "source": "Lever · zepto",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 404",
-   "ms": 890
-  },
-  {
-   "source": "SmartRecruiters · Western Digital",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 400",
-   "ms": 386
-  },
-  {
    "source": "Workday · Adobe",
    "ok": false,
+   "scanned": 20,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 47
+   "ms": 40457
   },
   {
    "source": "Workday · AMD",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 54
+   "ms": 19086
   },
   {
    "source": "Workday · Analog Devices",
    "ok": false,
+   "scanned": 40,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 55
+   "ms": 25708
   },
   {
    "source": "Workday · Arm",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 57
+   "ms": 20548
   },
   {
    "source": "Workday · Autodesk",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 53
+   "ms": 19712
   },
   {
    "source": "Workday · Blackbaud",
    "ok": false,
+   "scanned": 27,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 42
+   "ms": 24949
   },
   {
    "source": "Workday · Broadcom",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 46
+   "ms": 18981
   },
   {
    "source": "Workday · Cadence",
    "ok": false,
+   "scanned": 40,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 52
+   "ms": 41637
   },
   {
    "source": "Workday · Citi",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 115
+   "ms": 19746
   },
   {
    "source": "Workday · CrowdStrike",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 127
+   "ms": 19335
   },
   {
    "source": "Workday · Dell",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 43
+   "ms": 19153
   },
   {
    "source": "Workday · HP",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 62
+   "ms": 19630
   },
   {
    "source": "Workday · Intel",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 42
+   "ms": 18710
   },
   {
    "source": "Workday · Mastercard",
    "ok": false,
+   "scanned": 45,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 51
-  },
-  {
-   "source": "Workday · Microchip",
-   "ok": false,
-   "found": 0,
-   "error": "HTTP 422",
-   "ms": 131
+   "ms": 42903
   },
   {
    "source": "Workday · Micron",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 42
+   "ms": 19500
   },
   {
    "source": "Workday · Morgan Stanley",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 65
+   "ms": 18652
   },
   {
    "source": "Workday · NVIDIA",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 41
+   "ms": 19489
   },
   {
    "source": "Workday · NXP",
    "ok": false,
+   "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 648
+   "error": "HTTP 422",
+   "ms": 4020
   },
   {
    "source": "Workday · Palo Alto Networks",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 64
+   "ms": 18451
   },
   {
    "source": "Workday · PTC",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 44
+   "ms": 18535
   },
   {
    "source": "Workday · Qualcomm",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 109
+   "ms": 19532
   },
   {
    "source": "Workday · Red Hat",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 50
+   "ms": 19649
   },
   {
    "source": "Workday · Salesforce",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 71
+   "ms": 19538
   },
   {
    "source": "Workday · Siemens EDA",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 62
+   "ms": 18157
   },
   {
    "source": "Workday · Splunk / Cisco",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 63
+   "ms": 19403
   },
   {
    "source": "Workday · Synopsys",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 44
+   "ms": 18308
   },
   {
    "source": "Workday · Thomson Reuters",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 51
+   "ms": 19447
   },
   {
    "source": "Workday · Workday",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 46
+   "ms": 19197
   },
   {
    "source": "Workday · Zoom",
    "ok": false,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 134
+   "ms": 18465
   },
   {
    "source": "Himalayas",
    "ok": true,
+   "scanned": 60,
    "found": 38,
-   "ms": 1306
+   "ms": 145
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
+   "scanned": 392,
    "found": 11,
-   "ms": 654
-  },
-  {
-   "source": "Greenhouse · fivetran",
-   "ok": true,
-   "found": 6,
-   "ms": 159
-  },
-  {
-   "source": "Ashby · supabase",
-   "ok": true,
-   "found": 5,
-   "ms": 31
+   "ms": 1221
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
+   "scanned": 634,
    "found": 5,
-   "ms": 801
+   "ms": 1656
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
+   "scanned": 878,
    "found": 5,
-   "ms": 829
+   "ms": 1715
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
+   "scanned": 391,
    "found": 4,
-   "ms": 430
+   "ms": 804
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
-   "found": 4,
-   "ms": 263
-  },
-  {
-   "source": "Greenhouse · samsara",
-   "ok": true,
-   "found": 4,
-   "ms": 283
-  },
-  {
-   "source": "Ashby · cohere",
-   "ok": true,
+   "scanned": 141,
    "found": 3,
-   "ms": 45
-  },
-  {
-   "source": "Ashby · harvey",
-   "ok": true,
-   "found": 3,
-   "ms": 117
-  },
-  {
-   "source": "Greenhouse · canonical",
-   "ok": true,
-   "found": 3,
-   "ms": 155
-  },
-  {
-   "source": "Greenhouse · okta",
-   "ok": true,
-   "found": 3,
-   "ms": 466
+   "ms": 218
   },
   {
    "source": "Lever · palantir",
    "ok": true,
+   "scanned": 305,
    "found": 3,
-   "ms": 214
+   "ms": 754
   },
   {
    "source": "Oracle",
    "ok": true,
+   "scanned": 161,
    "found": 3,
-   "ms": 5058
+   "ms": 5235
+  },
+  {
+   "source": "Ashby · harvey",
+   "ok": true,
+   "scanned": 390,
+   "found": 2,
+   "ms": 199
   },
   {
    "source": "Ashby · linear",
    "ok": true,
+   "scanned": 30,
    "found": 2,
-   "ms": 38
+   "ms": 80
   },
   {
-   "source": "Ashby · modal",
+   "source": "Greenhouse · canonical",
    "ok": true,
+   "scanned": 318,
    "found": 2,
-   "ms": 21
+   "ms": 581
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
+   "scanned": 243,
    "found": 2,
-   "ms": 415
+   "ms": 825
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
+   "scanned": 422,
    "found": 2,
-   "ms": 511
+   "ms": 1001
+  },
+  {
+   "source": "Greenhouse · okta",
+   "ok": true,
+   "scanned": 362,
+   "found": 2,
+   "ms": 914
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
+   "scanned": 163,
    "found": 2,
-   "ms": 174
-  },
-  {
-   "source": "Greenhouse · smartsheet",
-   "ok": true,
-   "found": 2,
-   "ms": 73
-  },
-  {
-   "source": "Greenhouse · stripe",
-   "ok": true,
-   "found": 2,
-   "ms": 590
+   "ms": 289
   },
   {
    "source": "Jobicy",
    "ok": true,
+   "scanned": 2,
    "found": 2,
-   "ms": 711
+   "ms": 525
   },
   {
-   "source": "Ashby · anyscale",
+   "source": "Ashby · cohere",
    "ok": true,
+   "scanned": 122,
    "found": 1,
-   "ms": 24
+   "ms": 229
   },
   {
-   "source": "Ashby · elevenlabs",
+   "source": "Ashby · modal",
    "ok": true,
+   "scanned": 53,
    "found": 1,
-   "ms": 34
-  },
-  {
-   "source": "Ashby · openai",
-   "ok": true,
-   "found": 1,
-   "ms": 338
+   "ms": 116
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
+   "scanned": 150,
    "found": 1,
-   "ms": 88
+   "ms": 178
   },
   {
    "source": "Ashby · pinecone",
    "ok": true,
+   "scanned": 8,
    "found": 1,
-   "ms": 17
+   "ms": 47
   },
   {
-   "source": "Ashby · sentry",
+   "source": "Ashby · supabase",
    "ok": true,
-   "found": 1,
-   "ms": 81
-  },
-  {
-   "source": "Ashby · temporal",
-   "ok": true,
-   "found": 1,
-   "ms": 32
-  },
-  {
-   "source": "Greenhouse · chainguard",
-   "ok": true,
-   "found": 1,
-   "ms": 98
-  },
-  {
-   "source": "Greenhouse · cloudflare",
-   "ok": true,
-   "found": 1,
-   "ms": 903
-  },
-  {
-   "source": "Greenhouse · rubrik",
-   "ok": true,
-   "found": 1,
-   "ms": 243
-  },
-  {
-   "source": "Greenhouse · toast",
-   "ok": true,
-   "found": 1,
-   "ms": 187
-  },
-  {
-   "source": "Greenhouse · wizinc",
-   "ok": true,
+   "scanned": 82,
    "found": 1,
    "ms": 89
   },
   {
+   "source": "Ashby · temporal",
+   "ok": true,
+   "scanned": 90,
+   "found": 1,
+   "ms": 154
+  },
+  {
+   "source": "Greenhouse · fivetran",
+   "ok": true,
+   "scanned": 200,
+   "found": 1,
+   "ms": 420
+  },
+  {
+   "source": "Greenhouse · rubrik",
+   "ok": true,
+   "scanned": 218,
+   "found": 1,
+   "ms": 607
+  },
+  {
+   "source": "Greenhouse · smartsheet",
+   "ok": true,
+   "scanned": 77,
+   "found": 1,
+   "ms": 131
+  },
+  {
+   "source": "Greenhouse · stripe",
+   "ok": true,
+   "scanned": 772,
+   "found": 1,
+   "ms": 1117
+  },
+  {
+   "source": "Greenhouse · wizinc",
+   "ok": true,
+   "scanned": 100,
+   "found": 1,
+   "ms": 212
+  },
+  {
    "source": "Greenhouse · yugabyte",
    "ok": true,
+   "scanned": 19,
    "found": 1,
-   "ms": 59
+   "ms": 45
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
+   "scanned": 42,
    "found": 1,
-   "ms": 75
+   "ms": 551
   },
   {
    "source": "Amazon",
    "ok": true,
+   "scanned": 157,
    "found": 0,
-   "ms": 1370
+   "ms": 1866
+  },
+  {
+   "source": "Ashby · anyscale",
+   "ok": true,
+   "scanned": 24,
+   "found": 0,
+   "ms": 61
   },
   {
    "source": "Ashby · deel",
    "ok": true,
+   "scanned": 0,
    "found": 0,
-   "ms": 18
+   "ms": 30
+  },
+  {
+   "source": "Ashby · elevenlabs",
+   "ok": true,
+   "scanned": 112,
+   "found": 0,
+   "ms": 157
   },
   {
    "source": "Ashby · langchain",
    "ok": true,
+   "scanned": 101,
    "found": 0,
-   "ms": 33
+   "ms": 147
   },
   {
    "source": "Ashby · neon",
    "ok": true,
+   "scanned": 1,
    "found": 0,
-   "ms": 14
+   "ms": 36
   },
   {
    "source": "Ashby · notion",
    "ok": true,
+   "scanned": 174,
    "found": 0,
-   "ms": 84
+   "ms": 214
+  },
+  {
+   "source": "Ashby · openai",
+   "ok": true,
+   "scanned": 876,
+   "found": 0,
+   "ms": 869
   },
   {
    "source": "Ashby · posthog",
    "ok": true,
-   "found": 0,
-   "ms": 33
-  },
-  {
-   "source": "Ashby · ramp",
-   "ok": true,
-   "found": 0,
-   "ms": 85
-  },
-  {
-   "source": "Ashby · replit",
-   "ok": true,
-   "found": 0,
-   "ms": 25
-  },
-  {
-   "source": "Ashby · snyk",
-   "ok": true,
-   "found": 0,
-   "ms": 22
-  },
-  {
-   "source": "Ashby · vercel",
-   "ok": true,
-   "found": 0,
-   "ms": 14
-  },
-  {
-   "source": "Ashby · writer",
-   "ok": true,
-   "found": 0,
-   "ms": 23
-  },
-  {
-   "source": "Greenhouse · acquia",
-   "ok": true,
+   "scanned": 9,
    "found": 0,
    "ms": 42
   },
   {
+   "source": "Ashby · ramp",
+   "ok": true,
+   "scanned": 183,
+   "found": 0,
+   "ms": 255
+  },
+  {
+   "source": "Ashby · replit",
+   "ok": true,
+   "scanned": 38,
+   "found": 0,
+   "ms": 90
+  },
+  {
+   "source": "Ashby · sentry",
+   "ok": true,
+   "scanned": 40,
+   "found": 0,
+   "ms": 72
+  },
+  {
+   "source": "Ashby · snyk",
+   "ok": true,
+   "scanned": 35,
+   "found": 0,
+   "ms": 45
+  },
+  {
+   "source": "Ashby · vercel",
+   "ok": true,
+   "scanned": 0,
+   "found": 0,
+   "ms": 48
+  },
+  {
+   "source": "Ashby · writer",
+   "ok": true,
+   "scanned": 45,
+   "found": 0,
+   "ms": 79
+  },
+  {
+   "source": "Greenhouse · acquia",
+   "ok": true,
+   "scanned": 4,
+   "found": 0,
+   "ms": 51
+  },
+  {
    "source": "Greenhouse · airbnb",
    "ok": true,
+   "scanned": 199,
    "found": 0,
-   "ms": 270
+   "ms": 622
   },
   {
    "source": "Greenhouse · airtable",
    "ok": true,
+   "scanned": 7,
    "found": 0,
-   "ms": 43
+   "ms": 34
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
+   "scanned": 156,
    "found": 0,
-   "ms": 125
+   "ms": 441
   },
   {
    "source": "Greenhouse · brex",
    "ok": true,
+   "scanned": 266,
    "found": 0,
-   "ms": 124
+   "ms": 339
+  },
+  {
+   "source": "Greenhouse · chainguard",
+   "ok": true,
+   "scanned": 106,
+   "found": 0,
+   "ms": 129
+  },
+  {
+   "source": "Greenhouse · cloudflare",
+   "ok": true,
+   "scanned": 523,
+   "found": 0,
+   "ms": 1508
   },
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
+   "scanned": 257,
    "found": 0,
-   "ms": 306
+   "ms": 632
   },
   {
    "source": "Greenhouse · contentful",
    "ok": true,
+   "scanned": 49,
    "found": 0,
-   "ms": 62
+   "ms": 92
   },
   {
    "source": "Greenhouse · dropbox",
    "ok": true,
+   "scanned": 51,
    "found": 0,
-   "ms": 153
+   "ms": 144
   },
   {
    "source": "Greenhouse · druva",
    "ok": true,
+   "scanned": 24,
    "found": 0,
    "ms": 60
   },
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
+   "scanned": 138,
    "found": 0,
-   "ms": 140
+   "ms": 291
   },
   {
    "source": "Greenhouse · gusto",
    "ok": true,
+   "scanned": 86,
    "found": 0,
-   "ms": 111
+   "ms": 184
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
+   "scanned": 133,
    "found": 0,
-   "ms": 135
+   "ms": 357
   },
   {
    "source": "Greenhouse · lucidsoftware",
    "ok": true,
+   "scanned": 23,
    "found": 0,
-   "ms": 56
+   "ms": 95
   },
   {
    "source": "Greenhouse · mixpanel",
    "ok": true,
+   "scanned": 41,
    "found": 0,
-   "ms": 79
+   "ms": 84
   },
   {
    "source": "Greenhouse · netskope",
    "ok": true,
+   "scanned": 125,
    "found": 0,
-   "ms": 92
+   "ms": 161
   },
   {
    "source": "Greenhouse · newrelic",
    "ok": true,
+   "scanned": 42,
    "found": 0,
-   "ms": 67
+   "ms": 250
   },
   {
    "source": "Greenhouse · pagerduty",
    "ok": true,
+   "scanned": 49,
    "found": 0,
-   "ms": 92
+   "ms": 408
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
+   "scanned": 393,
    "found": 0,
-   "ms": 190
+   "ms": 475
+  },
+  {
+   "source": "Greenhouse · samsara",
+   "ok": true,
+   "scanned": 297,
+   "found": 0,
+   "ms": 557
   },
   {
    "source": "Greenhouse · sigmacomputing",
    "ok": true,
+   "scanned": 84,
    "found": 0,
-   "ms": 78
+   "ms": 212
   },
   {
    "source": "Greenhouse · sumologic",
    "ok": true,
+   "scanned": 27,
    "found": 0,
-   "ms": 68
+   "ms": 72
+  },
+  {
+   "source": "Greenhouse · toast",
+   "ok": true,
+   "scanned": 299,
+   "found": 0,
+   "ms": 402
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
+   "scanned": 110,
    "found": 0,
-   "ms": 171
+   "ms": 243
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
+   "scanned": 389,
    "found": 0,
-   "ms": 278
+   "ms": 667
   },
   {
    "source": "Lever · binance",
    "ok": true,
+   "scanned": 4,
    "found": 0,
-   "ms": 119
+   "ms": 161
   },
   {
    "source": "Lever · cred",
    "ok": true,
+   "scanned": 11,
    "found": 0,
-   "ms": 104
+   "ms": 440
   },
   {
    "source": "Lever · freshworks",
    "ok": true,
+   "scanned": 0,
    "found": 0,
-   "ms": 9
+   "ms": 4450
   },
   {
    "source": "Lever · kraken",
    "ok": true,
+   "scanned": 0,
    "found": 0,
-   "ms": 43
+   "ms": 183
   },
   {
    "source": "Lever · meesho",
    "ok": true,
+   "scanned": 49,
    "found": 0,
-   "ms": 82
+   "ms": 732
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
+   "scanned": 20,
    "found": 0,
-   "ms": 29
+   "ms": 243
   },
   {
    "source": "Lever · paytm",
    "ok": true,
+   "scanned": 193,
    "found": 0,
-   "ms": 157
+   "ms": 901
   },
   {
    "source": "Lever · spotify",
    "ok": true,
+   "scanned": 96,
    "found": 0,
-   "ms": 53
+   "ms": 1284
   },
   {
    "source": "Lever · zeta",
    "ok": true,
+   "scanned": 38,
    "found": 0,
-   "ms": 149
+   "ms": 644
   },
   {
    "source": "Microsoft",
    "ok": true,
+   "scanned": 46,
    "found": 0,
-   "ms": 1653
+   "ms": 1369
   },
   {
    "source": "Remoteok",
    "ok": true,
+   "scanned": 101,
    "found": 0,
-   "ms": 468
+   "ms": 555
   },
   {
    "source": "Remotive",
    "ok": true,
+   "scanned": 64,
    "found": 0,
-   "ms": 154
+   "ms": 193
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
+   "scanned": 201,
    "found": 0,
-   "ms": 1731
+   "ms": 1432
   },
   {
    "source": "SmartRecruiters · Canva",
    "ok": true,
+   "scanned": 19,
    "found": 0,
-   "ms": 2020
+   "ms": 1861
   },
   {
    "source": "SmartRecruiters · Equinix",
    "ok": true,
+   "scanned": 0,
    "found": 0,
-   "ms": 1233
+   "ms": 1069
   },
   {
    "source": "SmartRecruiters · Experian",
    "ok": true,
+   "scanned": 83,
    "found": 0,
-   "ms": 1300
+   "ms": 1275
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
+   "scanned": 34,
    "found": 0,
-   "ms": 1301
+   "ms": 1233
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
+   "scanned": 92,
    "found": 0,
-   "ms": 1381
+   "ms": 1248
   },
   {
    "source": "SmartRecruiters · PublicisSapient",
    "ok": true,
+   "scanned": 0,
    "found": 0,
-   "ms": 1323
+   "ms": 1058
   },
   {
    "source": "SmartRecruiters · ServiceNow",
    "ok": true,
+   "scanned": 169,
    "found": 0,
-   "ms": 1305
+   "ms": 1257
   },
   {
    "source": "SmartRecruiters · Sprinklr",
    "ok": true,
+   "scanned": 0,
    "found": 0,
-   "ms": 1268
+   "ms": 1087
   },
   {
    "source": "SmartRecruiters · Ubisoft2",
    "ok": true,
+   "scanned": 122,
    "found": 0,
-   "ms": 1354
+   "ms": 1223
   },
   {
    "source": "SmartRecruiters · Visa",
    "ok": true,
+   "scanned": 0,
    "found": 0,
-   "ms": 1198
+   "ms": 1122
   },
   {
    "source": "SmartRecruiters · Wipro",
    "ok": true,
+   "scanned": 0,
    "found": 0,
-   "ms": 1244
+   "ms": 1070
   }
  ],
  "jobs": [
@@ -1318,110 +1161,6 @@
    "snippet": "This posting will be open until October 31, 2026. Applications received after this date may not be considered. As the Lead Content Designer for Storefronts & Growth, you define and deliver content strategy for public, customer-facing experiences that drive awareness, consideration, conversion, and trust. Sitting at the intersection of product marketing, content strategy, UX writing, growth, and brand voice and tone, "
   },
   {
-   "id": "gh-samsara-8237131",
-   "title": "Staff Software Engineer, DevEx (CI/CD)",
-   "company": "Samsara",
-   "location": "Remote - US; Remote - CA",
-   "locationLabel": "Remote (US; Remote   CA)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://www.samsara.com/company/careers/roles/8237131?gh_jid=8237131",
-   "source": "Greenhouse · samsara",
-   "postedAt": "2026-10-01T12:12:52.000Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 54,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "GenAI / LLM",
-    "People management",
-    "Developer experience",
-    "Automation"
-   ],
-   "snippet": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more t"
-  },
-  {
-   "id": "gh-samsara-8109358",
-   "title": "Staff Software Engineer, DevEx",
-   "company": "Samsara",
-   "location": "Remote - Canada; Remote - AZ",
-   "locationLabel": "Remote (Canada; Remote   AZ)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
-   "source": "Greenhouse · samsara",
-   "postedAt": "2026-08-05T17:06:48.000Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 54,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "GenAI / LLM",
-    "People management",
-    "Developer experience",
-    "Automation"
-   ],
-   "snippet": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more t"
-  },
-  {
-   "id": "ab-cohere-5831a16f-745b-4d49-bc7a-a371b4686ab4",
-   "title": "Senior/Staff Software Engineer, Developer Experience",
-   "company": "Cohere",
-   "location": "London; New York; Ottawa; Toronto; Montreal",
-   "locationLabel": "Remote (London; New York; Ottawa; Toronto; Montreal)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/cohere/5831a16f-745b-4d49-bc7a-a371b4686ab4",
-   "source": "Ashby · cohere",
-   "postedAt": "2026-11-13T15:39:48.183Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 52,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "People management",
-    "Developer experience",
-    "API / SDK docs",
-    "Governance / standards",
-    "Automation",
-    "Atlassian / GitHub"
-   ],
-   "snippet": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that"
-  },
-  {
-   "id": "gh-toast-8256213",
-   "title": "Staff Software Engineer, Developer Experience",
-   "company": "Toast",
-   "location": "Remote, US; Remote - USA",
-   "locationLabel": "Remote (US; Remote   USA)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8256213",
-   "source": "Greenhouse · toast",
-   "postedAt": "2026-10-13T14:02:56.000Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 52,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "GenAI / LLM",
-    "People management",
-    "Developer experience"
-   ],
-   "snippet": "Location(s): US (remote), Boston (hybrid), New York (hybrid), San Francisco (hybrid) Bready* to make a change? Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Because our technology is purpose-built for restaurants, by restaurant people - and increasingly shaped by AI in both what"
-  },
-  {
    "id": "hm-ppcompaniesethosjobsstaffcontentdesigner",
    "title": "Staff Content Designer",
    "company": "Ethos",
@@ -1496,160 +1235,6 @@
     "Change management"
    ],
    "snippet": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an"
-  },
-  {
-   "id": "gh-fivetran-7894337003",
-   "title": "Staff Product Manager, AI & Developer Experience",
-   "company": "Fivetran",
-   "location": "Denver, Colorado, United States, AMER; Oakland, California, United States, AMER",
-   "locationLabel": "Denver, Colorado, United States, AMER; Oakland, California, United States, AMER",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=7894337003",
-   "source": "Greenhouse · fivetran",
-   "postedAt": "2026-08-18T20:03:46.000Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 49,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "GenAI / LLM",
-    "People management",
-    "Developer experience",
-    "API / SDK docs",
-    "Automation",
-    "Change management"
-   ],
-   "snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About the Role AI is changing how data prac"
-  },
-  {
-   "id": "ab-cohere-dca93d1a-9ab8-442b-aa76-950595e8b9c3",
-   "title": "Engineering Manager, Cohere APIs and DevEx",
-   "company": "Cohere",
-   "location": "Toronto; Ottawa; Montreal",
-   "locationLabel": "Remote (Toronto; Ottawa; Montreal)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/cohere/dca93d1a-9ab8-442b-aa76-950595e8b9c3",
-   "source": "Ashby · cohere",
-   "postedAt": "2026-10-23T20:27:07.216Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 46,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "People management",
-    "Developer experience",
-    "API / SDK docs"
-   ],
-   "snippet": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that"
-  },
-  {
-   "id": "gh-samsara-8237134",
-   "title": "Senior Software Engineer II, DevEx",
-   "company": "Samsara",
-   "location": "Remote - US; Remote - NYC",
-   "locationLabel": "Remote (US; Remote   NYC)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://www.samsara.com/company/careers/roles/8237134?gh_jid=8237134",
-   "source": "Greenhouse · samsara",
-   "postedAt": "2026-09-30T03:13:07.000Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 46,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "GenAI / LLM",
-    "People management",
-    "Developer experience",
-    "Automation"
-   ],
-   "snippet": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more t"
-  },
-  {
-   "id": "ab-anyscale-81c3c26a-71e3-4c4c-a88e-88c538a169be",
-   "title": "Software Engineer, ML Developer Experience",
-   "company": "Anyscale",
-   "location": "San Francisco",
-   "locationLabel": "Remote (San Francisco)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/anyscale/81c3c26a-71e3-4c4c-a88e-88c538a169be",
-   "source": "Ashby · anyscale",
-   "postedAt": "2026-08-26T22:16:41.798Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 46,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "GenAI / LLM",
-    "Developer experience",
-    "API / SDK docs",
-    "Governance / standards"
-   ],
-   "snippet": "About Anyscale:\n\n\n\nAt Anyscale https://www.anyscale.com/, we're on a mission to democratize distributed computing and make it accessible to software developers of all skill levels. We're commercializing Ray https://docs.ray.io/en/latest/, a popular open-source project that's creating an ecosystem of libraries for scalable machine learning. Companies like OpenAI https://thenewstack.io/how-ray-a-distributed-ai-framewor"
-  },
-  {
-   "id": "gh-smartsheet-8317967",
-   "title": "DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)",
-   "company": "Smartsheet",
-   "location": " -REMOTE, BULGARIA-; Bulgaria",
-   "locationLabel": "Remote (BULGARIA ; Bulgaria)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8317967",
-   "source": "Greenhouse · smartsheet",
-   "postedAt": "2026-10-23T13:46:38.000Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 42,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "Developer experience",
-    "API / SDK docs",
-    "Automation",
-    "Atlassian / GitHub"
-   ],
-   "snippet": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it"
-  },
-  {
-   "id": "ab-elevenlabs-d16a7ad6-ffbd-4655-8716-4872263f99ce",
-   "title": "Developer Experience Engineer",
-   "company": "Elevenlabs",
-   "location": "Remote; Europe; United States; New York; Switzerland; United Kingdom",
-   "locationLabel": "Remote (; Europe; United States; New York; Switzerland; United Kingdom)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce",
-   "source": "Ashby · elevenlabs",
-   "postedAt": "2026-08-23T21:43:47.787Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 39,
-   "tier": "fair",
-   "reasons": [
-    "Developer experience"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "Developer experience",
-    "API / SDK docs"
-   ],
-   "snippet": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ "
   },
   {
    "id": "ab-cohere-58c1bb1d-2a19-42af-84e2-e6d276591ef6",
