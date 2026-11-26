@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobLens</title>
+  <meta name="description" content="Personal job tracker: relevant documentation, content design and developer-experience leadership roles, refreshed automatically.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='13' cy='13' r='9' fill='none' stroke='%232f6fed' stroke-width='4'/%3E%3Cpath d='M20 20l8 8' stroke='%232f6fed' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="none" stroke="currentColor" stroke-width="4"/><path d="M20 20l8 8" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+        <div>
+          <h1>JobLens</h1>
+          <p class="sub" id="headline">Loading…</p>
+        </div>
+      </div>
+      <div class="updated" id="updated"></div>
+    </div>
+    <nav class="wrap tabs" role="tablist">
+      <button role="tab" data-tab="discover" aria-selected="true">Discover <span class="count" id="c-discover"></span></button>
+      <button role="tab" data-tab="pipeline" aria-selected="false">My pipeline <span class="count" id="c-pipeline"></span></button>
+      <button role="tab" data-tab="resume" aria-selected="false">Resume</button>
+      <button role="tab" data-tab="boards" aria-selected="false">Job boards</button>
+      <button role="tab" data-tab="sources" aria-selected="false">Sources</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- Discover -->
+    <section id="tab-discover" class="tab" role="tabpanel">
+      <div class="summary" id="summary"></div>
+      <div class="filters">
+        <input type="search" id="f-q" placeholder="Search title, company, skill…" aria-label="Search">
+        <select id="f-loc" aria-label="Location">
+          <option value="default">India, remote &amp; visa-sponsored</option>
+          <option value="india">India only</option>
+          <option value="hyd">Hyderabad only</option>
+          <option value="remote">Remote (open to India)</option>
+          <option value="visa">Global with visa sponsorship</option>
+          <option value="all">Everywhere</option>
+        </select>
+        <select id="f-domain" aria-label="Focus">
+          <option value="all">All focus areas</option>
+          <option value="ai">AI × TechComm</option>
+          <option value="learning">Learning &amp; Training</option>
+          <option value="semi">Semiconductors</option>
+        </select>
+        <select id="f-src" aria-label="Source">
+          <option value="all">All sources</option>
+          <option value="employer">Employer sites only</option>
+          <option value="alert">Job-board alerts only</option>
+        </select>
+        <select id="f-tier" aria-label="Match">
+          <option value="all">Any match</option>
+          <option value="good">Good or better</option>
+          <option value="excellent">Excellent only</option>
+        </select>
+        <select id="f-age" aria-label="Posted">
+          <option value="0">Any date</option>
+          <option value="7">Last 7 days</option>
+          <option value="14">Last 14 days</option>
+          <option value="30">Last 30 days</option>
+        </select>
+        <select id="f-sort" aria-label="Sort">
+          <option value="score">Best match</option>
+          <option value="date">Newest</option>
+          <option value="company">Company</option>
+        </select>
+        <label class="check"><input type="checkbox" id="f-new"> New only</label>
+        <label class="check"><input type="checkbox" id="f-hidden"> Show dismissed</label>
+        <button class="btn ghost" id="mark-seen" title="Clear the New badges">Mark all seen</button>
+      </div>
+      <div id="list" class="list" aria-live="polite"></div>
+    </section>
+
+    <!-- Pipeline -->
+    <section id="tab-pipeline" class="tab" role="tabpanel" hidden>
+      <div class="toolbar">
+        <button class="btn primary" id="add-job">+ Add a job</button>
+        <span class="spacer"></span>
+        <button class="btn ghost" id="export-json">Export backup</button>
+        <label class="btn ghost file">Import backup<input type="file" id="import-json" accept="application/json,.json"></label>
+        <button class="btn ghost" id="export-csv">Export CSV</button>
+      </div>
+      <p class="hint">Your pipeline is saved in this browser only. Export a backup now and then, and import it on another device.</p>
+      <div id="due"></div>
+      <div id="board" class="board"></div>
+    </section>
+
+    <!-- Resume -->
+    <section id="tab-resume" class="tab" role="tabpanel" hidden>
+      <div class="resume-layout">
+        <aside class="resume-side">
+          <h2>Tailor for</h2>
+          <label>Job<select id="r-job"></select></label>
+          <label id="r-jd-wrap">Job description<textarea id="r-jd" rows="7" placeholder="Paste the job description here, or pick a job above."></textarea></label>
+          <label>Angle<select id="r-track"></select></label>
+          <details class="r-box">
+            <summary>Contact details</summary>
+            <p class="hint">Stored only in this browser, never published.</p>
+            <label>Email<input id="r-email" type="email" autocomplete="email"></label>
+            <label>Phone<input id="r-phone" type="tel" autocomplete="tel"></label>
+          </details>
+          <div id="r-analysis"></div>
+          <details class="r-box" id="r-ai">
+            <summary>Polish with Claude (optional)</summary>
+            <p class="hint">Rewrites wording to fit the job using only facts from your resume. Uses your own Anthropic API key, sent from this browser straight to Anthropic. Each run costs a few cents.</p>
+            <label>Anthropic API key<input id="r-key" type="password" autocomplete="off" placeholder="sk-ant-…"></label>
+            <label class="check"><input type="checkbox" id="r-remember"> Remember key in this browser</label>
+            <button class="btn primary" id="r-polish">Polish with Claude</button>
+            <div id="r-notes"></div>
+          </details>
+        </aside>
+        <div class="resume-main">
+          <div class="toolbar">
+            <span class="hint" id="r-status">Click into the resume to edit any line.</span>
+            <span class="spacer"></span>
+            <button class="btn ghost" id="r-reset">Reset</button>
+            <button class="btn ghost" id="r-copy">Copy text</button>
+            <button class="btn ghost" id="r-word">Download Word</button>
+            <button class="btn primary" id="r-pdf">Save as PDF</button>
+          </div>
+          <article id="resume-doc" class="resume-doc" contenteditable="true" spellcheck="true"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boards -->
+    <section id="tab-boards" class="tab" role="tabpanel" hidden>
+      <p class="hint">Searches to run by hand. The official career sites at the top are employer-run, so they're verified sources. LinkedIn, Naukri and similar sites don't offer open APIs and aren't scanned automatically. These links run the right searches for you. Found something? Add it to your pipeline with <b>+ Add a job</b>.</p>
+      <div id="boards" class="boards"></div>
+    </section>
+
+    <!-- Sources -->
+    <section id="tab-sources" class="tab" role="tabpanel" hidden>
+      <div id="sources"></div>
+    </section>
+  </main>
+
+  <dialog id="dlg">
+    <form method="dialog" id="dlg-form">
+      <h2>Add a job</h2>
+      <label>Title<input name="title" required></label>
+      <label>Company<input name="company" required></label>
+      <label>Location<input name="location" placeholder="Hyderabad / Remote"></label>
+      <label>Link<input name="url" type="url" placeholder="https://"></label>
+      <label>Status<select name="status"></select></label>
+      <label>Notes<textarea name="notes" rows="3"></textarea></label>
+      <div class="dlg-actions">
+        <button class="btn ghost" value="cancel" formnovalidate>Cancel</button>
+        <button class="btn primary" value="ok">Add</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+{
+  "name": "Aman Talwar",
+  "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
+  "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
+  "homeCity": "Hyderabad",
+  "maxAgeDays": 120,
+  "minScore": 35,
+  "titleRules": [
+    {
+      "weight": 60,
+      "label": "AI content/knowledge title",
+      "pattern": "\\b(ai|a\\.i\\.|genai|gen ai|generative ai|llm|llms|agentic|conversational ai|ai[- ]powered|ai[- ]assisted)\\b.*\\b(content|documentation|docs|writer|writing|knowledge|technical communication|information|learning|instructional|enablement|training)\\b|\\b(content|documentation|docs|knowledge|learning|technical writing|information|instructional|enablement)\\b.*\\b(ai|a\\.i\\.|genai|gen ai|generative ai|llm|llms|agentic|conversational ai|ai[- ]powered|ai[- ]assisted|automation)\\b|\\b(knowledge engineer|conversation(al)? designer|prompt (engineer|designer|writer)|ai content|ai writer|ai enablement|ai adoption)\\b"
+    },
+    {
+      "weight": 58,
+      "label": "Docs/content leadership",
+      "pattern": "\\b(head|director|vp|vice president)\\b.*\\b(documentation|docs|technical (writing|writers?|content|communications?|publications|documentation)|content design|content strategy|content operations|information (development|experience)|knowledge (management|base)?|tech pubs)\\b"
+    },
+    {
+      "weight": 56,
+      "label": "Docs/content manager",
+      "pattern": "\\bmanager\\b.*\\b(documentation|docs|technical (writing|writers?|content|communications?|publications|documentation)|content design|content strategy|content operations|information (development|experience)|knowledge (management|base)?|tech pubs)\\b|\\b(documentation|docs|technical writing|technical publications|technical content|content design|content operations|information development|tech pubs) (manager|management|lead|leader)\\b"
+    },
+    {
+      "weight": 52,
+      "label": "Learning & training leadership",
+      "pattern": "\\b(head|director|vp|manager|lead|principal|senior manager)\\b.*\\b(learning|training|instructional design|curriculum|l&d|learning experience|learning (and|&) development|education|academy)\\b|\\b(learning|training|instructional design|curriculum|l&d|learning experience|learning (and|&) development|education|academy) (manager|lead|leader|head|director|architect|strategist|program manager)\\b"
+    },
+    {
+      "weight": 46,
+      "label": "Staff/principal/lead writer",
+      "pattern": "\\b(staff|principal|lead|distinguished)\\b.*\\b(technical writer|content designer|documentation|information developer|api writer|technical author|technical content|instructional designer)"
+    },
+    {
+      "weight": 40,
+      "label": "Enablement",
+      "pattern": "\\benablement\\b"
+    },
+    {
+      "weight": 44,
+      "label": "Content operations / strategy",
+      "pattern": "\\b(content ?ops|content operations|docs ?ops|documentation (engineer|architect|strategist|program manager)|content (strategist|architect|engineer)|knowledge (manager|architect)|information architect)\\b"
+    },
+    {
+      "weight": 36,
+      "label": "Learning content",
+      "pattern": "\\b(instructional designer|learning experience designer|learning (content|technologist|designer)|curriculum (developer|designer)|e-?learning (developer|designer)|technical trainer)\\b"
+    },
+    {
+      "weight": 34,
+      "label": "Senior technical writing",
+      "pattern": "\\b(senior|sr\\.?)\\b.*\\b(technical writer|content designer|information developer|api writer|technical author|documentation)"
+    },
+    {
+      "weight": 24,
+      "label": "Technical writing",
+      "pattern": "\\b(technical (writer|author|communicator|content)|information developer|documentation specialist|api writer|programmer writer|content designer|ux writer|docs engineer)\\b"
+    }
+  ],
+  "titleExclude": "\\b(intern|internship|trainee|fresher|apprentice|content moderat\\w*|medical|clinical|grant writer|proposal writer|regulatory writer|social media|copywriter|seo|video editor|scientific writer|legal|paralegal|content reviewer|data annotat\\w*|annotator|recruit\\w*|machine learning|deep learning|reinforcement learning|model training|training data|ai (trainer|tutor|evaluator|rater)|rater|tutor|teacher|faculty|professor|lecturer|school|developer experience|devex|developer advocate|developer relations|devrel|sales enablement|driver|physical|(revenue|gtm|go-to-market|sales|sourcing|pricing|field|partner|channel|seller|commercial|public sector|government) enablement|product marketing)\\b",
+  "titlePenalties": [
+    {
+      "weight": -18,
+      "label": "Junior/associate level",
+      "pattern": "\\b(junior|jr\\.?|associate|entry[- ]level|graduate)\\b"
+    },
+    {
+      "weight": -12,
+      "label": "Marketing content",
+      "pattern": "\\b(marketing|brand|social|campaign|editorial|journalist|content writer|content creator|blog)\\b"
+    },
+    {
+      "weight": -8,
+      "label": "Contract/temporary",
+      "pattern": "\\b(contract|contractor|temporary|temp|freelance|part[- ]time)\\b"
+    },
+    {
+      "weight": -10,
+      "label": "Sales/customer training",
+      "pattern": "\\b(sales|customer success|retail|store)\\b"
+    }
+  ],
+  "seniority": {
+    "weight": 8,
+    "pattern": "\\b(senior manager|director|head|principal|staff|lead|manager|vp)\\b"
+  },
+  "keywords": [
+    {
+      "weight": 8,
+      "label": "MCP / agentic AI",
+      "pattern": "\\b(mcp|model context protocol|agentic|ai agents?|agent workflows?)\\b"
+    },
+    {
+      "weight": 7,
+      "label": "GenAI / LLM",
+      "pattern": "\\b(llms?|large language models?|generative ai|genai|gen ai|ai-assisted|ai assisted|ai-powered|claude|copilot|chatgpt|gpt|prompt engineering|prompts?)\\b"
+    },
+    {
+      "weight": 5,
+      "label": "RAG / knowledge for AI",
+      "pattern": "\\b(rag|retrieval[- ]augmented|knowledge graph|content for ai|ai[- ]ready content|structured content|taxonomy|metadata)\\b"
+    },
+    {
+      "weight": 5,
+      "label": "AI evaluation / quality",
+      "pattern": "\\b(evals?|evaluation frameworks?|quality (model|framework)s?|ai governance|responsible ai|hallucinat\\w*)\\b"
+    },
+    {
+      "weight": 4,
+      "label": "Content operations",
+      "pattern": "\\b(content operations|content ops|docops|docs ?ops|content workflows?)\\b"
+    },
+    {
+      "weight": 4,
+      "label": "People management",
+      "pattern": "\\b(people manag\\w*|direct reports|manage a team|lead a team|team of \\d+|hire and develop|hiring|mentor\\w*)\\b"
+    },
+    {
+      "weight": 4,
+      "label": "Semiconductor / EDA",
+      "pattern": "\\b(semiconductors?|fpga|soc|socs|asic|eda|silicon|vlsi|chip|chips|embedded|firmware|microcontrollers?|processors?)\\b"
+    },
+    {
+      "weight": 4,
+      "label": "Learning & training",
+      "pattern": "\\b(instructional design|learning experience|e-?learning|lms|scorm|curriculum|training programs?|enablement|addie|articulate|learning and development|l&d)\\b"
+    },
+    {
+      "weight": 3,
+      "label": "Governance / standards",
+      "pattern": "\\b(governance|style guide|standards|raci)\\b"
+    },
+    {
+      "weight": 3,
+      "label": "Content strategy",
+      "pattern": "\\b(content strategy|information architecture|content design system)\\b"
+    },
+    {
+      "weight": 3,
+      "label": "Structured authoring",
+      "pattern": "\\b(dita|xml|ccms|oxygen|framemaker|tridion|ixiasoft|docs[- ]as[- ]code)\\b"
+    },
+    {
+      "weight": 2,
+      "label": "API / SDK docs",
+      "pattern": "\\b(api|apis|sdk|openapi|rest)\\b"
+    },
+    {
+      "weight": 2,
+      "label": "Automation",
+      "pattern": "\\b(automation|automate|python|scripting)\\b"
+    },
+    {
+      "weight": 2,
+      "label": "Change management",
+      "pattern": "\\b(change management|stakeholder|cross-functional|executive|transformation)\\b"
+    },
+    {
+      "weight": 1,
+      "label": "Atlassian / GitHub",
+      "pattern": "\\b(jira|confluence|github|gitlab|markdown)\\b"
+    }
+  ],
+  "keywordCap": 30,
+  "locations": {
+    "preferred": [
+      {
+        "weight": 16,
+        "label": "Hyderabad",
+        "pattern": "\\b(hyderabad|secunderabad|telangana)\\b"
+      },
+      {
+        "weight": 11,
+        "label": "Pune",
+        "pattern": "\\bpune\\b"
+      },
+      {
+        "weight": 11,
+        "label": "Bengaluru",
+        "pattern": "\\b(bengaluru|bangalore)\\b"
+      },
+      {
+        "weight": 8,
+        "label": "India",
+        "pattern": "\\b(india|noida|gurgaon|gurugram|chennai|mumbai|delhi|ncr|kolkata|ahmedabad|kochi|trivandrum|coimbatore|mohali|chandigarh|jaipur|indore)\\b"
+      }
+    ],
+    "remoteOpen": "\\b(worldwide|anywhere|global|globally|apac|asia|asia[- ]pacific|emea and apac|india|any location|international)\\b",
+    "remotePattern": "\\b(remote|work from home|wfh|distributed|anywhere)\\b",
+    "remoteIndiaWeight": 10,
+    "remoteRestrictedWeight": -15,
+    "elsewhereWeight": -25
+  },
+  "searchQueries": [
+    "technical writer",
+    "documentation manager",
+    "content design",
+    "technical writing manager",
+    "technical publications",
+    "content operations",
+    "AI content",
+    "instructional design",
+    "learning manager",
+    "knowledge management"
+  ],
+  "engineeringExclude": "\\b(software engineer|engineering manager|engineer|devops|sre|site reliability|product manager|program manager|project manager|data scientist|software developer|architect|product designer|researcher|marketing|account (executive|manager)|sales)\\b",
+  "docsWords": "\\b(doc|docs|documentation|writer|writing|content|publications?|information|knowledge|editor|prompt|instructional|curriculum|learning|training|education)\\b",
+  "domains": [
+    {
+      "id": "ai",
+      "label": "AI × TechComm",
+      "field": "text",
+      "minHits": 2,
+      "pattern": "\\b(llms?|large language models?|generative ai|genai|gen ai|mcp|model context protocol|agentic|ai agents?|ai-assisted|ai assisted|ai-powered|ai powered|prompt engineering|rag|retrieval[- ]augmented|copilot|claude|chatgpt|conversational ai|artificial intelligence|\\bai\\b)\\b",
+      "titleBoost": "\\b(ai|genai|llm|agentic|conversational|prompt|knowledge engineer)\\b"
+    },
+    {
+      "id": "learning",
+      "label": "Learning & Training",
+      "field": "title",
+      "pattern": "\\b(learning|training|instructional|enablement|curriculum|l&d|education|academy|trainer)\\b"
+    },
+    {
+      "id": "semi",
+      "label": "Semiconductors",
+      "field": "text",
+      "minHits": 2,
+      "pattern": "\\b(semiconductors?|fpga|soc|socs|asic|eda|silicon|vlsi|chip|chips|wafer|foundry|microcontrollers?|processors?|embedded|firmware)\\b",
+      "companies": "\\b(qualcomm|nvidia|intel|amd|micron|analog devices|nxp|microchip|marvell|broadcom|arm|synopsys|cadence|siemens eda|texas instruments|infineon|renesas|mediatek|lattice|silicon labs|onsemi|globalfoundries|applied materials|lam research|kla|keysight|western digital|sandisk|samsung semiconductor|tessolve|sankalp)\\b"
+    }
+  ],
+  "visa": {
+    "positive": "\\b(visa sponsorship (is |will be )?(available|provided|offered|possible)|(we|company) (will|can|is able to|are able to|do) (provide |offer )?sponsor\\w*|sponsorship (is )?(available|provided|offered)|offer(s|ing)? (visa )?sponsorship|visa (support|assistance|sponsorship) (is )?(available|provided|offered)|(provide|offer)s? visa (support|assistance)|h-?1b (sponsorship|transfer)|skilled worker (visa|sponsorship)|blue card|relocation (package|support|assistance)( and visa| including visa)?|relocation and visa|work permit (support|assistance))\\b",
+    "negative": "\\b((unable|not able|cannot|can ?not|can't|will not|won't|do not|does not|don't|are not able to) (to )?(provide |offer )?(visa )?sponsor\\w*|no (visa )?sponsorship|sponsorship (is )?not (available|provided|offered)|without (the need for )?(current or future )?(visa )?sponsorship|not eligible for (visa )?sponsorship|must (already )?(have|hold) (the )?(right|authori[sz]ation) to work|must be (legally )?authori[sz]ed to work)\\b",
+    "globalWeight": -4
+  }
+}

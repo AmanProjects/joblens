@@ -1,0 +1,415 @@
+{
+  "_comment": "Only employer-run sources are scanned: company applicant-tracking boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) and official careers APIs (Amazon, Microsoft, Oracle). Third-party aggregators are excluded so every posting links to the employer's own site. Wrong slugs fail quietly and show on the Sources tab.",
+  "greenhouse": [
+    "anthropic",
+    "databricks",
+    "stripe",
+    "cloudflare",
+    "mongodb",
+    "elastic",
+    "gitlab",
+    "okta",
+    "datadog",
+    "twilio",
+    "dropbox",
+    "airbnb",
+    "coinbase",
+    "figma",
+    "rubrik",
+    "pagerduty",
+    "newrelic",
+    "grafanalabs",
+    "purestorage",
+    "samsara",
+    "fivetran",
+    "airtable",
+    "gusto",
+    "zscaler",
+    "chainguard",
+    "sumologic",
+    "druva",
+    "netskope",
+    "mixpanel",
+    "intercom",
+    "canonical",
+    "yugabyte",
+    "appian",
+    "acquia",
+    "contentful",
+    "sigmacomputing",
+    "wizinc",
+    "lucidsoftware",
+    "smartsheet",
+    "toast",
+    "brex",
+    "robinhood",
+    "coursera",
+    "udemy",
+    "duolingo",
+    "pluralsight",
+    "datacamp",
+    "scaleai",
+    "huggingface",
+    "sambanova",
+    "cerebrassystems",
+    "groq",
+    "sifive",
+    "tenstorrent",
+    "lightmatter",
+    "ampere",
+    "adyen",
+    "monzo",
+    "transferwise",
+    "n26",
+    "personio",
+    "celonis",
+    "getyourguide",
+    "hellofresh",
+    "booking",
+    "spotify",
+    "shopify",
+    "atlassian",
+    "grammarly",
+    "deepmind",
+    "miro",
+    "contentsquare",
+    "dataiku",
+    "mollie",
+    "bitpanda"
+  ],
+  "lever": [
+    "palantir",
+    "spotify",
+    "cred",
+    "meesho",
+    "zeta",
+    "hevodata",
+    "freshworks",
+    "paytm",
+    "mindtickle",
+    "binance",
+    "kraken",
+    "upgrad",
+    "scaler",
+    "simplilearn",
+    "unacademy",
+    "mistral"
+  ],
+  "ashby": [
+    "openai",
+    "notion",
+    "ramp",
+    "linear",
+    "vercel",
+    "supabase",
+    "posthog",
+    "cohere",
+    "replit",
+    "deel",
+    "perplexity",
+    "sentry",
+    "langchain",
+    "pinecone",
+    "modal",
+    "temporal",
+    "elevenlabs",
+    "anyscale",
+    "neon",
+    "snyk",
+    "writer",
+    "harvey",
+    "huggingface",
+    "synthesia",
+    "speechify",
+    "jasper",
+    "typeface",
+    "together-ai",
+    "cognition",
+    "decagon",
+    "sierra",
+    "deepl",
+    "pitch",
+    "helsing",
+    "synthflow",
+    "parloa",
+    "n8n",
+    "langfuse"
+  ],
+  "smartrecruiters": [
+    "Visa",
+    "ServiceNow",
+    "Freshworks",
+    "BoschGroup",
+    "Wipro",
+    "Experian",
+    "Equinix",
+    "Sprinklr",
+    "PublicisSapient",
+    "Canva",
+    "Ubisoft2",
+    "LinkedIn3",
+    "Infineon",
+    "Lattice",
+    "Tessolve"
+  ],
+  "workday": [
+    {
+      "name": "Autodesk",
+      "host": "autodesk.wd1.myworkdayjobs.com",
+      "tenant": "autodesk",
+      "site": "Ext"
+    },
+    {
+      "name": "Adobe",
+      "host": "adobe.wd5.myworkdayjobs.com",
+      "tenant": "adobe",
+      "site": "external_experienced"
+    },
+    {
+      "name": "NVIDIA",
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite"
+    },
+    {
+      "name": "Intel",
+      "host": "intel.wd1.myworkdayjobs.com",
+      "tenant": "intel",
+      "site": "External"
+    },
+    {
+      "name": "Salesforce",
+      "host": "salesforce.wd12.myworkdayjobs.com",
+      "tenant": "salesforce",
+      "site": "External_Career_Site"
+    },
+    {
+      "name": "Qualcomm",
+      "host": "qualcomm.wd5.myworkdayjobs.com",
+      "tenant": "qualcomm",
+      "site": "External"
+    },
+    {
+      "name": "Workday",
+      "host": "workday.wd5.myworkdayjobs.com",
+      "tenant": "workday",
+      "site": "Workday"
+    },
+    {
+      "name": "Mastercard",
+      "host": "mastercard.wd1.myworkdayjobs.com",
+      "tenant": "mastercard",
+      "site": "CorporateCareers"
+    },
+    {
+      "name": "Cadence",
+      "host": "cadence.wd1.myworkdayjobs.com",
+      "tenant": "cadence",
+      "site": "External_Careers"
+    },
+    {
+      "name": "Dell",
+      "host": "dell.wd1.myworkdayjobs.com",
+      "tenant": "dell",
+      "site": "External"
+    },
+    {
+      "name": "HP",
+      "host": "hp.wd5.myworkdayjobs.com",
+      "tenant": "hp",
+      "site": "ExternalCareerSite"
+    },
+    {
+      "name": "Broadcom",
+      "host": "broadcom.wd1.myworkdayjobs.com",
+      "tenant": "broadcom",
+      "site": "External_Career"
+    },
+    {
+      "name": "Micron",
+      "host": "micron.wd1.myworkdayjobs.com",
+      "tenant": "micron",
+      "site": "External"
+    },
+    {
+      "name": "Analog Devices",
+      "host": "analogdevices.wd1.myworkdayjobs.com",
+      "tenant": "analogdevices",
+      "site": "External"
+    },
+    {
+      "name": "NXP",
+      "host": "nxp.wd3.myworkdayjobs.com",
+      "tenant": "nxp",
+      "site": "careers"
+    },
+    {
+      "name": "AMD",
+      "host": "amd.wd1.myworkdayjobs.com",
+      "tenant": "amd",
+      "site": "External"
+    },
+    {
+      "name": "PTC",
+      "host": "ptc.wd1.myworkdayjobs.com",
+      "tenant": "ptc",
+      "site": "PTC"
+    },
+    {
+      "name": "Siemens EDA",
+      "host": "sw.wd5.myworkdayjobs.com",
+      "tenant": "sw",
+      "site": "Siemens_EDA"
+    },
+    {
+      "name": "Citi",
+      "host": "citi.wd5.myworkdayjobs.com",
+      "tenant": "citi",
+      "site": "2"
+    },
+    {
+      "name": "Morgan Stanley",
+      "host": "ms.wd5.myworkdayjobs.com",
+      "tenant": "ms",
+      "site": "External"
+    },
+    {
+      "name": "Thomson Reuters",
+      "host": "thomsonreuters.wd5.myworkdayjobs.com",
+      "tenant": "thomsonreuters",
+      "site": "External_Career_Site"
+    },
+    {
+      "name": "Blackbaud",
+      "host": "blackbaud.wd1.myworkdayjobs.com",
+      "tenant": "blackbaud",
+      "site": "ExternalCareers"
+    },
+    {
+      "name": "Zoom",
+      "host": "zoom.wd5.myworkdayjobs.com",
+      "tenant": "zoom",
+      "site": "Zoom"
+    },
+    {
+      "name": "CrowdStrike",
+      "host": "crowdstrike.wd5.myworkdayjobs.com",
+      "tenant": "crowdstrike",
+      "site": "crowdstrikecareers"
+    },
+    {
+      "name": "Palo Alto Networks",
+      "host": "paloaltonetworks.wd5.myworkdayjobs.com",
+      "tenant": "paloaltonetworks",
+      "site": "External"
+    },
+    {
+      "name": "Red Hat",
+      "host": "redhat.wd5.myworkdayjobs.com",
+      "tenant": "redhat",
+      "site": "jobs"
+    },
+    {
+      "name": "Splunk / Cisco",
+      "host": "cisco.wd5.myworkdayjobs.com",
+      "tenant": "cisco",
+      "site": "Cisco_Careers"
+    },
+    {
+      "name": "Arm",
+      "host": "arm.wd1.myworkdayjobs.com",
+      "tenant": "arm",
+      "site": "Careers"
+    },
+    {
+      "name": "Synopsys",
+      "host": "synopsys.wd1.myworkdayjobs.com",
+      "tenant": "synopsys",
+      "site": "Careers"
+    },
+    {
+      "name": "Marvell",
+      "host": "marvell.wd1.myworkdayjobs.com",
+      "tenant": "marvell",
+      "site": "MarvellCareers"
+    },
+    {
+      "name": "Applied Materials",
+      "host": "amat.wd1.myworkdayjobs.com",
+      "tenant": "amat",
+      "site": "External"
+    },
+    {
+      "name": "GlobalFoundries",
+      "host": "globalfoundries.wd1.myworkdayjobs.com",
+      "tenant": "globalfoundries",
+      "site": "External"
+    },
+    {
+      "name": "onsemi",
+      "host": "onsemi.wd5.myworkdayjobs.com",
+      "tenant": "onsemi",
+      "site": "onsemi"
+    },
+    {
+      "name": "Lam Research",
+      "host": "lamresearch.wd1.myworkdayjobs.com",
+      "tenant": "lamresearch",
+      "site": "LAM"
+    },
+    {
+      "name": "KLA",
+      "host": "kla.wd1.myworkdayjobs.com",
+      "tenant": "kla",
+      "site": "Search"
+    },
+    {
+      "name": "Keysight",
+      "host": "keysight.wd5.myworkdayjobs.com",
+      "tenant": "keysight",
+      "site": "Keysight"
+    },
+    {
+      "name": "Silicon Labs",
+      "host": "silabs.wd1.myworkdayjobs.com",
+      "tenant": "silabs",
+      "site": "SiliconlabsCareers"
+    },
+    {
+      "name": "Renesas",
+      "host": "renesas.wd3.myworkdayjobs.com",
+      "tenant": "renesas",
+      "site": "Renesas_External"
+    },
+    {
+      "name": "Western Digital",
+      "host": "wdc.wd1.myworkdayjobs.com",
+      "tenant": "wdc",
+      "site": "WD_Careers"
+    },
+    {
+      "name": "Microchip",
+      "host": "wd5.myworkdaysite.com",
+      "tenant": "microchiptechnology",
+      "site": "External",
+      "webBase": "https://wd5.myworkdaysite.com/en-US/recruiting/microchiptechnology/External"
+    },
+    {
+      "name": "Skillsoft",
+      "host": "skillsoft.wd3.myworkdayjobs.com",
+      "tenant": "skillsoft",
+      "site": "Skillsoft"
+    },
+    {
+      "name": "Pearson",
+      "host": "pearson.wd3.myworkdayjobs.com",
+      "tenant": "pearson",
+      "site": "PearsonCareers"
+    }
+  ],
+  "aggregators": [
+    "amazon",
+    "microsoft",
+    "oracle"
+  ]
+}
