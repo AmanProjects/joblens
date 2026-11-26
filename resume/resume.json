@@ -1,0 +1,115 @@
+{
+  "_comment": "Master resume content, merged from the two PDF versions (Content Operations and General). The resume tailor only selects, orders and emphasises this content; it never invents experience. Phone and email are not stored here because the site is public. Enter them in the app (saved in your browser only).",
+  "name": "Amandeep Singh \"Aman\" Talwar",
+  "location": "Hyderabad, India",
+  "linkedin": "linkedin.com/in/amantalwar",
+
+  "headlines": {
+    "ai": "Manager, Content Design | AI-Assisted Technical Communication | Content Operations | MCP & Claude Automation",
+    "docs": "Manager, Content Design | Content Operations | Technical Communication | Documentation Leadership",
+    "learning": "Content & Knowledge Leader | AI-Assisted Content Operations | Technical Communication | Team Development",
+    "semi": "Technical Documentation Leader | Semiconductor & EDA Software | Structured Content (DITA) | AI-Assisted Content Operations",
+    "general": "Manager, Content Design | Technical Communication | Change Management | Content Operations"
+  },
+
+  "summaries": {
+    "opening": "Content and documentation leader with 20+ years of experience and 10+ years in people management across globally distributed teams at Autodesk, Microchip, Xilinx/AMD, and NXP. The thread through my career is automating and standardizing documentation as toolchains evolved, from Doxygen and DITA XML to MCP and Claude-powered workflows.",
+    "ai": "I build AI-assisted documentation tooling, MCP servers, Claude plugins and skills, and evaluation frameworks for authored and AI-generated content that make automated review reliable enough to gate releases.",
+    "docs": "I build content operations, governance and contribution models, and AI-assisted tooling that scale quality across complex professional software.",
+    "learning": "I lead teams through change: training writers and contractors on new toolchains, running practitioner workshops on agentic AI, and building the standards, coaching and self-serve tooling that help people adopt new ways of working.",
+    "semi": "17 years documenting semiconductor and EDA software (FPGA tools at Microchip, the Vitis platform at Xilinx/AMD, CodeWarrior at Freescale/NXP) gives me a deep understanding of the engineers who use it, now paired with AI-assisted content operations.",
+    "general": "I lead organizational change, standards governance, and AI tooling adoption, delivering measurable outcomes at scale."
+  },
+
+  "strengths": [
+    { "text": "AI-assisted documentation workflows", "tags": ["ai"] },
+    { "text": "Claude plugins, skills and MCP automation", "tags": ["ai"] },
+    { "text": "Evaluation frameworks and quality models for AI-generated content", "tags": ["ai", "governance"] },
+    { "text": "Content for AI agent consumption", "tags": ["ai"] },
+    { "text": "Content operations", "tags": ["ops"] },
+    { "text": "Governance and contribution models (RACI)", "tags": ["governance"] },
+    { "text": "Content workflow automation", "tags": ["automation", "ops"] },
+    { "text": "Change management and organizational transformation", "tags": ["leadership", "learning"] },
+    { "text": "Executive stakeholder alignment", "tags": ["leadership"] },
+    { "text": "Developer and API documentation", "tags": ["api"] },
+    { "text": "Structured content (DITA XML) and CCMS migration", "tags": ["structured", "semi"] },
+    { "text": "Team building, coaching and talent development", "tags": ["leadership", "learning"] },
+    { "text": "Cross-functional program leadership", "tags": ["leadership"] },
+    { "text": "Semiconductor and EDA software documentation", "tags": ["semi"] }
+  ],
+
+  "experience": [
+    {
+      "title": "Manager, Content Design",
+      "company": "Autodesk",
+      "location": "Pune, India",
+      "dates": "Nov 2024 - Present",
+      "intro": "Lead content design and content operations strategy and standards for developer-facing and API documentation across the Platform and Developer Experience organization. Manage a team of 4 content designers; own quality and release readiness across internal engineering workflows.",
+      "keep": 6,
+      "bullets": [
+        { "text": "Drove a 60% reduction in time spent on repetitive tasks across the team by leading adoption of AI-assisted workflows. Built and maintain 3 Claude plugins and 18 skills, plus MCP (Model Context Protocol) servers, that connect writers to JIRA, Confluence, GitHub, and Slack without requiring coding expertise.", "tags": ["ai", "automation", "leadership", "learning"], "priority": 10 },
+        { "text": "Reduced release notes cycle from 3 hours to 15 minutes (92% efficiency gain) by evolving a Python script into the Release Notes Generator VS Code extension. It uses MCP servers to pull Jira tickets, linked Confluence pages, and GitHub PRs, merges duplicate tickets, traces every claim to a ticket, and checks brand voice before release. Presented at TechX 2026.", "tags": ["ai", "automation", "ops"], "priority": 9 },
+        { "text": "Built MCP Assist, a VS Code/Cursor extension that checks MCP servers against Autodesk's 111-rule quality standard across 11 compliance areas and 5 languages. A deterministic rule engine plus selective AI judgment, with every finding re-verified against the source, makes automated review reliable enough to gate releases. It serves as an evaluation framework and quality model for AI-era engineering content. The content design team is now the gatekeeping authority for MCP server releases: ~10 servers reviewed, 4 cleared for general availability.", "tags": ["ai", "governance", "automation"], "priority": 9 },
+        { "text": "Built Doc Cost Map, a deterministic scanner (no model tokens to run) that audits documentation the way an AI agent consumes it, ranking pages that cost the most tokens for the least value and giving content designers page-level fixes through an interactive dashboard.", "tags": ["ai", "ops", "automation"], "priority": 7 },
+        { "text": "Established governance and contribution models (RACIs for ownership and decision rights) and drove adoption of API documentation standards across a matrixed engineering organization through change management and stakeholder alignment.", "tags": ["governance", "leadership", "api", "ops"], "priority": 8 },
+        { "text": "Lead cross-functional change initiatives (Jira migration, platform API integration, content design system adoption) and partner with executive leadership to align content strategy to the platform roadmap.", "tags": ["leadership", "ops"], "priority": 7 },
+        { "text": "Presented at ETC 2026: \"Empowering Technical Communicators with MCP,\" a practitioner workshop on transforming documentation workflows through agentic AI.", "tags": ["ai", "learning"], "priority": 6 }
+      ]
+    },
+    {
+      "title": "Technical Publications Manager",
+      "company": "Microchip Technology",
+      "location": "India",
+      "dates": "Sep 2020 - Aug 2024",
+      "intro": "Directed a globally distributed team of 10 technical writers across multiple business units, accountable for content delivery, quality governance, and alignment with engineering leadership.",
+      "keep": 4,
+      "bullets": [
+        { "text": "Achieved 95% on-time completion rate across all documentation projects spanning multiple product lines and release cycles.", "tags": ["leadership", "delivery"], "priority": 7 },
+        { "text": "Migrated 200+ documents to a new content system with zero downtime, reducing manual errors by 40%.", "tags": ["ops", "structured", "migration"], "priority": 6 },
+        { "text": "Led FrameMaker to DITA XML migration, improving documentation efficiency by 30%; automation frameworks cut project timelines by 20%.", "tags": ["structured", "automation", "migration", "semi"], "priority": 7 },
+        { "text": "Transformed fragmented documentation into a user-centric help system (quick help, unified help, automated Tcl, macro, and constraints reference) and led AEM asset management and publishing for the FPGA business unit using Confluence and JIRA.", "tags": ["semi", "automation", "ops"], "priority": 6 },
+        { "text": "Owned capacity planning, risk forecasting, and delivery reporting to business unit leadership; mentored 10 writers through structured coaching.", "tags": ["leadership", "learning"], "priority": 6 }
+      ]
+    },
+    {
+      "title": "Documentation Manager / Senior Staff Technical Writer",
+      "company": "Xilinx (now AMD)",
+      "location": "Hyderabad, India",
+      "dates": "Aug 2014 - Sep 2020",
+      "intro": "Selected for Xilinx's Management Development Solution (MDS) leadership program. Led documentation across complex engineering programs, driving cross-team alignment and toolchain transformation.",
+      "keep": 3,
+      "bullets": [
+        { "text": "Led documentation delivery for a milestone Converged Access platform release, coordinating three documentation teams across three business units.", "tags": ["leadership", "delivery", "semi"], "priority": 6 },
+        { "text": "Drove automation of 600+ CLI command references and API documentation (Doxygen, Sphinx, Doxyrest, XSLT), reducing manual effort by 40%.", "tags": ["automation", "api", "semi"], "priority": 7 },
+        { "text": "Championed organization-wide adoption of XML-based documentation standards as PO/PM for XML migration initiatives, and trained writers and contractors on DITA CMS and structured authoring.", "tags": ["structured", "governance", "learning", "leadership"], "priority": 6 },
+        { "text": "Built the Vitis Unified Software Platform web help system, the documentation foundation for Xilinx's flagship developer platform.", "tags": ["semi", "api"], "priority": 6 }
+      ]
+    },
+    {
+      "title": "Lead Technical Writer",
+      "company": "Freescale Semiconductors (now NXP)",
+      "location": "Noida, India",
+      "dates": "Sep 2007 - Dec 2014",
+      "intro": "Owned CodeWarrior documentation (Power Architecture, StarCore) and led a global Doxygen strategy project that eliminated weeks of manual effort annually.",
+      "keep": 2,
+      "bullets": [
+        { "text": "Drove global adoption of Doxygen documentation standards across multiple business units, with usage guidelines and automation templates used organization-wide.", "tags": ["governance", "automation", "api", "semi"], "priority": 6 },
+        { "text": "Recognition: Best Technical Poster, IDC Technical Symposium; Freescale Community Volunteer of the Year, 2008; multiple peer appreciation awards.", "tags": ["recognition"], "priority": 4 }
+      ]
+    }
+  ],
+
+  "earlier": "Earlier experience: Senior Consultant, Fidelity National Information Systems (2007); Technical Writer, Intoto Software / NXP (2004-2007). Built BHARATI, an internal documentation portal in JSP/MySQL.",
+
+  "skills": [
+    { "group": "AI and automation", "tags": ["ai", "automation"], "items": ["Claude plugins and skills", "Model Context Protocol (MCP) servers", "Agentic workflows", "AI-assisted documentation (MCP/LLM tooling)", "Verified AI analysis (deterministic rules plus AI judgment)", "VS Code/Cursor extensions", "API doc automation (Doxygen, Sphinx, Doxyrest, XSLT)", "Scripting and workflow automation"] },
+    { "group": "Content operations and governance", "tags": ["ops", "governance"], "items": ["Content operations", "Content governance", "Contribution models (RACI)", "Content workflows", "Quality models and evaluation frameworks", "Structured content (DITA XML)"] },
+    { "group": "Leadership and change management", "tags": ["leadership", "learning"], "items": ["Organizational transformation", "Change program leadership", "Executive stakeholder management", "Talent development", "Capacity and release planning", "Standards governance", "Cross-functional program delivery", "Agile Scrum"] },
+    { "group": "Content and tools", "tags": ["structured", "semi"], "items": ["Oxygen XML", "Adobe FrameMaker", "IXIASOFT DITA CCMS", "RWS Tridion Docs", "Confluence", "JIRA", "GitHub", "DITA XML", "HTML", "DocBook", "Markdown", "reStructuredText"] }
+  ],
+
+  "education": [
+    "Master of Computer Applications, Kakatiya University, India",
+    "B.Sc. Chemistry, Kakatiya University, India"
+  ]
+}

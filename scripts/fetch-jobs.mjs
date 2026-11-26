@@ -286,7 +286,7 @@ const adapters = {
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.id_icims || j.id, j);
     }
     return [...seen.values()].map((j) => ({
-      id: `amz-${j.id_icims || j.id}`, title: j.title, company: j.company_name || 'Amazon',
+      id: `amz-${j.id_icims || j.id}`, title: j.title, company: 'Amazon',
       location: j.normalized_location || j.location, url: `https://www.amazon.jobs${j.job_path}`,
       postedAt: toISO(j.posted_date), description: plain(`${j.description || j.description_short || ''} ${j.basic_qualifications || ''} ${j.preferred_qualifications || ''}`),
     }));
@@ -425,6 +425,17 @@ const output = {
     dropped,
   },
   sources: report,
+  // Employer career sites that block automated scans from cloud servers
+  // (Workday). The app links to a ready-made search on each official site.
+  directSearch: sources.workday.map((w) => {
+    const web = w.webBase || `https://${w.host}/en-US/${w.site}`;
+    return {
+      name: w.name,
+      blocked: report.some((r) => r.source === `Workday · ${w.name}` && !r.ok),
+      links: [['Docs & writing', 'technical writer'], ['Documentation', 'documentation'], ['Learning', 'learning'], ['Content', 'content']]
+        .map(([label, q]) => ({ label, url: `${web}?q=${encodeURIComponent(q)}` })),
+    };
+  }),
   jobs,
 };
 

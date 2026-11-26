@@ -1,5 +1,6 @@
 // JobLens front end: reads data/jobs.json (refreshed by GitHub Actions)
 // and keeps your pipeline in this browser's localStorage.
+import { tailor, toHTML, analyse, guessTrack, TRACKS, polishWithClaude } from './resume.js';
 
 const STORE_KEY = 'joblens.v1';
 const STATUSES = [
@@ -28,7 +29,8 @@ function save() {
 if (!store.seenAt) { store.seenAt = new Date().toISOString(); save(); }
 
 let data = { jobs: [], sources: [], stats: {} };
-const ui = { q: '', loc: 'default', tier: 'all', age: '0', sort: 'score', onlyNew: false, showHidden: false };
+const DOMAIN_LABEL = { ai: 'AI × TechComm', learning: 'Learning & Training', semi: 'Semiconductors' };
+const ui = { q: '', loc: 'default', domain: 'all', tier: 'all', age: '0', sort: 'score', onlyNew: false, showHidden: false };
 try { Object.assign(ui, JSON.parse(localStorage.getItem(STORE_KEY + '.ui') || '{}')); } catch { /* defaults */ }
 
 // ---------- utils ----------
@@ -56,6 +58,7 @@ function track(job, status) {
     ...(cur || { notes: '', nextStep: '', nextDate: '', createdAt: new Date().toISOString() }),
     job: { ...(cur?.job || {}), ...snap },
     status,
+    jd: job.description || cur?.jd || '',
     appliedOn: status === 'applied' && !cur?.appliedOn ? today() : cur?.appliedOn || '',
     updatedAt: new Date().toISOString(),
   };
@@ -72,7 +75,9 @@ function filtered() {
     if (ui.onlyNew && !isNew(j)) return false;
     if (ui.tier === 'excellent' && j.tier !== 'excellent') return false;
     if (ui.tier === 'good' && j.tier === 'fair') return false;
-    if (ui.loc === 'default' && !(j.fit === 'india' || j.fit === 'remote')) return false;
+    if (ui.loc === 'default' && !['india', 'remote', 'global-visa'].includes(j.fit)) return false;
+    if (ui.loc === 'visa' && j.fit !== 'global-visa') return false;
+    if (ui.domain !== 'all' && !(j.domains || []).includes(ui.domain)) return false;
     if (ui.loc === 'india' && j.fit !== 'india') return false;
     if (ui.loc === 'hyd' && !/hyderabad|secunderabad|telangana/i.test(j.location + j.locationLabel)) return false;
     if (ui.loc === 'remote' && j.fit !== 'remote') return false;
@@ -102,13 +107,15 @@ function jobCard(j) {
     <div>
       <h3><a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)}</a>${isNew(j) ? '<span class="badge-new">NEW</span>' : ''}</h3>
       <div class="meta"><span class="co">${esc(j.company)}</span><span>${esc(j.locationLabel)}</span><span>${posted}</span><span>${esc(j.source)}</span></div>
-      <div class="chips">${j.reasons.map((r) => `<span class="chip why">${esc(r)}</span>`).join('')}${j.skills.slice(0, 6).map((s) => `<span class="chip">${esc(s)}</span>`).join('')}</div>
+      <div class="chips">${(j.domains || []).map((d) => `<span class="chip dom-${d}">${esc(DOMAIN_LABEL[d] || d)}</span>`).join('')}${j.visa === 'yes' ? `<span class="chip visa" title="${esc(j.visaEvidence)}">✈ Visa sponsorship stated</span>` : ''}${j.visa === 'no' ? `<span class="chip novisa" title="${esc(j.visaEvidence)}">No sponsorship</span>` : ''}${j.reasons.filter((r) => r !== 'Visa sponsorship offered').map((r) => `<span class="chip why">${esc(r)}</span>`).join('')}${j.skills.slice(0, 6).map((s) => `<span class="chip">${esc(s)}</span>`).join('')}</div>
+      ${j.visa === 'yes' && j.visaEvidence ? `<div class="evidence">From the posting: “…${esc(j.visaEvidence)}…”</div>` : ''}
       ${j.snippet ? `<details class="snippet"><summary>Preview</summary><p>${esc(j.snippet)}…</p></details>` : ''}
       ${j.location && j.location !== j.locationLabel ? `<div class="meta" style="margin-top:6px">${esc(j.location.slice(0, 160))}</div>` : ''}
       <div class="actions">
         ${t ? `<span class="status-pill">${esc(status)}</span>` : `<button class="btn small" data-act="save">☆ Save</button><button class="btn small" data-act="applied">Mark applied</button>`}
         ${hidden ? '<button class="btn small" data-act="restore">Restore</button>' : t ? '' : '<button class="btn small ghost" data-act="dismiss">Not for me</button>'}
-        <a class="btn small ghost" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Open posting ↗</a>
+        <button class="btn small ghost" data-act="tailor">Tailor resume</button>
+        <a class="btn small ghost" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" title="Opens the employer's own careers site">Open on employer site ↗</a>
       </div>
     </div>
   </article>`;
@@ -118,11 +125,12 @@ function renderDiscover() {
   const jobs = filtered();
   const all = data.jobs;
   const newCount = all.filter(isNew).length;
-  const visible = all.filter((j) => j.fit === 'india' || j.fit === 'remote');
+  const visible = all.filter((j) => ['india', 'remote', 'global-visa'].includes(j.fit));
   $('#summary').innerHTML = [
-    [visible.length, 'India + open-remote roles'],
+    [visible.filter((j) => j.fit === 'india').length, 'In India'],
+    [visible.filter((j) => (j.domains || []).includes('ai')).length, 'AI × TechComm'],
+    [all.filter((j) => j.fit === 'global-visa').length, 'Global, visa sponsored'],
     [visible.filter((j) => j.tier === 'excellent').length, 'Excellent matches'],
-    [visible.filter((j) => /hyderabad|telangana/i.test(j.location + j.locationLabel)).length, 'In Hyderabad'],
     [newCount, 'New since last check'],
   ].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
   $('#list').innerHTML = jobs.length
@@ -159,14 +167,14 @@ function pcard(t, liveIds) {
       <label>Next step<input data-f="nextStep" value="${esc(t.nextStep)}" placeholder="e.g. Follow up with recruiter"></label>
       <label>Next step date<input type="date" data-f="nextDate" value="${esc(t.nextDate)}"></label>
       <label>Notes<textarea data-f="notes" rows="3" placeholder="Contacts, referral, salary, interview notes…">${esc(t.notes)}</textarea></label>
-      <div class="row"><button class="btn small ghost" data-act="remove">Remove</button></div>
+      <div class="row"><button class="btn small ghost" data-act="tailor">Tailor resume</button><button class="btn small ghost" data-act="remove">Remove</button></div>
     </details>
   </div>`;
 }
 
 // ---------- boards ----------
 function renderBoards() {
-  const roles = ['Documentation Manager', 'Technical Writing Manager', 'Content Design Manager', 'Technical Publications Manager', 'Content Operations', 'Principal Technical Writer', 'Developer Experience Documentation'];
+  const roles = ['AI Content Strategist', 'Documentation Manager', 'Knowledge Management GenAI', 'Learning and Development Manager', 'Technical Publications Manager', 'Content Design Manager'];
   const places = [['Hyderabad', 'Hyderabad'], ['Pune', 'Pune'], ['Bengaluru', 'Bengaluru'], ['India (remote)', 'India']];
   const e = encodeURIComponent;
   const boards = [
@@ -188,9 +196,17 @@ function renderBoards() {
     ['Atlassian careers: content design', 'https://www.atlassian.com/company/careers/all-jobs?search=content%20design'],
     ['Microsoft careers: content, India', 'https://jobs.careers.microsoft.com/global/en/search?q=content%20developer&lc=India'],
   ];
-  $('#boards').innerHTML = boards.map((b) => `
+  const direct = data.directSearch || [];
+  const semi = /qualcomm|nvidia|intel|amd|micron|analog|nxp|microchip|marvell|broadcom|arm|synopsys|cadence|siemens|applied materials|globalfoundries|onsemi|lam|kla|keysight|silicon labs|renesas|western digital/i;
+  const directCard = (title, note, list) => list.length ? `
+    <div class="bcard wide"><h3>${esc(title)}</h3><p>${esc(note)}</p>
+      <ul class="cols">${list.map((d) => `<li><b>${esc(d.name)}</b>: ${d.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(' · ')}</li>`).join('')}</ul>
+    </div>` : '';
+  const directHtml = directCard('Semiconductor employers: official career sites', 'These Workday career sites block automated scans from cloud servers, so JobLens links to a ready-made search on each official site. Check them weekly.', direct.filter((d) => semi.test(d.name)))
+    + directCard('Other employers: official career sites', 'Same as above, for software, learning and finance employers.', direct.filter((d) => !semi.test(d.name)));
+  $('#boards').innerHTML = directHtml + boards.map((b) => `
     <div class="bcard"><h3>${esc(b.name)}</h3>${b.note ? `<p>${esc(b.note)}</p>` : ''}
-      <ul>${roles.slice(0, 5).map((r) => `<li>${esc(r)}: ${places.map(([lbl, p]) => `<a href="${esc(b.url(r, p))}" target="_blank" rel="noopener">${esc(lbl)}</a>`).join(' · ')}</li>`).join('')}</ul>
+      <ul>${roles.map((r) => `<li>${esc(r)}: ${places.map(([lbl, p]) => `<a href="${esc(b.url(r, p))}" target="_blank" rel="noopener">${esc(lbl)}</a>`).join(' · ')}</li>`).join('')}</ul>
     </div>`).join('') + `
     <div class="bcard"><h3>Docs-specific boards & career pages</h3><ul>${general.map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join('')}</ul></div>`;
 }
@@ -202,6 +218,7 @@ function renderSources() {
   const bad = data.sources.filter((r) => !r.ok);
   const row = (r) => `<tr><td>${esc(r.source)}</td><td class="${r.ok ? 'ok' : 'err'}">${r.ok ? 'OK' : esc(r.error)}</td><td class="n">${r.scanned ?? ''}</td><td class="n">${r.found}</td><td class="n">${(r.ms / 1000).toFixed(1)}s</td></tr>`;
   $('#sources').innerHTML = `
+    <p class="hint"><b>Verified sources only.</b> Every source is run by the employer itself: its applicant-tracking board (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) or its official careers site (Amazon, Microsoft, Oracle). Third-party job aggregators are not used, and every link opens the employer's own posting. A role is marked “visa sponsorship stated” only when the employer's posting says so; the quoted text is shown on the card.</p>
     <p class="hint">The scan runs every 6 hours on GitHub Actions. It checked <b>${s.sourcesTried ?? 0}</b> sources (${s.sourcesOk ?? 0} responded),
     found <b>${s.rawMatches ?? 0}</b> postings with relevant titles, and kept <b>${s.kept ?? 0}</b> after scoring for fit, location and age.
     Edit <code>config/sources.json</code> to add companies and <code>config/profile.json</code> to tune scoring.</p>
@@ -214,7 +231,7 @@ function renderSources() {
 function bind() {
   document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));
 
-  const map = { 'f-q': 'q', 'f-loc': 'loc', 'f-tier': 'tier', 'f-age': 'age', 'f-sort': 'sort', 'f-new': 'onlyNew', 'f-hidden': 'showHidden' };
+  const map = { 'f-q': 'q', 'f-loc': 'loc', 'f-domain': 'domain', 'f-tier': 'tier', 'f-age': 'age', 'f-sort': 'sort', 'f-new': 'onlyNew', 'f-hidden': 'showHidden' };
   for (const [id, key] of Object.entries(map)) {
     const el = $('#' + id);
     if (el.type === 'checkbox') el.checked = !!ui[key]; else el.value = ui[key];
@@ -235,6 +252,7 @@ function bind() {
     if (act === 'applied') { track(job, 'applied'); toast('Moved to Applied'); }
     if (act === 'dismiss') { store.dismissed[id] = new Date().toISOString(); save(); toast('Hidden. Tick "Show dismissed" to see it again.'); }
     if (act === 'restore') { delete store.dismissed[id]; save(); }
+    if (act === 'tailor') { openResume(id); return; }
     renderDiscover(); renderPipeline();
   });
 
@@ -255,6 +273,7 @@ function bind() {
     t.notes = e.target.value; save();
   });
   board.addEventListener('click', (e) => {
+    if (e.target.dataset.act === 'tailor') { openResume(e.target.closest('.pcard').dataset.id); return; }
     if (e.target.dataset.act !== 'remove') return;
     const id = e.target.closest('.pcard').dataset.id;
     if (!confirm('Remove this job from your pipeline?')) return;
@@ -312,11 +331,111 @@ function showTab(tab) {
   if (location.hash !== `#${tab}`) history.replaceState(null, '', `#${tab}`);
 }
 
+// ---------- resume ----------
+const RKEY = STORE_KEY + '.resume';
+let master = null;
+let rstate = { jobId: '', track: '', email: '', phone: '', key: '' };
+try { rstate = { ...rstate, ...JSON.parse(localStorage.getItem(RKEY) || '{}') }; } catch { /* defaults */ }
+const saveR = () => { try { localStorage.setItem(RKEY, JSON.stringify({ ...rstate, key: $('#r-remember').checked ? rstate.key : '' })); } catch { /* optional */ } };
+let currentModel = null;
+
+function jobById(id) {
+  return data.jobs.find((j) => j.id === id) || (store.tracked[id] ? { ...store.tracked[id].job, description: store.tracked[id].jd || '' } : null);
+}
+
+function renderResumeJobs() {
+  const tracked = Object.values(store.tracked).map((t) => t.job);
+  const top = data.jobs.filter((j) => !store.tracked[j.id] && ['india', 'remote', 'global-visa'].includes(j.fit)).slice(0, 40);
+  const opt = (j) => `<option value="${esc(j.id)}"${j.id === rstate.jobId ? ' selected' : ''}>${esc(j.title)} · ${esc(j.company)}</option>`;
+  $('#r-job').innerHTML = `<option value="">Paste a job description</option>`
+    + (tracked.length ? `<optgroup label="My pipeline">${tracked.map(opt).join('')}</optgroup>` : '')
+    + (top.length ? `<optgroup label="Top matches">${top.map(opt).join('')}</optgroup>` : '');
+}
+
+function buildResume() {
+  if (!master) return;
+  const job = rstate.jobId ? jobById(rstate.jobId) : null;
+  const jdText = job ? `${job.title}\n${job.description || job.snippet || ''}` : $('#r-jd').value;
+  if (job && !(job.description || job.snippet)) $('#r-jd-wrap').hidden = false;
+  $('#r-jd-wrap').hidden = !!(job && (job.description || job.snippet));
+  const track = rstate.track || guessTrack(job);
+  $('#r-track').value = track;
+  currentModel = tailor(master, { jdText, track, job });
+  renderDoc();
+  const a = analyse(master, jdText);
+  $('#r-analysis').innerHTML = jdText.trim().length > 40 ? `
+    <div class="r-box"><b>Keyword match: ${a.matched.length} of ${a.jd.size}</b>
+      <p class="hint">Terms from the posting that your resume already shows. The tailor puts these first.</p>
+      <div class="chips">${a.matched.map((t) => `<span class="chip visa">${esc(t)}</span>`).join('') || '<span class="hint">None found yet</span>'}</div>
+      ${a.missing.length ? `<p class="hint" style="margin-top:10px">In the posting but not in your resume. Add only if true:</p><div class="chips">${a.missing.map((t) => `<span class="chip novisa">${esc(t)}</span>`).join('')}</div>` : ''}
+    </div>` : '<p class="hint">Pick a job or paste a description to see keyword coverage.</p>';
+  $('#r-notes').innerHTML = '';
+  $('#r-status').textContent = job ? `Tailored for ${job.title} at ${job.company}. Click into the resume to edit any line.` : 'Click into the resume to edit any line.';
+}
+
+function renderDoc() {
+  $('#resume-doc').innerHTML = toHTML(currentModel, { email: rstate.email, phone: rstate.phone });
+}
+
+function openResume(id) {
+  rstate.jobId = id; rstate.track = ''; saveR();
+  renderResumeJobs(); buildResume(); showTab('resume');
+  window.scrollTo({ top: 0 });
+}
+
+async function initResume() {
+  try {
+    master = await (await fetch('resume/resume.json', { cache: 'no-store' })).json();
+  } catch (e) { $('#resume-doc').textContent = 'Could not load resume/resume.json'; return; }
+  $('#r-track').innerHTML = TRACKS.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join('');
+  $('#r-email').value = rstate.email; $('#r-phone').value = rstate.phone;
+  $('#r-key').value = rstate.key; $('#r-remember').checked = !!rstate.key;
+  renderResumeJobs(); buildResume();
+
+  $('#r-job').addEventListener('change', (e) => { rstate.jobId = e.target.value; rstate.track = ''; saveR(); buildResume(); });
+  $('#r-track').addEventListener('change', (e) => { rstate.track = e.target.value; saveR(); buildResume(); });
+  let t; $('#r-jd').addEventListener('input', () => { clearTimeout(t); t = setTimeout(buildResume, 400); });
+  for (const f of ['email', 'phone']) $('#r-' + f).addEventListener('input', (e) => { rstate[f] = e.target.value.trim(); saveR(); renderDoc(); });
+  $('#r-key').addEventListener('input', (e) => { rstate.key = e.target.value.trim(); saveR(); });
+  $('#r-remember').addEventListener('change', saveR);
+  $('#r-reset').addEventListener('click', buildResume);
+  $('#r-pdf').addEventListener('click', () => {
+    const job = rstate.jobId ? jobById(rstate.jobId) : null;
+    const prev = document.title;
+    document.title = `Aman_Talwar_Resume${job ? '_' + job.company.replace(/\W+/g, '_') : ''}`;
+    window.print();
+    document.title = prev;
+  });
+  $('#r-copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText($('#resume-doc').innerText); toast('Resume text copied'); } catch { toast('Copy failed: select the text and copy manually'); }
+  });
+  $('#r-word').addEventListener('click', () => {
+    const job = rstate.jobId ? jobById(rstate.jobId) : null;
+    const html = `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>body{font-family:Calibri,Arial,sans-serif;font-size:10.5pt;line-height:1.3}h1{font-size:18pt;margin:0}h2{font-size:12pt;border-bottom:1px solid #999;margin:12pt 0 4pt}p{margin:2pt 0}ul{margin:2pt 0 4pt 18pt}.r-headline{font-weight:bold}.r-meta{color:#444}</style></head><body>${$('#resume-doc').innerHTML}</body></html>`;
+    download(`Aman_Talwar_Resume${job ? '_' + job.company.replace(/\W+/g, '_') : ''}.doc`, html, 'application/msword');
+  });
+  $('#r-polish').addEventListener('click', async () => {
+    if (!rstate.key) { toast('Enter your Anthropic API key first'); return; }
+    const job = rstate.jobId ? jobById(rstate.jobId) : null;
+    const jdText = job ? (job.description || job.snippet || '') : $('#r-jd').value;
+    if (jdText.trim().length < 40) { toast('Pick a job or paste a job description first'); return; }
+    const btn = $('#r-polish'); btn.disabled = true; btn.textContent = 'Polishing… (up to a minute)';
+    try {
+      const { model, notes } = await polishWithClaude({ apiKey: rstate.key, master, draft: currentModel, jdText, job });
+      currentModel = model; renderDoc();
+      $('#r-notes').innerHTML = notes.length ? `<p class="hint" style="margin-top:10px"><b>Notes from Claude</b></p><ul class="notes">${notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : '';
+      $('#r-status').textContent = 'Polished with Claude. Check every line before sending; Reset restores the local version.';
+    } catch (e) {
+      toast(`Claude polish failed: ${e.message || e}`);
+    } finally { btn.disabled = false; btn.textContent = 'Polish with Claude'; }
+  });
+}
+
 // ---------- boot ----------
 async function boot() {
   bind();
   renderBoards();
-  showTab(['discover', 'pipeline', 'boards', 'sources'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'discover');
+  showTab(['discover', 'pipeline', 'resume', 'boards', 'sources'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'discover');
   try {
     const res = await fetch(`data/jobs.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -328,5 +447,6 @@ async function boot() {
   }
   $('#headline').textContent = data.profile?.headline || 'Personal job tracker';
   renderDiscover(); renderPipeline(); renderSources();
+  await initResume();
 }
 boot();

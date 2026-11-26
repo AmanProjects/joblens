@@ -2,14 +2,18 @@
 
 A personal job-hunt tracker hosted on GitHub Pages. Every 6 hours a GitHub Action scans public job APIs, scores each posting against my profile, and publishes the relevant ones. The site lets me save roles, track applications through a pipeline, and keep notes.
 
-**Target roles:** documentation and content design leadership (Manager / Head / Director of Documentation, Technical Writing, Technical Publications, Content Design, Content Operations), staff and principal technical writing, and developer-experience docs. Preferred locations are Hyderabad, then Pune, Bengaluru and the rest of India, plus remote roles open to India.
+**Target roles:** AI applied to technical communication (AI content, knowledge, GenAI documentation, AI enablement and adoption), documentation and content design leadership, content operations, and learning & training, in any domain, with semiconductors as a strength. Developer-experience and devrel roles are excluded. Preferred locations are Hyderabad, then Pune, Bengaluru and the rest of India, plus remote roles open to India and **global roles whose posting states visa sponsorship**.
+
+**Verified sources only:** every posting comes from the employer's own system, either its applicant-tracking board or its official careers API. Third-party aggregators are not scanned. A role is marked "visa sponsorship stated" only when the employer's posting says so; the quote is shown on the card. Postings that rule out sponsorship are flagged and dropped from the global list.
 
 ## How it works
 
 | Piece | What it does |
 | --- | --- |
-| `scripts/fetch-jobs.mjs` | Pulls openings from Greenhouse, Lever, Ashby, SmartRecruiters and Workday company boards, Amazon, Microsoft and Oracle careers, and the Remotive, Jobicy, RemoteOK and Himalayas remote boards. No API keys needed. |
-| `scripts/lib/score.mjs` | Scores each posting from 0 to 100: title match (strongest signal), skills in the description (API docs, MCP, GenAI, content ops, DITA, people management…), location fit, and seniority. Drops irrelevant, junior and stale (over 120 days) postings, and merges cross-posted duplicates. |
+| `scripts/fetch-jobs.mjs` | Pulls openings from employer-run Greenhouse, Lever, Ashby, SmartRecruiters and Workday boards, and the Amazon, Microsoft and Oracle careers APIs. No API keys needed. Workday sites usually block cloud servers, so the **Job boards** tab links to a ready-made search on each of those official sites. |
+| `scripts/lib/score.mjs` | Scores each posting from 0 to 100: title match (strongest signal), skills in the description (MCP, GenAI/LLM, RAG, evaluation, content ops, learning, semiconductors, DITA, people management…), location fit, visa sponsorship, and seniority. Tags focus areas (AI × TechComm, Learning & Training, Semiconductors). Drops irrelevant, junior and stale (over 120 days) postings, and merges cross-posted duplicates. |
+| `resume/resume.json` | Master resume content merged from both PDF versions, without phone or email. |
+| `assets/resume.js` | The resume tailor. |
 | `config/profile.json` | The scoring rules, built from my resume. Tune weights and patterns here. |
 | `config/sources.json` | The companies to scan. Add a company by adding its board slug. Failed sources show on the **Sources** tab. |
 | `data/jobs.json` | The scan output, committed by the Action so "first seen" dates carry over between runs. |
@@ -20,10 +24,11 @@ A personal job-hunt tracker hosted on GitHub Pages. Every 6 hours a GitHub Actio
 
 - **Discover**: ranked roles with match score, reasons, and skills. Filter by location (India + open remote by default), match strength, posting date, and new since your last check. Save, mark applied, or dismiss.
 - **My pipeline**: Saved → Applied → Interviewing → Offer → Closed, with applied date, next step, follow-up date (due items are flagged), and notes. Add jobs you found elsewhere by hand.
-- **Job boards**: ready-made searches for LinkedIn, Naukri, Indeed, Instahyre, Foundit, Wellfound, and Google Jobs. These sites have no open APIs.
+- **Resume**: pick a job (or paste a description) and get a tailored resume: the best-matching headline, summary angle, strengths and bullets from your real experience, ordered by the posting's keywords, with keyword coverage and gaps shown. Edit it in place, then save as PDF, download Word, or copy text. **Polish with Claude** (optional) rewrites the wording for the job using your own Anthropic API key, with instructions to use only facts from your resume. Contact details and the key stay in your browser.
+- **Job boards**: searches on official employer career sites that can't be scanned automatically, plus ready-made searches for LinkedIn, Naukri, Indeed, Instahyre, Foundit, Wellfound, and Google Jobs. These sites have no open APIs.
 - **Sources**: the health and yield of every scanned source.
 
-Pipeline data stays in your browser's localStorage. It is never uploaded. Use **Export backup** and **Import backup** to move it between devices.
+Pipeline data, contact details and any API key stay in your browser's localStorage. They are never uploaded. Use **Export backup** and **Import backup** to move it between devices.
 
 ## Setup
 
@@ -33,7 +38,7 @@ Pipeline data stays in your browser's localStorage. It is never uploaded. Use **
 
 The scan then runs every 6 hours. GitHub pauses scheduled workflows after 60 days without repo activity; the data commits normally keep it active, but if it stops, re-enable it on the Actions tab.
 
-Note: GitHub Pages sites are public, even when the repo is private (private-repo Pages needs a paid plan). The page includes the scoring summary but no contact details, and it is marked `noindex`.
+Note: GitHub Pages sites are public, even when the repo is private (private-repo Pages needs a paid plan). The site includes your resume content (`resume/resume.json`) but no phone or email, and it is marked `noindex`.
 
 ## Run locally
 

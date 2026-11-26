@@ -24,6 +24,7 @@
     <nav class="wrap tabs" role="tablist">
       <button role="tab" data-tab="discover" aria-selected="true">Discover <span class="count" id="c-discover"></span></button>
       <button role="tab" data-tab="pipeline" aria-selected="false">My pipeline <span class="count" id="c-pipeline"></span></button>
+      <button role="tab" data-tab="resume" aria-selected="false">Resume</button>
       <button role="tab" data-tab="boards" aria-selected="false">Job boards</button>
       <button role="tab" data-tab="sources" aria-selected="false">Sources</button>
     </nav>
@@ -36,11 +37,18 @@
       <div class="filters">
         <input type="search" id="f-q" placeholder="Search title, company, skill…" aria-label="Search">
         <select id="f-loc" aria-label="Location">
-          <option value="default">India + open remote</option>
+          <option value="default">India, remote &amp; visa-sponsored</option>
           <option value="india">India only</option>
           <option value="hyd">Hyderabad only</option>
           <option value="remote">Remote (open to India)</option>
+          <option value="visa">Global with visa sponsorship</option>
           <option value="all">Everywhere</option>
+        </select>
+        <select id="f-domain" aria-label="Focus">
+          <option value="all">All focus areas</option>
+          <option value="ai">AI × TechComm</option>
+          <option value="learning">Learning &amp; Training</option>
+          <option value="semi">Semiconductors</option>
         </select>
         <select id="f-tier" aria-label="Match">
           <option value="all">Any match</option>
@@ -79,9 +87,47 @@
       <div id="board" class="board"></div>
     </section>
 
+    <!-- Resume -->
+    <section id="tab-resume" class="tab" role="tabpanel" hidden>
+      <div class="resume-layout">
+        <aside class="resume-side">
+          <h2>Tailor for</h2>
+          <label>Job<select id="r-job"></select></label>
+          <label id="r-jd-wrap">Job description<textarea id="r-jd" rows="7" placeholder="Paste the job description here, or pick a job above."></textarea></label>
+          <label>Angle<select id="r-track"></select></label>
+          <details class="r-box">
+            <summary>Contact details</summary>
+            <p class="hint">Stored only in this browser, never published.</p>
+            <label>Email<input id="r-email" type="email" autocomplete="email"></label>
+            <label>Phone<input id="r-phone" type="tel" autocomplete="tel"></label>
+          </details>
+          <div id="r-analysis"></div>
+          <details class="r-box" id="r-ai">
+            <summary>Polish with Claude (optional)</summary>
+            <p class="hint">Rewrites wording to fit the job using only facts from your resume. Uses your own Anthropic API key, sent from this browser straight to Anthropic. Each run costs a few cents.</p>
+            <label>Anthropic API key<input id="r-key" type="password" autocomplete="off" placeholder="sk-ant-…"></label>
+            <label class="check"><input type="checkbox" id="r-remember"> Remember key in this browser</label>
+            <button class="btn primary" id="r-polish">Polish with Claude</button>
+            <div id="r-notes"></div>
+          </details>
+        </aside>
+        <div class="resume-main">
+          <div class="toolbar">
+            <span class="hint" id="r-status">Click into the resume to edit any line.</span>
+            <span class="spacer"></span>
+            <button class="btn ghost" id="r-reset">Reset</button>
+            <button class="btn ghost" id="r-copy">Copy text</button>
+            <button class="btn ghost" id="r-word">Download Word</button>
+            <button class="btn primary" id="r-pdf">Save as PDF</button>
+          </div>
+          <article id="resume-doc" class="resume-doc" contenteditable="true" spellcheck="true"></article>
+        </div>
+      </div>
+    </section>
+
     <!-- Boards -->
     <section id="tab-boards" class="tab" role="tabpanel" hidden>
-      <p class="hint">LinkedIn, Naukri and similar sites don't offer open APIs, so they aren't scanned automatically. These links run the right searches for you. Found something? Add it to your pipeline with <b>+ Add a job</b>.</p>
+      <p class="hint">Searches to run by hand. The official career sites at the top are employer-run, so they're verified sources. LinkedIn, Naukri and similar sites don't offer open APIs and aren't scanned automatically. These links run the right searches for you. Found something? Add it to your pipeline with <b>+ Add a job</b>.</p>
       <div id="boards" class="boards"></div>
     </section>
 

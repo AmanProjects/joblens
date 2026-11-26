@@ -177,3 +177,66 @@ dialog input, dialog select, dialog textarea { width: 100%; margin-top: 3px; }
   .board { grid-template-columns: 1fr; overflow: visible; }
   .filters select, .filters .btn { flex: 1 1 45%; }
 }
+
+/* focus-area + visa chips */
+.chip.dom-ai { background: #efe8fd; color: #6a3fd1; }
+.chip.dom-learning { background: #e6f6f6; color: #11777a; }
+.chip.dom-semi { background: #fdeee4; color: #a04a12; }
+.chip.visa { background: var(--excellent-soft); color: var(--excellent); font-weight: 600; }
+.chip.novisa { background: var(--surface-2); color: var(--danger); }
+.evidence { font-size: 12.5px; color: var(--muted); margin-top: 6px; font-style: italic; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .chip.dom-ai { background: #2a2147; color: #b9a0ff; }
+  :root:not([data-theme="light"]) .chip.dom-learning { background: #13302f; color: #6fd3d5; }
+  :root:not([data-theme="light"]) .chip.dom-semi { background: #3a2414; color: #f2a56b; }
+}
+:root[data-theme="dark"] .chip.dom-ai { background: #2a2147; color: #b9a0ff; }
+:root[data-theme="dark"] .chip.dom-learning { background: #13302f; color: #6fd3d5; }
+:root[data-theme="dark"] .chip.dom-semi { background: #3a2414; color: #f2a56b; }
+
+/* resume tab */
+.resume-layout { display: grid; grid-template-columns: 320px 1fr; gap: 18px; align-items: start; }
+.resume-side { position: sticky; top: 120px; display: grid; gap: 10px; max-height: calc(100vh - 140px); overflow: auto; padding-bottom: 8px; }
+.resume-side h2 { margin: 0; font-size: 15px; }
+.resume-side label { display: block; font-size: 13px; color: var(--muted); }
+.resume-side label.check { display: inline-flex; }
+.resume-side input:not([type="checkbox"]), .resume-side select, .resume-side textarea { width: 100%; margin-top: 3px; }
+.r-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 12px; font-size: 14px; }
+.r-box summary { cursor: pointer; font-weight: 600; }
+.r-box .btn { margin-top: 8px; }
+.notes { margin: 4px 0 0; padding-left: 18px; font-size: 13px; }
+.resume-main .toolbar { margin-bottom: 10px; }
+.resume-doc {
+  background: #fff; color: #111; border: 1px solid var(--border); border-radius: 6px; box-shadow: var(--shadow);
+  padding: 36px 44px; max-width: 850px; font: 10.5pt/1.38 Calibri, Carlito, "Segoe UI", Arial, sans-serif; outline: none;
+}
+.resume-doc:focus { border-color: var(--accent); }
+.resume-doc h1 { font-size: 20pt; margin: 0; letter-spacing: -.01em; }
+.resume-doc h2 { font-size: 12pt; margin: 14px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #bbb; }
+.resume-doc p { margin: 2px 0; }
+.resume-doc ul { margin: 3px 0 6px; padding-left: 18px; }
+.resume-doc li { margin: 2px 0; }
+.resume-doc .r-headline { font-weight: 600; color: #333; }
+.resume-doc .r-contact { color: #444; margin-bottom: 6px; }
+.resume-doc .r-role { margin-top: 8px; break-inside: avoid-page; }
+.resume-doc .r-meta { color: #444; }
+.resume-doc .r-earlier { margin-top: 8px; }
+@media (max-width: 860px) {
+  .resume-layout { grid-template-columns: 1fr; }
+  .resume-side { position: static; max-height: none; }
+  .resume-doc { padding: 20px 16px; }
+}
+@media print {
+  @page { margin: 14mm 14mm; }
+  body { background: #fff; }
+  body * { visibility: hidden; }
+  .top, #toast { display: none; }
+  #resume-doc, #resume-doc * { visibility: visible; }
+  #resume-doc { position: absolute; left: 0; top: 0; border: 0; box-shadow: none; padding: 0; max-width: none; width: 100%; }
+  main { padding: 0; }
+}
+[hidden] { display: none !important; }
+.resume-main .toolbar #r-status { flex-basis: 100%; margin: 0 0 4px; }
+.bcard.wide { grid-column: 1 / -1; }
+.bcard ul.cols { columns: 2 300px; column-gap: 24px; }
+.bcard ul.cols li { break-inside: avoid; }
