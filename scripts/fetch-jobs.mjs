@@ -5,6 +5,8 @@
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { compileProfile, scoreJob, titleLooksRelevant, tierOf } from './lib/score.mjs';
+// Every source below is run by the employer itself (its applicant-tracking
+// board or official careers API), so each link goes to the employer's posting.
 
 const ROOT = new URL('..', import.meta.url);
 const OUT = new URL('data/jobs.json', ROOT);
@@ -16,15 +18,25 @@ const profile = JSON.parse(await readFile(new URL('config/profile.json', ROOT), 
 const sources = JSON.parse(await readFile(new URL('config/sources.json', ROOT), 'utf8'));
 const cp = compileProfile(profile);
 const QUERIES = profile.searchQueries;
-const WORKDAY_QUERIES = ['technical writer', 'documentation', 'content design', 'technical publications'];
-const WORKDAY_GAP_MS = 1200;
+// Workday throttles cloud IPs hard, so it gets few, slow requests: three broad
+// searches per tenant, descriptions only for the strongest titles, one tenant at a time.
+const WORKDAY_QUERIES = ['writer documentation', 'content', 'learning'];
+const WORKDAY_GAP_MS = 3000;
+const WORKDAY_DETAILS = 6;
+let workdayBlockedStreak = 0;
 const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 
 // Each source counts how many postings it looked at, so the Sources tab can
 // tell "responded but nothing relevant" apart from "returned nothing at all".
 import { AsyncLocalStorage } from 'node:async_hooks';
 const counter = new AsyncLocalStorage();
-const scanned = (arr) => { const c = counter.getStore(); if (c && Array.isArray(arr)) c.n += arr.length; };
+const scanned = (arr) => {
+  const c = counter.getStore();
+  if (c && Array.isArray(arr)) {
+    c.n += arr.length;
+    for (const x of arr) if (c.samples.length < 4) { const t = x?.title || x?.text || x?.name || x?.Title || x?.position || x?.jobTitle; if (t) c.samples.push(t); }
+  }
+};
 
 // ---------- helpers ----------
 
@@ -170,6 +182,7 @@ const adapters = {
   },
 
   async workday(w) {
+    if (workdayBlockedStreak >= 3) throw new Error('skipped: Workday is rate-limiting this runner');
     const api = `https://${w.host}/wday/cxs/${w.tenant}/${w.site}`;
     const web = w.webBase || `https://${w.host}/en-US/${w.site}`;
     const headers = { Origin: `https://${w.host}`, Referer: `${web}`, 'User-Agent': BROWSER_UA, 'Accept-Language': 'en-US,en;q=0.9' };
@@ -181,10 +194,12 @@ const adapters = {
       for (const j of data.jobPostings || []) if (j.externalPath && titleLooksRelevant(cp, j.title)) seen.set(j.externalPath, j);
     }
     const jobs = [...seen.values()];
-    // Pull descriptions (one extra call each) so keyword and location scoring has something to read.
+    const strongest = new Set(jobs.map((j) => ({ j, s: scoreJob(cp, { title: j.title, location: j.locationsText }) }))
+      .filter((x) => x.s).sort((a, b) => b.s.score - a.s.score).slice(0, WORKDAY_DETAILS).map((x) => x.j));
+    // Descriptions (one extra call each) feed keyword, domain and visa detection.
     return pool(jobs, 1, async (j) => {
       let description = '', location = j.locationsText || '', remote = /remote/i.test(j.remoteType || '');
-      try {
+      if (strongest.has(j)) try {
         await sleep(WORKDAY_GAP_MS);
         const d = await http(`${api}${j.externalPath}`, { headers });
         const info = d.jobPostingInfo || {};
@@ -208,7 +223,7 @@ const adapters = {
 
   async remotive() {
     const seen = new Map();
-    for (const q of ['technical writer', 'documentation', 'content design', 'developer experience']) {
+    for (const q of ['technical writer', 'documentation', 'content design', 'instructional design', 'knowledge management', 'AI content']) {
       const data = await http(`https://remotive.com/api/remote-jobs?search=${encodeURIComponent(q)}&limit=100`);
       scanned(data.jobs);
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.id, j);
@@ -222,7 +237,7 @@ const adapters = {
 
   async jobicy() {
     const seen = new Map();
-    for (const tag of ['technical writer', 'documentation', 'content design']) {
+    for (const tag of ['technical writer', 'documentation', 'content design', 'instructional design']) {
       const data = await http(`https://jobicy.com/api/v2/remote-jobs?count=50&tag=${encodeURIComponent(tag)}`);
       scanned(data.jobs);
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.jobTitle)) seen.set(j.id, j);
@@ -246,7 +261,7 @@ const adapters = {
 
   async himalayas() {
     const seen = new Map();
-    for (const q of ['technical writer', 'documentation', 'content design']) {
+    for (const q of ['technical writer', 'documentation', 'content design', 'instructional designer', 'learning']) {
       const data = await http(`https://himalayas.app/jobs/api/search?q=${encodeURIComponent(q)}`);
       scanned(data.jobs);
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.guid || j.applicationLink, j);
@@ -265,7 +280,7 @@ const adapters = {
 
   async amazon() {
     const seen = new Map();
-    for (const q of QUERIES.slice(0, 5)) {
+    for (const q of QUERIES) {
       const data = await http(`https://www.amazon.jobs/en/search.json?base_query=${encodeURIComponent(q)}&normalized_country_code%5B%5D=IND&result_limit=100&sort=recent`, { headers: { 'User-Agent': BROWSER_UA } });
       scanned(data.jobs);
       for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.id_icims || j.id, j);
@@ -332,19 +347,22 @@ const report = [];
 const raw = [];
 async function runTask(t) {
   const t0 = Date.now();
-  const c = { n: 0 };
+  const c = { n: 0, samples: [] };
   try {
     const jobs = await counter.run(c, () => adapters[t.kind](t.key));
     raw.push(...jobs.map((j) => ({ ...j, source: t.label })));
-    report.push({ source: t.label, ok: true, scanned: c.n, found: jobs.length, ms: Date.now() - t0 });
+    report.push({ source: t.label, ok: true, scanned: c.n, found: jobs.length, ms: Date.now() - t0, samples: c.samples });
+    if (t.kind === 'workday') workdayBlockedStreak = 0;
   } catch (e) {
-    report.push({ source: t.label, ok: false, scanned: c.n, found: 0, error: String(e.cause?.code || e.message || e).slice(0, 120), ms: Date.now() - t0 });
+    const error = String(e.cause?.code || e.message || e).slice(0, 120);
+    report.push({ source: t.label, ok: false, scanned: c.n, found: 0, error, ms: Date.now() - t0 });
+    if (t.kind === 'workday' && /429/.test(error)) workdayBlockedStreak++;
   }
 }
 // Workday rate-limits hard, so those tenants go one at a time (two lanes).
 await Promise.all([
   pool(selected.filter((t) => t.kind !== 'workday'), 8, runTask),
-  pool(selected.filter((t) => t.kind === 'workday'), 2, runTask),
+  pool(selected.filter((t) => t.kind === 'workday'), 1, runTask),
 ]);
 
 const now = new Date();
@@ -355,8 +373,10 @@ for (const j of raw) {
   if (!j.title || !j.url) continue;
   const s = scoreJob(cp, j);
   if (!s || s.score < profile.minScore) { dropped.score++; continue; }
-  // Out-of-region roles stay only when the title is a strong leadership match.
-  if (s.fit === 'elsewhere' && s.score < 45) { dropped.score++; continue; }
+  // Roles outside India stay when the employer's posting offers visa sponsorship
+  // (fit "global-visa"), or, for reference, when the title is a strong leadership
+  // match and the posting doesn't rule sponsorship out.
+  if (s.fit === 'elsewhere' && (s.score < 45 || s.visa === 'no')) { dropped.score++; continue; }
   if (j.postedAt && Date.parse(j.postedAt) < cutoff) { dropped.age++; continue; }
   const prev = prevById.get(j.id);
   const job = {
@@ -375,7 +395,12 @@ for (const j of raw) {
     tier: tierOf(s.score),
     reasons: s.reasons,
     skills: s.skills,
+    domains: s.domains,
+    visa: s.visa,
+    visaEvidence: s.visaEvidence,
     snippet: (j.description || '').slice(0, 420),
+    // Kept for the resume tailor, which matches resume bullets to the posting.
+    description: (j.description || '').slice(0, 6000),
   };
   // The same role is often cross-posted (aggregator + company board). Keep the higher score.
   const key = `${job.company.toLowerCase().replace(/\W/g, '')}|${job.title.toLowerCase().replace(/\W/g, '')}|${job.fit}`;
@@ -385,6 +410,7 @@ for (const j of raw) {
 }
 
 const jobs = [...byKey.values()].sort((a, b) => b.score - a.score || (Date.parse(b.postedAt || b.firstSeen) - Date.parse(a.postedAt || a.firstSeen)));
+for (const r of report) if (r.found) delete r.samples;
 report.sort((a, b) => Number(a.ok) - Number(b.ok) || b.found - a.found || a.source.localeCompare(b.source));
 
 const output = {
@@ -412,6 +438,7 @@ if (only.length) {
 
 const failed = report.filter((r) => !r.ok);
 console.log(`Sources OK ${output.stats.sourcesOk}/${report.length}; raw title matches ${raw.length}; kept ${jobs.length} (dropped ${JSON.stringify(dropped)}) in ${(output.durationMs / 1000).toFixed(1)}s`);
-for (const r of report.filter((r) => r.ok)) console.log(`  ✓ ${r.source}: ${r.found} relevant of ${r.scanned} scanned`);
+for (const r of report.filter((r) => r.ok)) console.log(`  ✓ ${r.source}: ${r.found} relevant of ${r.scanned} scanned${!r.found && r.samples?.length ? ` e.g. ${r.samples.join(' | ')}` : ''}`);
+console.log(`Global roles with visa sponsorship: ${jobs.filter((j) => j.fit === 'global-visa').length}`);
 if (failed.length) console.log(`Failed: ${failed.map((r) => `${r.source} (${r.error})`).join(', ')}`);
 for (const j of jobs.slice(0, 25)) console.log(`  ${String(j.score).padStart(3)} ${j.tier.padEnd(9)} ${j.title} — ${j.company} — ${j.locationLabel}`);

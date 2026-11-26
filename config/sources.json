@@ -1,5 +1,5 @@
 {
-  "_comment": "Companies to scan. Wrong or retired slugs fail quietly and show up as errors on the Sources tab, so it is safe to add guesses. Workday entries are {name, host, tenant, site} from a careers URL like https://HOST/en-US/SITE.",
+  "_comment": "Only employer-run sources are scanned: company applicant-tracking boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) and official careers APIs (Amazon, Microsoft, Oracle). Third-party aggregators are excluded so every posting links to the employer's own site. Wrong slugs fail quietly and show on the Sources tab.",
   "greenhouse": [
     "anthropic",
     "databricks",
@@ -42,7 +42,40 @@
     "smartsheet",
     "toast",
     "brex",
-    "robinhood"
+    "robinhood",
+    "coursera",
+    "udemy",
+    "duolingo",
+    "pluralsight",
+    "datacamp",
+    "scaleai",
+    "huggingface",
+    "sambanova",
+    "cerebrassystems",
+    "groq",
+    "sifive",
+    "tenstorrent",
+    "lightmatter",
+    "ampere",
+    "adyen",
+    "monzo",
+    "transferwise",
+    "n26",
+    "personio",
+    "celonis",
+    "getyourguide",
+    "hellofresh",
+    "booking",
+    "spotify",
+    "shopify",
+    "atlassian",
+    "grammarly",
+    "deepmind",
+    "miro",
+    "contentsquare",
+    "dataiku",
+    "mollie",
+    "bitpanda"
   ],
   "lever": [
     "palantir",
@@ -55,7 +88,12 @@
     "paytm",
     "mindtickle",
     "binance",
-    "kraken"
+    "kraken",
+    "upgrad",
+    "scaler",
+    "simplilearn",
+    "unacademy",
+    "mistral"
   ],
   "ashby": [
     "openai",
@@ -79,7 +117,23 @@
     "neon",
     "snyk",
     "writer",
-    "harvey"
+    "harvey",
+    "huggingface",
+    "synthesia",
+    "speechify",
+    "jasper",
+    "typeface",
+    "together-ai",
+    "cognition",
+    "decagon",
+    "sierra",
+    "deepl",
+    "pitch",
+    "helsing",
+    "synthflow",
+    "parloa",
+    "n8n",
+    "langfuse"
   ],
   "smartrecruiters": [
     "Visa",
@@ -93,7 +147,10 @@
     "PublicisSapient",
     "Canva",
     "Ubisoft2",
-    "LinkedIn3"
+    "LinkedIn3",
+    "Infineon",
+    "Lattice",
+    "Tessolve"
   ],
   "workday": [
     {
@@ -269,13 +326,88 @@
       "host": "synopsys.wd1.myworkdayjobs.com",
       "tenant": "synopsys",
       "site": "Careers"
+    },
+    {
+      "name": "Marvell",
+      "host": "marvell.wd1.myworkdayjobs.com",
+      "tenant": "marvell",
+      "site": "MarvellCareers"
+    },
+    {
+      "name": "Applied Materials",
+      "host": "amat.wd1.myworkdayjobs.com",
+      "tenant": "amat",
+      "site": "External"
+    },
+    {
+      "name": "GlobalFoundries",
+      "host": "globalfoundries.wd1.myworkdayjobs.com",
+      "tenant": "globalfoundries",
+      "site": "External"
+    },
+    {
+      "name": "onsemi",
+      "host": "onsemi.wd5.myworkdayjobs.com",
+      "tenant": "onsemi",
+      "site": "onsemi"
+    },
+    {
+      "name": "Lam Research",
+      "host": "lamresearch.wd1.myworkdayjobs.com",
+      "tenant": "lamresearch",
+      "site": "LAM"
+    },
+    {
+      "name": "KLA",
+      "host": "kla.wd1.myworkdayjobs.com",
+      "tenant": "kla",
+      "site": "Search"
+    },
+    {
+      "name": "Keysight",
+      "host": "keysight.wd5.myworkdayjobs.com",
+      "tenant": "keysight",
+      "site": "Keysight"
+    },
+    {
+      "name": "Silicon Labs",
+      "host": "silabs.wd1.myworkdayjobs.com",
+      "tenant": "silabs",
+      "site": "SiliconlabsCareers"
+    },
+    {
+      "name": "Renesas",
+      "host": "renesas.wd3.myworkdayjobs.com",
+      "tenant": "renesas",
+      "site": "Renesas_External"
+    },
+    {
+      "name": "Western Digital",
+      "host": "wdc.wd1.myworkdayjobs.com",
+      "tenant": "wdc",
+      "site": "WD_Careers"
+    },
+    {
+      "name": "Microchip",
+      "host": "wd5.myworkdaysite.com",
+      "tenant": "microchiptechnology",
+      "site": "External",
+      "webBase": "https://wd5.myworkdaysite.com/en-US/recruiting/microchiptechnology/External"
+    },
+    {
+      "name": "Skillsoft",
+      "host": "skillsoft.wd3.myworkdayjobs.com",
+      "tenant": "skillsoft",
+      "site": "Skillsoft"
+    },
+    {
+      "name": "Pearson",
+      "host": "pearson.wd3.myworkdayjobs.com",
+      "tenant": "pearson",
+      "site": "PearsonCareers"
     }
   ],
   "aggregators": [
-    "remotive",
-    "jobicy",
-    "remoteok",
-    "himalayas",
     "amazon",
     "microsoft",
     "oracle"

@@ -15,6 +15,13 @@ export function compileProfile(profile) {
     docsWordsRe: rx(profile.docsWords || 'doc'),
     seniorityRe: rx(profile.seniority.pattern),
     keywords: profile.keywords.map(rule),
+    domains: (profile.domains || []).map((dm) => ({
+      ...dm,
+      re: new RegExp(dm.pattern, 'gi'),
+      titleRe: dm.titleBoost ? rx(dm.titleBoost) : null,
+      companyRe: dm.companies ? rx(dm.companies) : null,
+    })),
+    visa: profile.visa ? { ...profile.visa, posRe: rx(profile.visa.positive), negRe: rx(profile.visa.negative) } : null,
     loc: {
       ...profile.locations,
       preferred: profile.locations.preferred.map(rule),
@@ -87,11 +94,51 @@ export function scoreJob(cp, job) {
   }
   score += Math.min(kw, cp.keywordCap);
 
-  const loc = classifyLocation(cp, job.location, { remote: job.remote, text: job.description || '' });
+  let loc = classifyLocation(cp, job.location, { remote: job.remote, text: job.description || '' });
+  const visa = visaStatus(cp, job.description || '');
+  // A role outside India is only realistic if the employer says it sponsors visas.
+  if ((loc.fit === 'elsewhere' || loc.fit === 'remote-restricted') && visa.status === 'yes') {
+    loc = { ...loc, fit: 'global-visa', weight: cp.visa.globalWeight, label: `${loc.label} · visa sponsorship` };
+    reasons.push('Visa sponsorship offered');
+  }
   score += loc.weight;
 
   score = Math.max(0, Math.min(100, Math.round(score)));
-  return { score, fit: loc.fit, locationLabel: loc.label, remote: loc.remote, reasons, skills };
+  return { score, fit: loc.fit, locationLabel: loc.label, remote: loc.remote, reasons, skills, domains: detectDomains(cp, job), visa: visa.status, visaEvidence: visa.evidence };
+}
+
+// Reads the employer's own posting text for an explicit sponsorship statement.
+// "no" wins over "yes" so "relocation support, but we cannot sponsor visas" is a no.
+export function visaStatus(cp, text) {
+  if (!cp.visa || !text) return { status: 'unknown', evidence: '' };
+  const quote = (m) => {
+    const i = Math.max(0, m.index - 60);
+    return text.slice(i, m.index + m[0].length + 60).replace(/\s+/g, ' ').trim();
+  };
+  const neg = text.match(cp.visa.negRe);
+  if (neg) return { status: 'no', evidence: quote(neg) };
+  const pos = text.match(cp.visa.posRe);
+  if (pos) return { status: 'yes', evidence: quote(pos) };
+  return { status: 'unknown', evidence: '' };
+}
+
+// Tags a job with the focus areas it belongs to (AI × TechComm, Learning, Semiconductors).
+export function detectDomains(cp, job) {
+  const title = job.title || '';
+  const text = `${title}\n${job.description || ''}`;
+  const out = [];
+  for (const dm of cp.domains) {
+    let hit = false;
+    if (dm.companyRe && dm.companyRe.test(job.company || '')) hit = true;
+    if (!hit && dm.titleRe && dm.titleRe.test(title)) hit = true;
+    if (!hit) {
+      const src = dm.field === 'title' ? title : text;
+      const found = new Set((src.match(dm.re) || []).map((m) => m.toLowerCase()));
+      hit = found.size >= (dm.minHits || 1);
+    }
+    if (hit) out.push(dm.id);
+  }
+  return out;
 }
 
 export function tierOf(score) {
