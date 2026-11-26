@@ -130,17 +130,55 @@ function renderDiscover() {
   const all = data.jobs;
   const newCount = all.filter(isNew).length;
   const visible = all.filter((j) => ['india', 'remote', 'global-visa'].includes(j.fit));
-  $('#summary').innerHTML = [
-    [visible.filter((j) => j.fit === 'india').length, 'In India'],
-    [visible.filter((j) => (j.domains || []).includes('ai')).length, 'AI × TechComm'],
-    [all.filter((j) => j.fit === 'global-visa').length, 'Global, visa sponsored'],
-    [visible.filter((j) => j.tier === 'excellent').length, 'Excellent matches'],
-    [newCount, 'New since last check'],
-  ].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+  const counts = {
+    india: visible.filter((j) => j.fit === 'india').length,
+    ai: visible.filter((j) => (j.domains || []).includes('ai')).length,
+    visa: all.filter((j) => j.fit === 'global-visa').length,
+    excellent: visible.filter((j) => j.tier === 'excellent').length,
+    new: visible.filter(isNew).length,
+  };
+  const active = activePreset();
+  $('#summary').innerHTML = STAT_PRESETS.map((p) => `
+    <button type="button" class="stat${active === p.id ? ' active' : ''}" data-preset="${p.id}" aria-pressed="${active === p.id}"
+      title="${active === p.id ? 'Click again to clear this filter' : `Show the ${counts[p.id]} ${esc(p.label.toLowerCase())}`}">
+      <b>${counts[p.id]}</b><span>${esc(p.label)}</span>
+    </button>`).join('');
   $('#list').innerHTML = jobs.length
     ? jobs.map(jobCard).join('')
     : `<div class="empty">${data.jobs.length ? 'No roles match these filters. Try <b>Everywhere</b> or <b>Any date</b>.' : 'No job data yet. The first scan runs a few minutes after the GitHub Action is enabled.'}</div>`;
   $('#c-discover').textContent = jobs.length;
+}
+
+// Summary cards double as one-click filters. Each preset resets the other
+// filters so the list matches the number on the card.
+const FILTER_DEFAULTS = { q: '', loc: 'default', domain: 'all', src: 'all', tier: 'all', age: '0', onlyNew: false };
+const STAT_PRESETS = [
+  { id: 'india', label: 'In India', set: { loc: 'india' } },
+  { id: 'ai', label: 'AI × TechComm', set: { domain: 'ai' } },
+  { id: 'visa', label: 'Global, visa sponsored', set: { loc: 'visa' } },
+  { id: 'excellent', label: 'Excellent matches', set: { tier: 'excellent' } },
+  { id: 'new', label: 'New since last check', set: { onlyNew: true } },
+];
+function activePreset() {
+  for (const p of STAT_PRESETS) {
+    const want = { ...FILTER_DEFAULTS, ...p.set };
+    if (Object.keys(want).every((k) => String(ui[k]) === String(want[k]))) return p.id;
+  }
+  return null;
+}
+const FILTER_CONTROLS = { 'f-q': 'q', 'f-loc': 'loc', 'f-domain': 'domain', 'f-src': 'src', 'f-tier': 'tier', 'f-age': 'age', 'f-sort': 'sort', 'f-new': 'onlyNew', 'f-hidden': 'showHidden' };
+function syncFilterControls() {
+  for (const [id, key] of Object.entries(FILTER_CONTROLS)) {
+    const el = $('#' + id);
+    if (el.type === 'checkbox') el.checked = !!ui[key]; else el.value = ui[key];
+  }
+}
+function saveUi() { try { localStorage.setItem(STORE_KEY + '.ui', JSON.stringify({ ...ui, q: '' })); } catch { /* optional */ } }
+function applyPreset(id) {
+  const p = STAT_PRESETS.find((x) => x.id === id);
+  Object.assign(ui, FILTER_DEFAULTS, activePreset() === id ? {} : p.set);
+  syncFilterControls(); saveUi(); renderDiscover();
+  $('#list').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 // ---------- pipeline ----------
@@ -235,16 +273,18 @@ function renderSources() {
 function bind() {
   document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));
 
-  const map = { 'f-q': 'q', 'f-loc': 'loc', 'f-domain': 'domain', 'f-src': 'src', 'f-tier': 'tier', 'f-age': 'age', 'f-sort': 'sort', 'f-new': 'onlyNew', 'f-hidden': 'showHidden' };
-  for (const [id, key] of Object.entries(map)) {
+  syncFilterControls();
+  for (const [id, key] of Object.entries(FILTER_CONTROLS)) {
     const el = $('#' + id);
-    if (el.type === 'checkbox') el.checked = !!ui[key]; else el.value = ui[key];
     el.addEventListener(el.type === 'search' ? 'input' : 'change', () => {
       ui[key] = el.type === 'checkbox' ? el.checked : el.value;
-      try { localStorage.setItem(STORE_KEY + '.ui', JSON.stringify({ ...ui, q: '' })); } catch { /* optional */ }
-      renderDiscover();
+      saveUi(); renderDiscover();
     });
   }
+  $('#summary').addEventListener('click', (e) => {
+    const card = e.target.closest('[data-preset]');
+    if (card) applyPreset(card.dataset.preset);
+  });
   $('#mark-seen').addEventListener('click', () => { store.seenAt = new Date().toISOString(); save(); renderDiscover(); toast('All roles marked as seen'); });
 
   $('#list').addEventListener('click', (e) => {
