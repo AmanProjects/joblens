@@ -1,0 +1,1679 @@
+{
+ "generatedAt": "2026-11-26T07:16:42.050Z",
+ "durationMs": 10506,
+ "profile": {
+  "headline": "Manager, Content Design · Content Operations · Technical Communication · Developer Experience",
+  "summary": "20+ years in documentation, 10+ years managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Content operations, governance, API/developer docs, DITA, and AI/MCP-powered documentation tooling.",
+  "homeCity": "Hyderabad",
+  "queries": [
+   "technical writer",
+   "documentation manager",
+   "content design",
+   "technical writing manager",
+   "technical publications",
+   "content operations",
+   "developer documentation",
+   "information developer"
+  ]
+ },
+ "stats": {
+  "sourcesTried": 163,
+  "sourcesOk": 94,
+  "rawMatches": 130,
+  "kept": 23,
+  "dropped": {
+   "score": 98,
+   "age": 5,
+   "dup": 4
+  }
+ },
+ "sources": [
+  {
+   "source": "Ashby · glean",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 13
+  },
+  {
+   "source": "Ashby · mistral",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 93
+  },
+  {
+   "source": "Ashby · retool",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 14
+  },
+  {
+   "source": "Ashby · sourcegraph",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 89
+  },
+  {
+   "source": "Greenhouse · amplitude",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 51
+  },
+  {
+   "source": "Greenhouse · browserstack",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 37
+  },
+  {
+   "source": "Greenhouse · clickhouse",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 41
+  },
+  {
+   "source": "Greenhouse · cohesity",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 33
+  },
+  {
+   "source": "Greenhouse · confluent",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 50
+  },
+  {
+   "source": "Greenhouse · couchbase",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 34
+  },
+  {
+   "source": "Greenhouse · dbtlabsinc",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 37
+  },
+  {
+   "source": "Greenhouse · harness",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 40
+  },
+  {
+   "source": "Greenhouse · hashicorp",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 34
+  },
+  {
+   "source": "Greenhouse · hasura",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 37
+  },
+  {
+   "source": "Greenhouse · highspot",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 34
+  },
+  {
+   "source": "Greenhouse · instabase",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 43
+  },
+  {
+   "source": "Greenhouse · nutanix",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 35
+  },
+  {
+   "source": "Greenhouse · phonepe",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 43
+  },
+  {
+   "source": "Greenhouse · postman",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 74
+  },
+  {
+   "source": "Greenhouse · redis",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 39
+  },
+  {
+   "source": "Greenhouse · sprinklr",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 32
+  },
+  {
+   "source": "Greenhouse · tekion",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 44
+  },
+  {
+   "source": "Greenhouse · thoughtspot",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 91
+  },
+  {
+   "source": "Greenhouse · uipath",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 36
+  },
+  {
+   "source": "Lever · atlan",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 8
+  },
+  {
+   "source": "Lever · chargebee",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 7
+  },
+  {
+   "source": "Lever · clevertap",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 1917
+  },
+  {
+   "source": "Lever · gojek",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 9
+  },
+  {
+   "source": "Lever · jupiter",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 1980
+  },
+  {
+   "source": "Lever · kong",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 30
+  },
+  {
+   "source": "Lever · leadsquared",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 16
+  },
+  {
+   "source": "Lever · plaid",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 17
+  },
+  {
+   "source": "Lever · razorpay",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 165
+  },
+  {
+   "source": "Lever · sharechat",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 2814
+  },
+  {
+   "source": "Lever · swiggy",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 300
+  },
+  {
+   "source": "Lever · upstox",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 568
+  },
+  {
+   "source": "Lever · whatfix",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 9
+  },
+  {
+   "source": "Lever · zepto",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 404",
+   "ms": 890
+  },
+  {
+   "source": "SmartRecruiters · Western Digital",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 400",
+   "ms": 386
+  },
+  {
+   "source": "Workday · Adobe",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 47
+  },
+  {
+   "source": "Workday · AMD",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 54
+  },
+  {
+   "source": "Workday · Analog Devices",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 55
+  },
+  {
+   "source": "Workday · Arm",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 57
+  },
+  {
+   "source": "Workday · Autodesk",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 53
+  },
+  {
+   "source": "Workday · Blackbaud",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 42
+  },
+  {
+   "source": "Workday · Broadcom",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 46
+  },
+  {
+   "source": "Workday · Cadence",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 52
+  },
+  {
+   "source": "Workday · Citi",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 115
+  },
+  {
+   "source": "Workday · CrowdStrike",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 127
+  },
+  {
+   "source": "Workday · Dell",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 43
+  },
+  {
+   "source": "Workday · HP",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 62
+  },
+  {
+   "source": "Workday · Intel",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 42
+  },
+  {
+   "source": "Workday · Mastercard",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 51
+  },
+  {
+   "source": "Workday · Microchip",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 422",
+   "ms": 131
+  },
+  {
+   "source": "Workday · Micron",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 42
+  },
+  {
+   "source": "Workday · Morgan Stanley",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 65
+  },
+  {
+   "source": "Workday · NVIDIA",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 41
+  },
+  {
+   "source": "Workday · NXP",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 648
+  },
+  {
+   "source": "Workday · Palo Alto Networks",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 64
+  },
+  {
+   "source": "Workday · PTC",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 44
+  },
+  {
+   "source": "Workday · Qualcomm",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 109
+  },
+  {
+   "source": "Workday · Red Hat",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 50
+  },
+  {
+   "source": "Workday · Salesforce",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 71
+  },
+  {
+   "source": "Workday · Siemens EDA",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 62
+  },
+  {
+   "source": "Workday · Splunk / Cisco",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 63
+  },
+  {
+   "source": "Workday · Synopsys",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 44
+  },
+  {
+   "source": "Workday · Thomson Reuters",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 51
+  },
+  {
+   "source": "Workday · Workday",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 46
+  },
+  {
+   "source": "Workday · Zoom",
+   "ok": false,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 134
+  },
+  {
+   "source": "Himalayas",
+   "ok": true,
+   "found": 38,
+   "ms": 1306
+  },
+  {
+   "source": "Greenhouse · elastic",
+   "ok": true,
+   "found": 11,
+   "ms": 654
+  },
+  {
+   "source": "Greenhouse · fivetran",
+   "ok": true,
+   "found": 6,
+   "ms": 159
+  },
+  {
+   "source": "Ashby · supabase",
+   "ok": true,
+   "found": 5,
+   "ms": 31
+  },
+  {
+   "source": "Greenhouse · anthropic",
+   "ok": true,
+   "found": 5,
+   "ms": 801
+  },
+  {
+   "source": "Greenhouse · databricks",
+   "ok": true,
+   "found": 5,
+   "ms": 829
+  },
+  {
+   "source": "Greenhouse · datadog",
+   "ok": true,
+   "found": 4,
+   "ms": 430
+  },
+  {
+   "source": "Greenhouse · figma",
+   "ok": true,
+   "found": 4,
+   "ms": 263
+  },
+  {
+   "source": "Greenhouse · samsara",
+   "ok": true,
+   "found": 4,
+   "ms": 283
+  },
+  {
+   "source": "Ashby · cohere",
+   "ok": true,
+   "found": 3,
+   "ms": 45
+  },
+  {
+   "source": "Ashby · harvey",
+   "ok": true,
+   "found": 3,
+   "ms": 117
+  },
+  {
+   "source": "Greenhouse · canonical",
+   "ok": true,
+   "found": 3,
+   "ms": 155
+  },
+  {
+   "source": "Greenhouse · okta",
+   "ok": true,
+   "found": 3,
+   "ms": 466
+  },
+  {
+   "source": "Lever · palantir",
+   "ok": true,
+   "found": 3,
+   "ms": 214
+  },
+  {
+   "source": "Oracle",
+   "ok": true,
+   "found": 3,
+   "ms": 5058
+  },
+  {
+   "source": "Ashby · linear",
+   "ok": true,
+   "found": 2,
+   "ms": 38
+  },
+  {
+   "source": "Ashby · modal",
+   "ok": true,
+   "found": 2,
+   "ms": 21
+  },
+  {
+   "source": "Greenhouse · gitlab",
+   "ok": true,
+   "found": 2,
+   "ms": 415
+  },
+  {
+   "source": "Greenhouse · mongodb",
+   "ok": true,
+   "found": 2,
+   "ms": 511
+  },
+  {
+   "source": "Greenhouse · robinhood",
+   "ok": true,
+   "found": 2,
+   "ms": 174
+  },
+  {
+   "source": "Greenhouse · smartsheet",
+   "ok": true,
+   "found": 2,
+   "ms": 73
+  },
+  {
+   "source": "Greenhouse · stripe",
+   "ok": true,
+   "found": 2,
+   "ms": 590
+  },
+  {
+   "source": "Jobicy",
+   "ok": true,
+   "found": 2,
+   "ms": 711
+  },
+  {
+   "source": "Ashby · anyscale",
+   "ok": true,
+   "found": 1,
+   "ms": 24
+  },
+  {
+   "source": "Ashby · elevenlabs",
+   "ok": true,
+   "found": 1,
+   "ms": 34
+  },
+  {
+   "source": "Ashby · openai",
+   "ok": true,
+   "found": 1,
+   "ms": 338
+  },
+  {
+   "source": "Ashby · perplexity",
+   "ok": true,
+   "found": 1,
+   "ms": 88
+  },
+  {
+   "source": "Ashby · pinecone",
+   "ok": true,
+   "found": 1,
+   "ms": 17
+  },
+  {
+   "source": "Ashby · sentry",
+   "ok": true,
+   "found": 1,
+   "ms": 81
+  },
+  {
+   "source": "Ashby · temporal",
+   "ok": true,
+   "found": 1,
+   "ms": 32
+  },
+  {
+   "source": "Greenhouse · chainguard",
+   "ok": true,
+   "found": 1,
+   "ms": 98
+  },
+  {
+   "source": "Greenhouse · cloudflare",
+   "ok": true,
+   "found": 1,
+   "ms": 903
+  },
+  {
+   "source": "Greenhouse · rubrik",
+   "ok": true,
+   "found": 1,
+   "ms": 243
+  },
+  {
+   "source": "Greenhouse · toast",
+   "ok": true,
+   "found": 1,
+   "ms": 187
+  },
+  {
+   "source": "Greenhouse · wizinc",
+   "ok": true,
+   "found": 1,
+   "ms": 89
+  },
+  {
+   "source": "Greenhouse · yugabyte",
+   "ok": true,
+   "found": 1,
+   "ms": 59
+  },
+  {
+   "source": "Lever · hevodata",
+   "ok": true,
+   "found": 1,
+   "ms": 75
+  },
+  {
+   "source": "Amazon",
+   "ok": true,
+   "found": 0,
+   "ms": 1370
+  },
+  {
+   "source": "Ashby · deel",
+   "ok": true,
+   "found": 0,
+   "ms": 18
+  },
+  {
+   "source": "Ashby · langchain",
+   "ok": true,
+   "found": 0,
+   "ms": 33
+  },
+  {
+   "source": "Ashby · neon",
+   "ok": true,
+   "found": 0,
+   "ms": 14
+  },
+  {
+   "source": "Ashby · notion",
+   "ok": true,
+   "found": 0,
+   "ms": 84
+  },
+  {
+   "source": "Ashby · posthog",
+   "ok": true,
+   "found": 0,
+   "ms": 33
+  },
+  {
+   "source": "Ashby · ramp",
+   "ok": true,
+   "found": 0,
+   "ms": 85
+  },
+  {
+   "source": "Ashby · replit",
+   "ok": true,
+   "found": 0,
+   "ms": 25
+  },
+  {
+   "source": "Ashby · snyk",
+   "ok": true,
+   "found": 0,
+   "ms": 22
+  },
+  {
+   "source": "Ashby · vercel",
+   "ok": true,
+   "found": 0,
+   "ms": 14
+  },
+  {
+   "source": "Ashby · writer",
+   "ok": true,
+   "found": 0,
+   "ms": 23
+  },
+  {
+   "source": "Greenhouse · acquia",
+   "ok": true,
+   "found": 0,
+   "ms": 42
+  },
+  {
+   "source": "Greenhouse · airbnb",
+   "ok": true,
+   "found": 0,
+   "ms": 270
+  },
+  {
+   "source": "Greenhouse · airtable",
+   "ok": true,
+   "found": 0,
+   "ms": 43
+  },
+  {
+   "source": "Greenhouse · appian",
+   "ok": true,
+   "found": 0,
+   "ms": 125
+  },
+  {
+   "source": "Greenhouse · brex",
+   "ok": true,
+   "found": 0,
+   "ms": 124
+  },
+  {
+   "source": "Greenhouse · coinbase",
+   "ok": true,
+   "found": 0,
+   "ms": 306
+  },
+  {
+   "source": "Greenhouse · contentful",
+   "ok": true,
+   "found": 0,
+   "ms": 62
+  },
+  {
+   "source": "Greenhouse · dropbox",
+   "ok": true,
+   "found": 0,
+   "ms": 153
+  },
+  {
+   "source": "Greenhouse · druva",
+   "ok": true,
+   "found": 0,
+   "ms": 60
+  },
+  {
+   "source": "Greenhouse · grafanalabs",
+   "ok": true,
+   "found": 0,
+   "ms": 140
+  },
+  {
+   "source": "Greenhouse · gusto",
+   "ok": true,
+   "found": 0,
+   "ms": 111
+  },
+  {
+   "source": "Greenhouse · intercom",
+   "ok": true,
+   "found": 0,
+   "ms": 135
+  },
+  {
+   "source": "Greenhouse · lucidsoftware",
+   "ok": true,
+   "found": 0,
+   "ms": 56
+  },
+  {
+   "source": "Greenhouse · mixpanel",
+   "ok": true,
+   "found": 0,
+   "ms": 79
+  },
+  {
+   "source": "Greenhouse · netskope",
+   "ok": true,
+   "found": 0,
+   "ms": 92
+  },
+  {
+   "source": "Greenhouse · newrelic",
+   "ok": true,
+   "found": 0,
+   "ms": 67
+  },
+  {
+   "source": "Greenhouse · pagerduty",
+   "ok": true,
+   "found": 0,
+   "ms": 92
+  },
+  {
+   "source": "Greenhouse · purestorage",
+   "ok": true,
+   "found": 0,
+   "ms": 190
+  },
+  {
+   "source": "Greenhouse · sigmacomputing",
+   "ok": true,
+   "found": 0,
+   "ms": 78
+  },
+  {
+   "source": "Greenhouse · sumologic",
+   "ok": true,
+   "found": 0,
+   "ms": 68
+  },
+  {
+   "source": "Greenhouse · twilio",
+   "ok": true,
+   "found": 0,
+   "ms": 171
+  },
+  {
+   "source": "Greenhouse · zscaler",
+   "ok": true,
+   "found": 0,
+   "ms": 278
+  },
+  {
+   "source": "Lever · binance",
+   "ok": true,
+   "found": 0,
+   "ms": 119
+  },
+  {
+   "source": "Lever · cred",
+   "ok": true,
+   "found": 0,
+   "ms": 104
+  },
+  {
+   "source": "Lever · freshworks",
+   "ok": true,
+   "found": 0,
+   "ms": 9
+  },
+  {
+   "source": "Lever · kraken",
+   "ok": true,
+   "found": 0,
+   "ms": 43
+  },
+  {
+   "source": "Lever · meesho",
+   "ok": true,
+   "found": 0,
+   "ms": 82
+  },
+  {
+   "source": "Lever · mindtickle",
+   "ok": true,
+   "found": 0,
+   "ms": 29
+  },
+  {
+   "source": "Lever · paytm",
+   "ok": true,
+   "found": 0,
+   "ms": 157
+  },
+  {
+   "source": "Lever · spotify",
+   "ok": true,
+   "found": 0,
+   "ms": 53
+  },
+  {
+   "source": "Lever · zeta",
+   "ok": true,
+   "found": 0,
+   "ms": 149
+  },
+  {
+   "source": "Microsoft",
+   "ok": true,
+   "found": 0,
+   "ms": 1653
+  },
+  {
+   "source": "Remoteok",
+   "ok": true,
+   "found": 0,
+   "ms": 468
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "ms": 154
+  },
+  {
+   "source": "SmartRecruiters · BoschGroup",
+   "ok": true,
+   "found": 0,
+   "ms": 1731
+  },
+  {
+   "source": "SmartRecruiters · Canva",
+   "ok": true,
+   "found": 0,
+   "ms": 2020
+  },
+  {
+   "source": "SmartRecruiters · Equinix",
+   "ok": true,
+   "found": 0,
+   "ms": 1233
+  },
+  {
+   "source": "SmartRecruiters · Experian",
+   "ok": true,
+   "found": 0,
+   "ms": 1300
+  },
+  {
+   "source": "SmartRecruiters · Freshworks",
+   "ok": true,
+   "found": 0,
+   "ms": 1301
+  },
+  {
+   "source": "SmartRecruiters · LinkedIn3",
+   "ok": true,
+   "found": 0,
+   "ms": 1381
+  },
+  {
+   "source": "SmartRecruiters · PublicisSapient",
+   "ok": true,
+   "found": 0,
+   "ms": 1323
+  },
+  {
+   "source": "SmartRecruiters · ServiceNow",
+   "ok": true,
+   "found": 0,
+   "ms": 1305
+  },
+  {
+   "source": "SmartRecruiters · Sprinklr",
+   "ok": true,
+   "found": 0,
+   "ms": 1268
+  },
+  {
+   "source": "SmartRecruiters · Ubisoft2",
+   "ok": true,
+   "found": 0,
+   "ms": 1354
+  },
+  {
+   "source": "SmartRecruiters · Visa",
+   "ok": true,
+   "found": 0,
+   "ms": 1198
+  },
+  {
+   "source": "SmartRecruiters · Wipro",
+   "ok": true,
+   "found": 0,
+   "ms": 1244
+  }
+ ],
+ "jobs": [
+  {
+   "id": "gh-mongodb-8230883",
+   "title": "Manager, Technical Writer",
+   "company": "MongoDB",
+   "location": "Bengaluru; Gurugram; Mumbai; Gurugram, Haryana, India",
+   "locationLabel": "Bengaluru",
+   "fit": "india",
+   "remote": false,
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8230883",
+   "source": "Greenhouse · mongodb",
+   "postedAt": "2026-10-12T13:47:44.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 92,
+   "tier": "excellent",
+   "reasons": [
+    "Docs/content manager"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "People management",
+    "Automation",
+    "Change management"
+   ],
+   "snippet": "The MongoDB Documentation team is a group of writers and engineers who develop and maintain the documentation for the MongoDB product family. Our goal is to help our readers, both humans and AI, successfully use MongoDB products by providing outstanding documentation. The MongoDB Documentation team is a part of the MongoDB Core Product organization and is tightly integrated with the engineering teams responsible for "
+  },
+  {
+   "id": "gh-fivetran-8010276003",
+   "title": "Staff Technical Writer",
+   "company": "Fivetran",
+   "location": "Bengaluru, Karnataka, India, APAC",
+   "locationLabel": "Bengaluru",
+   "fit": "india",
+   "remote": false,
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8010276003",
+   "source": "Greenhouse · fivetran",
+   "postedAt": "2026-10-13T11:30:58.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 83,
+   "tier": "excellent",
+   "reasons": [
+    "Staff/principal/lead writer"
+   ],
+   "skills": [
+    "People management",
+    "API / SDK docs",
+    "Governance / standards",
+    "Docs-as-code",
+    "Automation",
+    "Change management",
+    "Atlassian / GitHub"
+   ],
+   "snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing"
+  },
+  {
+   "id": "gh-rubrik-8378306",
+   "title": "Senior Technical Writer I",
+   "company": "Rubrik Job Board",
+   "location": "Bangalore,India; Bangalore East, Bengaluru, Karnataka, India",
+   "locationLabel": "Bengaluru",
+   "fit": "india",
+   "remote": false,
+   "url": "https://www.rubrik.com/company/careers/departments/job.8378306?gh_jid=8378306",
+   "source": "Greenhouse · rubrik",
+   "postedAt": "2026-11-16T18:07:43.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 67,
+   "tier": "good",
+   "reasons": [
+    "Senior technical writing"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "People management",
+    "Governance / standards",
+    "Structured authoring",
+    "Change management",
+    "Atlassian / GitHub"
+   ],
+   "snippet": "Senior Technical Writer I, Technical Publications Location: Bangalore, India (Onsite) About the Team: We are a globally distributed, award-winning design organization of 70 talented individuals—including product designers, UX writers, technical writers, and UX researchers—spread across the U.S., Israel, and India. As our company and product portfolio rapidly grow, it's essential to scale our user experience and techn"
+  },
+  {
+   "id": "gh-anthropic-5482310008",
+   "title": "Docs Lead, Platform",
+   "company": "Anthropic",
+   "location": "San Francisco, CA | New York City, NY; San Francisco, California, United States",
+   "locationLabel": "San Francisco, CA | New York City, NY; San Francisco, California, United States",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482310008",
+   "source": "Greenhouse · anthropic",
+   "postedAt": "2026-11-16T22:11:44.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 64,
+   "tier": "good",
+   "reasons": [
+    "Docs/content manager"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "People management",
+    "Developer experience",
+    "API / SDK docs",
+    "Content strategy",
+    "Docs-as-code",
+    "Automation"
+   ],
+   "snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As Platform Docs Lead at Anthropic, you will be the single-threaded"
+  },
+  {
+   "id": "gh-gitlab-8922693002",
+   "title": "Staff Technical Writer",
+   "company": "GitLab",
+   "location": "Remote, Canada; Remote, Poland; Remote, United Kingdom; Remote, United States; North America",
+   "locationLabel": "Remote (Canada; Remote  Poland; Remote  United Kingdom; Remote  United States; North America)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922693002",
+   "source": "Greenhouse · gitlab",
+   "postedAt": "2026-11-16T22:28:52.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 58,
+   "tier": "good",
+   "reasons": [
+    "Staff/principal/lead writer"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "People management",
+    "Governance / standards",
+    "Content strategy",
+    "Docs-as-code",
+    "Atlassian / GitHub"
+   ],
+   "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are r"
+  },
+  {
+   "id": "ab-harvey-118f1c4c-5e46-416a-8caa-d6f026fcbcfe",
+   "title": "Staff Content Designer",
+   "company": "Harvey",
+   "location": "San Francisco",
+   "locationLabel": "Remote (San Francisco)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/harvey/118f1c4c-5e46-416a-8caa-d6f026fcbcfe",
+   "source": "Ashby · harvey",
+   "postedAt": "2026-11-03T19:31:14.147Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 56,
+   "tier": "fair",
+   "reasons": [
+    "Staff/principal/lead writer"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "Governance / standards",
+    "Content strategy",
+    "Change management"
+   ],
+   "snippet": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scali"
+  },
+  {
+   "id": "gh-mongodb-8231370",
+   "title": "Senior Technical Writer",
+   "company": "MongoDB",
+   "location": "Bengaluru; Gurugram; Mumbai; Gurugram, Haryana, India",
+   "locationLabel": "Bengaluru",
+   "fit": "india",
+   "remote": false,
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8231370",
+   "source": "Greenhouse · mongodb",
+   "postedAt": "2026-10-12T13:58:18.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 56,
+   "tier": "fair",
+   "reasons": [
+    "Senior technical writing"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "Automation"
+   ],
+   "snippet": "The MongoDB Documentation team is a group of writers and engineers who develop and maintain the documentation for the MongoDB product family. Our goal is to help our readers, both humans and AI, successfully use MongoDB products by providing outstanding documentation. The MongoDB Documentation team is a part of the MongoDB Core Product organization and is tightly integrated with the engineering teams responsible for "
+  },
+  {
+   "id": "hm-niesconsiliollcjobsleaduxcontentdesigner",
+   "title": "Lead UX Content Designer",
+   "company": "Consilio LLC",
+   "location": "Remote (United States)",
+   "locationLabel": "Remote (United States)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://himalayas.app/companies/consilio-llc/jobs/lead-ux-content-designer?utm_source=api",
+   "source": "Himalayas",
+   "postedAt": "2026-11-19T17:47:06.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 55,
+   "tier": "fair",
+   "reasons": [
+    "Staff/principal/lead writer"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "People management",
+    "Governance / standards",
+    "Content strategy",
+    "Change management"
+   ],
+   "snippet": "Overview Consilio builds eDiscovery and legal technology solutions used by legal teams at major organizations. Our users make consequential decisions inside our products — often under deadline, always under scrutiny. And the language in those interfaces is how they understand what the system did, what it's asking of them, and what happens next. We're hiring our first dedicated content strategist to own that layer acr"
+  },
+  {
+   "id": "hm-sleadcontentdesignerstorefrontsandgrowth",
+   "title": "Lead Content Designer, Storefronts and Growth",
+   "company": "Quicken Loans",
+   "location": "Remote (United States)",
+   "locationLabel": "Remote (United States)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://himalayas.app/companies/quicken-loans/jobs/lead-content-designer-storefronts-and-growth?utm_source=api",
+   "source": "Himalayas",
+   "postedAt": "2026-10-08T05:12:08.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 55,
+   "tier": "fair",
+   "reasons": [
+    "Staff/principal/lead writer"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "People management",
+    "Governance / standards",
+    "Content strategy",
+    "Change management"
+   ],
+   "snippet": "This posting will be open until October 31, 2026. Applications received after this date may not be considered. As the Lead Content Designer for Storefronts & Growth, you define and deliver content strategy for public, customer-facing experiences that drive awareness, consideration, conversion, and trust. Sitting at the intersection of product marketing, content strategy, UX writing, growth, and brand voice and tone, "
+  },
+  {
+   "id": "gh-samsara-8237131",
+   "title": "Staff Software Engineer, DevEx (CI/CD)",
+   "company": "Samsara",
+   "location": "Remote - US; Remote - CA",
+   "locationLabel": "Remote (US; Remote   CA)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://www.samsara.com/company/careers/roles/8237131?gh_jid=8237131",
+   "source": "Greenhouse · samsara",
+   "postedAt": "2026-10-01T12:12:52.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 54,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "People management",
+    "Developer experience",
+    "Automation"
+   ],
+   "snippet": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more t"
+  },
+  {
+   "id": "gh-samsara-8109358",
+   "title": "Staff Software Engineer, DevEx",
+   "company": "Samsara",
+   "location": "Remote - Canada; Remote - AZ",
+   "locationLabel": "Remote (Canada; Remote   AZ)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+   "source": "Greenhouse · samsara",
+   "postedAt": "2026-08-05T17:06:48.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 54,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "People management",
+    "Developer experience",
+    "Automation"
+   ],
+   "snippet": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more t"
+  },
+  {
+   "id": "ab-cohere-5831a16f-745b-4d49-bc7a-a371b4686ab4",
+   "title": "Senior/Staff Software Engineer, Developer Experience",
+   "company": "Cohere",
+   "location": "London; New York; Ottawa; Toronto; Montreal",
+   "locationLabel": "Remote (London; New York; Ottawa; Toronto; Montreal)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/cohere/5831a16f-745b-4d49-bc7a-a371b4686ab4",
+   "source": "Ashby · cohere",
+   "postedAt": "2026-11-13T15:39:48.183Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 52,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "People management",
+    "Developer experience",
+    "API / SDK docs",
+    "Governance / standards",
+    "Automation",
+    "Atlassian / GitHub"
+   ],
+   "snippet": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that"
+  },
+  {
+   "id": "gh-toast-8256213",
+   "title": "Staff Software Engineer, Developer Experience",
+   "company": "Toast",
+   "location": "Remote, US; Remote - USA",
+   "locationLabel": "Remote (US; Remote   USA)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8256213",
+   "source": "Greenhouse · toast",
+   "postedAt": "2026-10-13T14:02:56.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 52,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "People management",
+    "Developer experience"
+   ],
+   "snippet": "Location(s): US (remote), Boston (hybrid), New York (hybrid), San Francisco (hybrid) Bready* to make a change? Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Because our technology is purpose-built for restaurants, by restaurant people - and increasingly shaped by AI in both what"
+  },
+  {
+   "id": "hm-ppcompaniesethosjobsstaffcontentdesigner",
+   "title": "Staff Content Designer",
+   "company": "Ethos",
+   "location": "Remote (United States)",
+   "locationLabel": "Remote (United States)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://himalayas.app/companies/ethos/jobs/staff-content-designer?utm_source=api",
+   "source": "Himalayas",
+   "postedAt": "2026-11-21T18:09:25.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 51,
+   "tier": "fair",
+   "reasons": [
+    "Staff/principal/lead writer"
+   ],
+   "skills": [
+    "People management",
+    "Governance / standards",
+    "Content strategy",
+    "Change management"
+   ],
+   "snippet": "About Ethos Ethos is a leading life insurance technology company on a mission to protect families by democratizing access to life insurance and empowering agents at scale. With its robust three-sided technology platform, Ethos is transforming the life insurance experience for consumers, agents, and carriers alike. Ethos offers instant, accessible products and a seamless online process that requires no medical exams a"
+  },
+  {
+   "id": "lv-hevodata-3f239b8e-6773-456a-8da2-d992b927c65c",
+   "title": "Technical Writer",
+   "company": "Hevodata",
+   "location": "Bangalore, India",
+   "locationLabel": "Bengaluru",
+   "fit": "india",
+   "remote": false,
+   "url": "https://jobs.lever.co/hevodata/3f239b8e-6773-456a-8da2-d992b927c65c",
+   "source": "Lever · hevodata",
+   "postedAt": "2026-11-17T07:05:39.745Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 51,
+   "tier": "fair",
+   "reasons": [
+    "Technical writing"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "API / SDK docs",
+    "Governance / standards",
+    "Docs-as-code",
+    "Automation",
+    "Atlassian / GitHub"
+   ],
+   "snippet": "About Hevo\nAt Hevo Data, we’re building the future of data infrastructure for AI. Over 2,000 companies across 40+ countries trust Hevo to power their analytics. As a deep tech company, our engineering team solves some of the hardest problems in data integration, scale, and reliability.\nWe’re looking for a Technical Writer who goes beyond polishing prose. We want someone who tests the product hands-on, reads connector"
+  },
+  {
+   "id": "gh-okta-8407531",
+   "title": "Director, Content Strategy & Messaging",
+   "company": "Okta",
+   "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada; Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
+   "locationLabel": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada; Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://www.okta.com/company/careers/opportunity/8407531?gh_jid=8407531",
+   "source": "Greenhouse · okta",
+   "postedAt": "2026-11-25T16:32:18.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 50,
+   "tier": "fair",
+   "reasons": [
+    "Docs/content leadership"
+   ],
+   "skills": [
+    "People management",
+    "Content strategy",
+    "Change management"
+   ],
+   "snippet": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an"
+  },
+  {
+   "id": "gh-fivetran-7894337003",
+   "title": "Staff Product Manager, AI & Developer Experience",
+   "company": "Fivetran",
+   "location": "Denver, Colorado, United States, AMER; Oakland, California, United States, AMER",
+   "locationLabel": "Denver, Colorado, United States, AMER; Oakland, California, United States, AMER",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://www.fivetran.com/careers/job?gh_jid=7894337003",
+   "source": "Greenhouse · fivetran",
+   "postedAt": "2026-08-18T20:03:46.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 49,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "People management",
+    "Developer experience",
+    "API / SDK docs",
+    "Automation",
+    "Change management"
+   ],
+   "snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About the Role AI is changing how data prac"
+  },
+  {
+   "id": "ab-cohere-dca93d1a-9ab8-442b-aa76-950595e8b9c3",
+   "title": "Engineering Manager, Cohere APIs and DevEx",
+   "company": "Cohere",
+   "location": "Toronto; Ottawa; Montreal",
+   "locationLabel": "Remote (Toronto; Ottawa; Montreal)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/cohere/dca93d1a-9ab8-442b-aa76-950595e8b9c3",
+   "source": "Ashby · cohere",
+   "postedAt": "2026-10-23T20:27:07.216Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 46,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "People management",
+    "Developer experience",
+    "API / SDK docs"
+   ],
+   "snippet": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that"
+  },
+  {
+   "id": "gh-samsara-8237134",
+   "title": "Senior Software Engineer II, DevEx",
+   "company": "Samsara",
+   "location": "Remote - US; Remote - NYC",
+   "locationLabel": "Remote (US; Remote   NYC)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://www.samsara.com/company/careers/roles/8237134?gh_jid=8237134",
+   "source": "Greenhouse · samsara",
+   "postedAt": "2026-09-30T03:13:07.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 46,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "People management",
+    "Developer experience",
+    "Automation"
+   ],
+   "snippet": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more t"
+  },
+  {
+   "id": "ab-anyscale-81c3c26a-71e3-4c4c-a88e-88c538a169be",
+   "title": "Software Engineer, ML Developer Experience",
+   "company": "Anyscale",
+   "location": "San Francisco",
+   "locationLabel": "Remote (San Francisco)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/anyscale/81c3c26a-71e3-4c4c-a88e-88c538a169be",
+   "source": "Ashby · anyscale",
+   "postedAt": "2026-08-26T22:16:41.798Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 46,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "Developer experience",
+    "API / SDK docs",
+    "Governance / standards"
+   ],
+   "snippet": "About Anyscale:\n\n\n\nAt Anyscale https://www.anyscale.com/, we're on a mission to democratize distributed computing and make it accessible to software developers of all skill levels. We're commercializing Ray https://docs.ray.io/en/latest/, a popular open-source project that's creating an ecosystem of libraries for scalable machine learning. Companies like OpenAI https://thenewstack.io/how-ray-a-distributed-ai-framewor"
+  },
+  {
+   "id": "gh-smartsheet-8317967",
+   "title": "DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)",
+   "company": "Smartsheet",
+   "location": " -REMOTE, BULGARIA-; Bulgaria",
+   "locationLabel": "Remote (BULGARIA ; Bulgaria)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8317967",
+   "source": "Greenhouse · smartsheet",
+   "postedAt": "2026-10-23T13:46:38.000Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 42,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "Developer experience",
+    "API / SDK docs",
+    "Automation",
+    "Atlassian / GitHub"
+   ],
+   "snippet": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it"
+  },
+  {
+   "id": "ab-elevenlabs-d16a7ad6-ffbd-4655-8716-4872263f99ce",
+   "title": "Developer Experience Engineer",
+   "company": "Elevenlabs",
+   "location": "Remote; Europe; United States; New York; Switzerland; United Kingdom",
+   "locationLabel": "Remote (; Europe; United States; New York; Switzerland; United Kingdom)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce",
+   "source": "Ashby · elevenlabs",
+   "postedAt": "2026-08-23T21:43:47.787Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 39,
+   "tier": "fair",
+   "reasons": [
+    "Developer experience"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "Developer experience",
+    "API / SDK docs"
+   ],
+   "snippet": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ "
+  },
+  {
+   "id": "ab-cohere-58c1bb1d-2a19-42af-84e2-e6d276591ef6",
+   "title": "Content Strategist",
+   "company": "Cohere",
+   "location": "United States; Seattle; New York; California; Toronto",
+   "locationLabel": "Remote (United States; Seattle; New York; California; Toronto)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/cohere/58c1bb1d-2a19-42af-84e2-e6d276591ef6",
+   "source": "Ashby · cohere",
+   "postedAt": "2026-11-12T18:55:06.676Z",
+   "firstSeen": "2026-11-26T07:16:42.050Z",
+   "score": 38,
+   "tier": "fair",
+   "reasons": [
+    "Content operations / strategy"
+   ],
+   "skills": [
+    "People management",
+    "Content strategy",
+    "Change management"
+   ],
+   "snippet": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that"
+  }
+ ]
+}
