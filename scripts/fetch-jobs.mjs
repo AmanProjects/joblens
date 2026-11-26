@@ -1,0 +1,367 @@
+#!/usr/bin/env node
+// Collects openings from public job APIs, scores them against
+// config/profile.json, and writes data/jobs.json for the web app.
+// No dependencies; needs Node 20+. Run: node scripts/fetch-jobs.mjs
+
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { compileProfile, scoreJob, titleLooksRelevant, tierOf } from './lib/score.mjs';
+
+const ROOT = new URL('..', import.meta.url);
+const OUT = new URL('data/jobs.json', ROOT);
+const UA = 'Mozilla/5.0 (compatible; JobLens/1.0; personal job tracker)';
+const TIMEOUT_MS = 25000;
+const DAY = 86400000;
+
+const profile = JSON.parse(await readFile(new URL('config/profile.json', ROOT), 'utf8'));
+const sources = JSON.parse(await readFile(new URL('config/sources.json', ROOT), 'utf8'));
+const cp = compileProfile(profile);
+const QUERIES = profile.searchQueries;
+
+// ---------- helpers ----------
+
+async function http(url, { method = 'GET', body, headers = {}, type = 'json' } = {}) {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
+  try {
+    const res = await fetch(url, {
+      method,
+      signal: ctrl.signal,
+      headers: { 'User-Agent': UA, Accept: 'application/json', ...(body ? { 'Content-Type': 'application/json' } : {}), ...headers },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return type === 'json' ? await res.json() : await res.text();
+  } finally {
+    clearTimeout(t);
+  }
+}
+
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
+function decode(s) {
+  return String(s || '').replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => {
+    if (e[0] === '#') {
+      const n = e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      return Number.isFinite(n) ? String.fromCodePoint(n) : m;
+    }
+    return ENTITIES[e.toLowerCase()] ?? m;
+  });
+}
+function plain(html) {
+  return decode(decode(html)).replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function toISO(v) {
+  if (v == null || v === '') return null;
+  const d = typeof v === 'number' ? new Date(v < 1e12 ? v * 1000 : v) : new Date(v);
+  return Number.isNaN(d.getTime()) ? null : d.toISOString();
+}
+// Workday says "Posted Today", "Posted Yesterday", "Posted 3 Days Ago", "Posted 30+ Days Ago".
+function workdayPosted(s) {
+  if (!s) return null;
+  const now = Date.now();
+  if (/today/i.test(s)) return new Date(now).toISOString();
+  if (/yesterday/i.test(s)) return new Date(now - DAY).toISOString();
+  const m = s.match(/(\d+)\+?\s*days?/i);
+  return m ? new Date(now - Number(m[1]) * DAY).toISOString() : null;
+}
+
+async function pool(items, n, fn) {
+  const out = [];
+  let i = 0;
+  await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => {
+    while (i < items.length) { const idx = i++; out[idx] = await fn(items[idx]); }
+  }));
+  return out;
+}
+
+// ---------- adapters: each returns raw jobs {id,title,company,location,url,postedAt,description,remote} ----------
+
+const adapters = {
+  async greenhouse(token) {
+    const data = await http(`https://boards-api.greenhouse.io/v1/boards/${token}/jobs?content=true`);
+    const company = data.meta?.name || token;
+    return (data.jobs || []).filter((j) => titleLooksRelevant(cp, j.title)).map((j) => ({
+      id: `gh-${token}-${j.id}`,
+      title: j.title,
+      company: j.company_name || company,
+      location: [j.location?.name, ...(j.offices || []).map((o) => o.location || o.name)].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join('; '),
+      url: j.absolute_url,
+      postedAt: toISO(j.first_published || j.updated_at),
+      description: plain(j.content),
+    }));
+  },
+
+  async lever(slug) {
+    const data = await http(`https://api.lever.co/v0/postings/${slug}?mode=json`);
+    return (Array.isArray(data) ? data : []).filter((j) => titleLooksRelevant(cp, j.text)).map((j) => ({
+      id: `lv-${slug}-${j.id}`,
+      title: j.text,
+      company: slug.charAt(0).toUpperCase() + slug.slice(1),
+      location: [j.categories?.location, ...(j.categories?.allLocations || [])].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join('; '),
+      url: j.hostedUrl,
+      postedAt: toISO(j.createdAt),
+      description: [j.descriptionPlain, ...(j.lists || []).map((l) => `${l.text} ${plain(l.content)}`), j.additionalPlain].filter(Boolean).join(' '),
+      remote: j.workplaceType === 'remote',
+    }));
+  },
+
+  async ashby(org) {
+    const data = await http(`https://api.ashbyhq.com/posting-api/job-board/${org}`);
+    return (data.jobs || []).filter((j) => j.isListed !== false && titleLooksRelevant(cp, j.title)).map((j) => ({
+      id: `ab-${org}-${j.id}`,
+      title: j.title,
+      company: data.organizationName || org.charAt(0).toUpperCase() + org.slice(1),
+      location: [j.location, ...(j.secondaryLocations || []).map((s) => s.location)].filter(Boolean).join('; '),
+      url: j.jobUrl,
+      postedAt: toISO(j.publishedAt),
+      description: j.descriptionPlain || plain(j.descriptionHtml),
+      remote: j.isRemote || j.workplaceType === 'Remote',
+    }));
+  },
+
+  async smartrecruiters(co) {
+    const seen = new Map();
+    for (const q of ['writer', 'documentation', 'content']) {
+      const data = await http(`https://api.smartrecruiters.com/v1/companies/${encodeURIComponent(co)}/postings?q=${encodeURIComponent(q)}&limit=100`);
+      for (const j of data.content || []) if (titleLooksRelevant(cp, j.name)) seen.set(j.id, j);
+    }
+    return [...seen.values()].map((j) => ({
+      id: `sr-${co}-${j.id}`,
+      title: j.name,
+      company: j.company?.name || co,
+      location: [j.location?.city, j.location?.region, j.location?.country?.toUpperCase() === 'IN' ? 'India' : j.location?.country, j.location?.remote ? 'Remote' : ''].filter(Boolean).join(', '),
+      url: `https://jobs.smartrecruiters.com/${encodeURIComponent(co)}/${j.id}`,
+      postedAt: toISO(j.releasedDate),
+      description: '',
+      remote: !!j.location?.remote,
+    }));
+  },
+
+  async workday(w) {
+    const api = `https://${w.host}/wday/cxs/${w.tenant}/${w.site}`;
+    const web = w.webBase || `https://${w.host}/en-US/${w.site}`;
+    const seen = new Map();
+    for (const q of QUERIES) {
+      const data = await http(`${api}/jobs`, { method: 'POST', body: { appliedFacets: {}, limit: 20, offset: 0, searchText: q } });
+      for (const j of data.jobPostings || []) if (j.externalPath && titleLooksRelevant(cp, j.title)) seen.set(j.externalPath, j);
+    }
+    const jobs = [...seen.values()];
+    // Pull descriptions (one extra call each) so keyword and location scoring has something to read.
+    return pool(jobs, 4, async (j) => {
+      let description = '', location = j.locationsText || '', remote = /remote/i.test(j.remoteType || '');
+      try {
+        const d = await http(`${api}${j.externalPath}`);
+        const info = d.jobPostingInfo || {};
+        description = plain(info.jobDescription);
+        location = [info.location, ...(info.additionalLocations || [])].filter(Boolean).join('; ') || location;
+        remote = remote || /remote/i.test(info.remoteType || '');
+        if (info.startDate) j.postedAtISO = toISO(info.startDate);
+      } catch { /* list data is enough to score on title */ }
+      return {
+        id: `wd-${w.tenant}-${j.bulletFields?.[0] || j.externalPath}`,
+        title: j.title,
+        company: w.name,
+        location,
+        url: `${web}${j.externalPath}`,
+        postedAt: j.postedAtISO || workdayPosted(j.postedOn),
+        description,
+        remote,
+      };
+    });
+  },
+
+  async remotive() {
+    const seen = new Map();
+    for (const q of ['technical writer', 'documentation', 'content design', 'developer experience']) {
+      const data = await http(`https://remotive.com/api/remote-jobs?search=${encodeURIComponent(q)}&limit=100`);
+      for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.id, j);
+    }
+    return [...seen.values()].map((j) => ({
+      id: `rm-${j.id}`, title: j.title, company: j.company_name,
+      location: `Remote${j.candidate_required_location ? ` (${j.candidate_required_location})` : ''}`,
+      url: j.url, postedAt: toISO(j.publication_date), description: plain(j.description), remote: true,
+    }));
+  },
+
+  async jobicy() {
+    const seen = new Map();
+    for (const tag of ['technical writer', 'documentation', 'content design']) {
+      const data = await http(`https://jobicy.com/api/v2/remote-jobs?count=50&tag=${encodeURIComponent(tag)}`);
+      for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.jobTitle)) seen.set(j.id, j);
+    }
+    return [...seen.values()].map((j) => ({
+      id: `jc-${j.id}`, title: decode(j.jobTitle), company: j.companyName,
+      location: `Remote (${j.jobGeo || 'Anywhere'})`, url: j.url, postedAt: toISO(j.pubDate),
+      description: plain(j.jobDescription || j.jobExcerpt), remote: true,
+    }));
+  },
+
+  async remoteok() {
+    const data = await http('https://remoteok.com/api');
+    return (Array.isArray(data) ? data : []).filter((j) => j.id && titleLooksRelevant(cp, j.position)).map((j) => ({
+      id: `ro-${j.id}`, title: j.position, company: j.company,
+      location: `Remote${j.location ? ` (${j.location})` : ''}`, url: j.url, postedAt: toISO(j.date),
+      description: plain(j.description), remote: true,
+    }));
+  },
+
+  async himalayas() {
+    const seen = new Map();
+    for (const q of ['technical writer', 'documentation', 'content design']) {
+      const data = await http(`https://himalayas.app/jobs/api/search?q=${encodeURIComponent(q)}`);
+      for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.guid || j.applicationLink, j);
+    }
+    return [...seen.values()].map((j) => {
+      const restrict = (j.locationRestrictions || []).map((r) => (typeof r === 'string' ? r : r.name || r.alpha2)).filter(Boolean);
+      return {
+        id: `hm-${(j.guid || j.applicationLink || j.title).replace(/\W+/g, '').slice(-40)}`,
+        title: j.title, company: j.companyName,
+        location: `Remote${restrict.length ? ` (${restrict.join(', ')})` : ''}`,
+        url: j.applicationLink || j.guid, postedAt: toISO(j.pubDate),
+        description: plain(j.description || j.excerpt), remote: true,
+      };
+    });
+  },
+
+  async amazon() {
+    const seen = new Map();
+    for (const q of QUERIES.slice(0, 5)) {
+      const data = await http(`https://www.amazon.jobs/en/search.json?base_query=${encodeURIComponent(q)}&loc_query=India&country=IND&result_limit=100&sort=recent`);
+      for (const j of data.jobs || []) if (titleLooksRelevant(cp, j.title)) seen.set(j.id_icims || j.id, j);
+    }
+    return [...seen.values()].map((j) => ({
+      id: `amz-${j.id_icims || j.id}`, title: j.title, company: j.company_name || 'Amazon',
+      location: j.normalized_location || j.location, url: `https://www.amazon.jobs${j.job_path}`,
+      postedAt: toISO(j.posted_date), description: plain(`${j.description || j.description_short || ''} ${j.basic_qualifications || ''} ${j.preferred_qualifications || ''}`),
+    }));
+  },
+
+  async microsoft() {
+    const seen = new Map();
+    for (const q of QUERIES.slice(0, 5)) {
+      const data = await http(`https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=${encodeURIComponent(q)}&location=India&start=0&sort_by=timestamp`);
+      for (const j of data.data?.positions || []) if (titleLooksRelevant(cp, j.name)) seen.set(j.id, j);
+    }
+    return [...seen.values()].map((j) => ({
+      id: `ms-${j.id}`, title: j.name, company: 'Microsoft',
+      location: (j.standardizedLocations || j.locations || []).join('; '),
+      url: j.positionUrl ? new URL(j.positionUrl, 'https://apply.careers.microsoft.com').href : `https://apply.careers.microsoft.com/careers/job/${j.id}`,
+      postedAt: toISO(j.postedTs), description: '',
+    }));
+  },
+
+  async oracle() {
+    const seen = new Map();
+    for (const q of QUERIES.slice(0, 4)) {
+      const finder = `findReqs;siteNumber=CX_45001,keyword="${q}",limit=50,sortBy=POSTING_DATES_DESC`;
+      const data = await http(`https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=${encodeURIComponent(finder)}`);
+      for (const j of data.items?.[0]?.requisitionList || []) if (titleLooksRelevant(cp, j.Title)) seen.set(j.Id, j);
+    }
+    return [...seen.values()].map((j) => ({
+      id: `orc-${j.Id}`, title: j.Title, company: 'Oracle',
+      location: [j.PrimaryLocation, ...(j.secondaryLocations || []).map((s) => s.Name)].filter(Boolean).join('; '),
+      url: `https://careers.oracle.com/jobs/#en/sites/jobsearch/job/${j.Id}`,
+      postedAt: toISO(j.PostedDate), description: plain(j.ShortDescriptionStr || ''),
+    }));
+  },
+};
+
+// ---------- run ----------
+
+const tasks = [
+  ...sources.greenhouse.map((s) => ({ kind: 'greenhouse', key: s, label: `Greenhouse · ${s}` })),
+  ...sources.lever.map((s) => ({ kind: 'lever', key: s, label: `Lever · ${s}` })),
+  ...sources.ashby.map((s) => ({ kind: 'ashby', key: s, label: `Ashby · ${s}` })),
+  ...sources.smartrecruiters.map((s) => ({ kind: 'smartrecruiters', key: s, label: `SmartRecruiters · ${s}` })),
+  ...sources.workday.map((w) => ({ kind: 'workday', key: w, label: `Workday · ${w.name}` })),
+  ...sources.aggregators.map((a) => ({ kind: a, key: a, label: a.charAt(0).toUpperCase() + a.slice(1) })),
+];
+
+const only = process.argv.slice(2);
+const selected = only.length ? tasks.filter((t) => only.some((o) => t.label.toLowerCase().includes(o.toLowerCase()))) : tasks;
+
+let previous = { jobs: [] };
+try { previous = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
+const prevById = new Map((previous.jobs || []).map((j) => [j.id, j]));
+
+const started = Date.now();
+const report = [];
+const raw = [];
+await pool(selected, 8, async (t) => {
+  const t0 = Date.now();
+  try {
+    const jobs = await adapters[t.kind](t.key);
+    raw.push(...jobs.map((j) => ({ ...j, source: t.label })));
+    report.push({ source: t.label, ok: true, found: jobs.length, ms: Date.now() - t0 });
+  } catch (e) {
+    report.push({ source: t.label, ok: false, found: 0, error: String(e.cause?.code || e.message || e).slice(0, 120), ms: Date.now() - t0 });
+  }
+});
+
+const now = new Date();
+const cutoff = now.getTime() - profile.maxAgeDays * DAY;
+const byKey = new Map();
+let dropped = { score: 0, age: 0, dup: 0 };
+for (const j of raw) {
+  if (!j.title || !j.url) continue;
+  const s = scoreJob(cp, j);
+  if (!s || s.score < profile.minScore) { dropped.score++; continue; }
+  // Out-of-region roles stay only when the title is a strong leadership match.
+  if (s.fit === 'elsewhere' && s.score < 45) { dropped.score++; continue; }
+  if (j.postedAt && Date.parse(j.postedAt) < cutoff) { dropped.age++; continue; }
+  const prev = prevById.get(j.id);
+  const job = {
+    id: j.id,
+    title: j.title.trim(),
+    company: (j.company || '').trim(),
+    location: j.location || '',
+    locationLabel: s.locationLabel,
+    fit: s.fit,
+    remote: s.remote,
+    url: j.url,
+    source: j.source,
+    postedAt: j.postedAt,
+    firstSeen: prev?.firstSeen || now.toISOString(),
+    score: s.score,
+    tier: tierOf(s.score),
+    reasons: s.reasons,
+    skills: s.skills,
+    snippet: (j.description || '').slice(0, 420),
+  };
+  // The same role is often cross-posted (aggregator + company board). Keep the higher score.
+  const key = `${job.company.toLowerCase().replace(/\W/g, '')}|${job.title.toLowerCase().replace(/\W/g, '')}|${job.fit}`;
+  const existing = byKey.get(key);
+  if (existing) { dropped.dup++; if (existing.score >= job.score) continue; }
+  byKey.set(key, job);
+}
+
+const jobs = [...byKey.values()].sort((a, b) => b.score - a.score || (Date.parse(b.postedAt || b.firstSeen) - Date.parse(a.postedAt || a.firstSeen)));
+report.sort((a, b) => Number(a.ok) - Number(b.ok) || b.found - a.found || a.source.localeCompare(b.source));
+
+const output = {
+  generatedAt: now.toISOString(),
+  durationMs: Date.now() - started,
+  profile: { headline: profile.headline, summary: profile.summary, homeCity: profile.homeCity, queries: profile.searchQueries },
+  stats: {
+    sourcesTried: report.length,
+    sourcesOk: report.filter((r) => r.ok).length,
+    rawMatches: raw.length,
+    kept: jobs.length,
+    dropped,
+  },
+  sources: report,
+  jobs,
+};
+
+if (only.length) {
+  // Partial run (debugging): print, do not overwrite the published data.
+  console.log(JSON.stringify({ ...output, jobs: jobs.slice(0, 30) }, null, 2));
+} else {
+  await mkdir(new URL('data/', ROOT), { recursive: true });
+  await writeFile(OUT, JSON.stringify(output, null, 1) + '\n');
+}
+
+const failed = report.filter((r) => !r.ok);
+console.log(`Sources OK ${output.stats.sourcesOk}/${report.length}; raw title matches ${raw.length}; kept ${jobs.length} (dropped ${JSON.stringify(dropped)}) in ${(output.durationMs / 1000).toFixed(1)}s`);
+for (const r of report.filter((r) => r.ok && r.found)) console.log(`  ✓ ${r.source}: ${r.found}`);
+if (failed.length) console.log(`Failed: ${failed.map((r) => `${r.source} (${r.error})`).join(', ')}`);
+for (const j of jobs.slice(0, 25)) console.log(`  ${String(j.score).padStart(3)} ${j.tier.padEnd(9)} ${j.title} — ${j.company} — ${j.locationLabel}`);
