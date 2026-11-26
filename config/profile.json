@@ -34,7 +34,7 @@
     {
       "weight": 40,
       "label": "Enablement",
-      "pattern": "\\benablement\\b"
+      "pattern": "\\b(ai|genai|technical|product|content|knowledge|learning|internal) enablement\\b|\\benablement (content|experience|programs?|and (training|learning))\\b"
     },
     {
       "weight": 44,
@@ -204,7 +204,7 @@
     "knowledge management"
   ],
   "engineeringExclude": "\\b(software engineer|engineering manager|engineer|devops|sre|site reliability|product manager|program manager|project manager|data scientist|software developer|architect|product designer|researcher|marketing|account (executive|manager)|sales)\\b",
-  "docsWords": "\\b(doc|docs|documentation|writer|writing|content|publications?|information|knowledge|editor|prompt|instructional|curriculum|learning|training|education)\\b",
+  "docsWords": "\\b(doc|docs|documentation|writer|writing|content|publications?|information|knowledge|editor|prompt|instructional|curriculum|courseware)\\b",
   "domains": [
     {
       "id": "ai",
