@@ -1,0 +1,476 @@
+{
+ "_comment": "Jobs imported from job-alert emails (LinkedIn, Naukri, Indeed). Only title, company, location, alert date and a clean job link are kept; no email content or tracking tokens. These are job-board listings, not employer-verified.",
+ "updated": "2026-11-26",
+ "jobs": [
+  {
+   "id": "li-4490527773",
+   "title": "Senior Content Engineer – Technical Documentation & Generative AI",
+   "company": "Cisco",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4490527773/",
+   "alertDate": "2026-11-14",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4489557474",
+   "title": "Senior Technical Writer",
+   "company": "Epsilon",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4489557474/",
+   "alertDate": "2026-11-14",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4462504733",
+   "title": "Professional 2 Technical Writer",
+   "company": "Gainwell Technologies",
+   "location": "India",
+   "url": "https://www.linkedin.com/jobs/view/4462504733/",
+   "alertDate": "2026-11-14",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4489268435",
+   "title": "Content Author",
+   "company": "Thomson Reuters",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4489268435/",
+   "alertDate": "2026-11-14",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4489288127",
+   "title": "Team Manager - Technical Writing",
+   "company": "Epiroc",
+   "location": "Chennai, India",
+   "url": "https://www.linkedin.com/jobs/view/4489288127/",
+   "alertDate": "2026-11-14",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4490502301",
+   "title": "ITSM Knowledge Manager",
+   "company": "Bee Talent Solutions",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4490502301/",
+   "alertDate": "2026-11-14",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4492009837",
+   "title": "Technical Enablement Content Engineer",
+   "company": "Hewlett Packard Enterprise",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4492009837/",
+   "alertDate": "2026-11-19",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4491584396",
+   "title": "Senior Technical Enablement Architect",
+   "company": "Akamai Technologies",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4491584396/",
+   "alertDate": "2026-11-19",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4491818437",
+   "title": "Technical Writer",
+   "company": "Jobgether",
+   "location": "India",
+   "url": "https://www.linkedin.com/jobs/view/4491818437/",
+   "alertDate": "2026-11-19",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4474295743",
+   "title": "Senior Technical Author",
+   "company": "Epiroc",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4474295743/",
+   "alertDate": "2026-11-19",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4490438387",
+   "title": "Technical Writer",
+   "company": "OMP",
+   "location": "Pune, India",
+   "url": "https://www.linkedin.com/jobs/view/4490438387/",
+   "alertDate": "2026-11-19",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4490842767",
+   "title": "Engineer/Senior Engineer - Technical Documentation",
+   "company": "Atlas Copco",
+   "location": "Pune, India",
+   "url": "https://www.linkedin.com/jobs/view/4490842767/",
+   "alertDate": "2026-11-19",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4493773579",
+   "title": "Technical Writer",
+   "company": "Schneider Electric",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4493773579/",
+   "alertDate": "2026-11-24",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4493592642",
+   "title": "Engineer- Technical Documentation (Content Hub)",
+   "company": "Atlas Copco",
+   "location": "Pune, India",
+   "url": "https://www.linkedin.com/jobs/view/4493592642/",
+   "alertDate": "2026-11-24",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4492386763",
+   "title": "Technical Content Writer / Marketing Communications Executive",
+   "company": "Eon Space Labs",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4492386763/",
+   "alertDate": "2026-11-24",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4490736388",
+   "title": "Technical Writer",
+   "company": "Aqua Security",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4490736388/",
+   "alertDate": "2026-11-24",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4493635130",
+   "title": "KBS Content Developer",
+   "company": "KONE",
+   "location": "Chennai, India",
+   "url": "https://www.linkedin.com/jobs/view/4493635130/",
+   "alertDate": "2026-11-24",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4493620574",
+   "title": "Technical Writer, Critical Incident Communications",
+   "company": "Salesforce",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4493620574/",
+   "alertDate": "2026-11-24",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4489935142",
+   "title": "IT&D Manager - Service Management - Knowledge & Service Catalogue",
+   "company": "Reckitt",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4489935142/",
+   "alertDate": "2026-11-12",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4489981592",
+   "title": "Technical Courseware Developer",
+   "company": "HPE Aruba Networking",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4489981592/",
+   "alertDate": "2026-11-12",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4478768009",
+   "title": "Technical Writer (Docs-as-Code) – Bengaluru - Hybrid",
+   "company": "Aleido India",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4478768009/",
+   "alertDate": "2026-11-12",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4489952108",
+   "title": "Senior Technical Writer",
+   "company": "First Citizens India",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4489952108/",
+   "alertDate": "2026-11-12",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4485065976",
+   "title": "Technical Writer",
+   "company": "Mitel",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4485065976/",
+   "alertDate": "2026-11-12",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4489040439",
+   "title": "IT Customer Services Manager",
+   "company": "Accenture",
+   "location": "Gurugram, India",
+   "url": "https://www.linkedin.com/jobs/view/4489040439/",
+   "alertDate": "2026-11-12",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4491503516",
+   "title": "Senior Technical Documentation & Training Manager",
+   "company": "Openprise",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4491503516/",
+   "alertDate": "2026-11-17",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4483517947",
+   "title": "Manager, Knowledge Management",
+   "company": "LinkedIn",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4483517947/",
+   "alertDate": "2026-11-17",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4490620010",
+   "title": "Technical Courseware Developer",
+   "company": "HPE Aruba Networking",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4490620010/",
+   "alertDate": "2026-11-17",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4475302803",
+   "title": "Technical/Product Publications, Sr Engineer",
+   "company": "Synopsys",
+   "location": "Noida, India",
+   "url": "https://www.linkedin.com/jobs/view/4475302803/",
+   "alertDate": "2026-11-17",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4490604613",
+   "title": "Aruba Courseware/Certification developer",
+   "company": "HPE Aruba Networking",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4490604613/",
+   "alertDate": "2026-11-17",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4491287754",
+   "title": "CCM & ECM Capability Unit Leader",
+   "company": "Capgemini",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4491287754/",
+   "alertDate": "2026-11-17",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4481489095",
+   "title": "Deputy Director - Knowledge Management Content Lead",
+   "company": "PepsiCo",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4481489095/",
+   "alertDate": "2026-11-15",
+   "alert": "saved job",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4449644052",
+   "title": "Director, Documentation, Knowledge Management, & Automation",
+   "company": "Amgen",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4449644052/",
+   "alertDate": "2026-11-15",
+   "alert": "saved job",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4432859071",
+   "title": "Leadership Development Principal",
+   "company": "Blackbaud India",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4432859071/",
+   "alertDate": "2026-11-15",
+   "alert": "saved job",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4469691216",
+   "title": "Senior Manager, Learning Development & Solutions",
+   "company": "Autodesk",
+   "location": "Vancouver, BC, Canada",
+   "url": "https://www.linkedin.com/jobs/view/4469691216/",
+   "alertDate": "2026-11-21",
+   "alert": "content manager in Greater Vancouver",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4492438800",
+   "title": "SDL-Knowledge Management",
+   "company": "Genpact",
+   "location": "Gurugram, India",
+   "url": "https://www.linkedin.com/jobs/view/4492438800/",
+   "alertDate": "2026-11-21",
+   "alert": "senior documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4490113777",
+   "title": "Manager - TMF Operations",
+   "company": "ICON plc",
+   "location": "Chennai, India",
+   "url": "https://www.linkedin.com/jobs/view/4490113777/",
+   "alertDate": "2026-11-21",
+   "alert": "senior documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4436809511",
+   "title": "Lead Information Developer",
+   "company": "Qualys",
+   "location": "Pune, India",
+   "url": "https://www.linkedin.com/jobs/view/4436809511/",
+   "alertDate": "2026-11-16",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4482659436",
+   "title": "Technical Publication",
+   "company": "Infosys",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4482659436/",
+   "alertDate": "2026-11-16",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4473848997",
+   "title": "Senior Technical Author",
+   "company": "Infosys",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4473848997/",
+   "alertDate": "2026-11-16",
+   "alert": "technical documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4492176598",
+   "title": "Senior Technical Writer",
+   "company": "Qualcomm",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4492176598/",
+   "alertDate": "2026-11-21",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4492797039",
+   "title": "Sr Tech Product Manager-Content Mgt, Multimedia, Tech Writer, AI",
+   "company": "Optum India",
+   "location": "Chennai, India",
+   "url": "https://www.linkedin.com/jobs/view/4492797039/",
+   "alertDate": "2026-11-21",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4462180957",
+   "title": "Senior Technical Writer",
+   "company": "Infineon Technologies",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4462180957/",
+   "alertDate": "2026-11-21",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4475765927",
+   "title": "Content Author",
+   "company": "Thomson Reuters",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4475765927/",
+   "alertDate": "2026-11-21",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4468214138",
+   "title": "Specialist Technical Writer",
+   "company": "Infineon Technologies",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4468214138/",
+   "alertDate": "2026-11-21",
+   "alert": "technical writer in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4491923992",
+   "title": "Project Documentation Manager",
+   "company": "Alstom",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4491923992/",
+   "alertDate": "2026-11-22",
+   "alert": "senior documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4485377967",
+   "title": "Team Lead - Scientific Writing",
+   "company": "Sanofi",
+   "location": "Hyderabad, India",
+   "url": "https://www.linkedin.com/jobs/view/4485377967/",
+   "alertDate": "2026-11-22",
+   "alert": "senior documentation manager in India",
+   "board": "LinkedIn"
+  },
+  {
+   "id": "li-4491971474",
+   "title": "Lead Principal User Assistance Developer",
+   "company": "Oracle",
+   "location": "Bengaluru, India",
+   "url": "https://www.linkedin.com/jobs/view/4491971474/",
+   "alertDate": "2026-11-22",
+   "alert": "senior documentation manager in India",
+   "board": "LinkedIn"
+  }
+ ]
+}

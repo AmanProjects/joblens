@@ -12,6 +12,7 @@ on:
       - "assets/**"
       - "index.html"
       - "resume/**"
+      - "data/alerts-raw.json"
       - ".github/workflows/update-jobs.yml"
 
 permissions:

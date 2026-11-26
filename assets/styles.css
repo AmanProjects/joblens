@@ -240,3 +240,5 @@ dialog input, dialog select, dialog textarea { width: 100%; margin-top: 3px; }
 .bcard.wide { grid-column: 1 / -1; }
 .bcard ul.cols { columns: 2 300px; column-gap: 24px; }
 .bcard ul.cols li { break-inside: avoid; }
+.chip.verified { background: var(--surface-2); color: var(--excellent); }
+.chip.alert { background: var(--fair-soft); color: var(--fair); }

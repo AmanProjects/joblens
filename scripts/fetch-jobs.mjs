@@ -365,6 +365,19 @@ await Promise.all([
   pool(selected.filter((t) => t.kind === 'workday'), 1, runTask),
 ]);
 
+// Jobs imported from job-alert emails (LinkedIn/Naukri/Indeed). They are
+// job-board listings, so they're labelled as such and an employer-sourced copy
+// of the same role wins over them. Alerts older than 45 days are dropped.
+let alertCount = 0;
+if (!only.length) try {
+  const alerts = JSON.parse(await readFile(new URL('data/alerts-raw.json', ROOT), 'utf8'));
+  for (const a of alerts.jobs || []) {
+    if (Date.now() - Date.parse(a.alertDate) > 45 * DAY) continue;
+    raw.push({ ...a, postedAt: toISO(a.alertDate), description: a.description || '', source: `${a.board} job alert`, sourceType: 'alert' });
+    alertCount++;
+  }
+} catch { /* no alerts imported */ }
+
 const now = new Date();
 const cutoff = now.getTime() - profile.maxAgeDays * DAY;
 const byKey = new Map();
@@ -389,6 +402,7 @@ for (const j of raw) {
     remote: s.remote,
     url: j.url,
     source: j.source,
+    sourceType: j.sourceType || 'employer',
     postedAt: j.postedAt,
     firstSeen: prev?.firstSeen || now.toISOString(),
     score: s.score,
@@ -405,7 +419,12 @@ for (const j of raw) {
   // The same role is often cross-posted (aggregator + company board). Keep the higher score.
   const key = `${job.company.toLowerCase().replace(/\W/g, '')}|${job.title.toLowerCase().replace(/\W/g, '')}|${job.fit}`;
   const existing = byKey.get(key);
-  if (existing) { dropped.dup++; if (existing.score >= job.score) continue; }
+  if (existing) {
+    dropped.dup++;
+    const employerFirst = (x) => (x.sourceType === 'alert' ? 0 : 1);
+    if (employerFirst(existing) > employerFirst(job)) continue;
+    if (employerFirst(existing) === employerFirst(job) && existing.score >= job.score) continue;
+  }
   byKey.set(key, job);
 }
 
@@ -421,6 +440,7 @@ const output = {
     sourcesTried: report.length,
     sourcesOk: report.filter((r) => r.ok).length,
     rawMatches: raw.length,
+    alertJobs: alertCount,
     kept: jobs.length,
     dropped,
   },
@@ -450,6 +470,7 @@ if (only.length) {
 const failed = report.filter((r) => !r.ok);
 console.log(`Sources OK ${output.stats.sourcesOk}/${report.length}; raw title matches ${raw.length}; kept ${jobs.length} (dropped ${JSON.stringify(dropped)}) in ${(output.durationMs / 1000).toFixed(1)}s`);
 for (const r of report.filter((r) => r.ok)) console.log(`  ✓ ${r.source}: ${r.found} relevant of ${r.scanned} scanned${!r.found && r.samples?.length ? ` e.g. ${r.samples.join(' | ')}` : ''}`);
+console.log(`Job-alert listings considered: ${alertCount}; kept: ${jobs.filter((j) => j.sourceType === 'alert').length}`);
 console.log(`Global roles with visa sponsorship: ${jobs.filter((j) => j.fit === 'global-visa').length}`);
 if (failed.length) console.log(`Failed: ${failed.map((r) => `${r.source} (${r.error})`).join(', ')}`);
 for (const j of jobs.slice(0, 25)) console.log(`  ${String(j.score).padStart(3)} ${j.tier.padEnd(9)} ${j.title} — ${j.company} — ${j.locationLabel}`);

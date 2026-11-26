@@ -30,7 +30,7 @@ if (!store.seenAt) { store.seenAt = new Date().toISOString(); save(); }
 
 let data = { jobs: [], sources: [], stats: {} };
 const DOMAIN_LABEL = { ai: 'AI × TechComm', learning: 'Learning & Training', semi: 'Semiconductors' };
-const ui = { q: '', loc: 'default', domain: 'all', tier: 'all', age: '0', sort: 'score', onlyNew: false, showHidden: false };
+const ui = { q: '', loc: 'default', domain: 'all', src: 'all', tier: 'all', age: '0', sort: 'score', onlyNew: false, showHidden: false };
 try { Object.assign(ui, JSON.parse(localStorage.getItem(STORE_KEY + '.ui') || '{}')); } catch { /* defaults */ }
 
 // ---------- utils ----------
@@ -78,6 +78,8 @@ function filtered() {
     if (ui.loc === 'default' && !['india', 'remote', 'global-visa'].includes(j.fit)) return false;
     if (ui.loc === 'visa' && j.fit !== 'global-visa') return false;
     if (ui.domain !== 'all' && !(j.domains || []).includes(ui.domain)) return false;
+    if (ui.src === 'employer' && j.sourceType === 'alert') return false;
+    if (ui.src === 'alert' && j.sourceType !== 'alert') return false;
     if (ui.loc === 'india' && j.fit !== 'india') return false;
     if (ui.loc === 'hyd' && !/hyderabad|secunderabad|telangana/i.test(j.location + j.locationLabel)) return false;
     if (ui.loc === 'remote' && j.fit !== 'remote') return false;
@@ -107,7 +109,7 @@ function jobCard(j) {
     <div>
       <h3><a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)}</a>${isNew(j) ? '<span class="badge-new">NEW</span>' : ''}</h3>
       <div class="meta"><span class="co">${esc(j.company)}</span><span>${esc(j.locationLabel)}</span><span>${posted}</span><span>${esc(j.source)}</span></div>
-      <div class="chips">${(j.domains || []).map((d) => `<span class="chip dom-${d}">${esc(DOMAIN_LABEL[d] || d)}</span>`).join('')}${j.visa === 'yes' ? `<span class="chip visa" title="${esc(j.visaEvidence)}">✈ Visa sponsorship stated</span>` : ''}${j.visa === 'no' ? `<span class="chip novisa" title="${esc(j.visaEvidence)}">No sponsorship</span>` : ''}${j.reasons.filter((r) => r !== 'Visa sponsorship offered').map((r) => `<span class="chip why">${esc(r)}</span>`).join('')}${j.skills.slice(0, 6).map((s) => `<span class="chip">${esc(s)}</span>`).join('')}</div>
+      <div class="chips">${(j.domains || []).map((d) => `<span class="chip dom-${d}">${esc(DOMAIN_LABEL[d] || d)}</span>`).join('')}${j.sourceType === 'alert' ? '<span class="chip alert" title="From your job-alert email. A job-board listing, not read from the employer\'s own site.">Job-board alert</span>' : '<span class="chip verified" title="Read from the employer\'s own careers system">✓ Employer site</span>'}${j.visa === 'yes' ? `<span class="chip visa" title="${esc(j.visaEvidence)}">✈ Visa sponsorship stated</span>` : ''}${j.visa === 'no' ? `<span class="chip novisa" title="${esc(j.visaEvidence)}">No sponsorship</span>` : ''}${j.reasons.filter((r) => r !== 'Visa sponsorship offered').map((r) => `<span class="chip why">${esc(r)}</span>`).join('')}${j.skills.slice(0, 6).map((s) => `<span class="chip">${esc(s)}</span>`).join('')}</div>
       ${j.visa === 'yes' && j.visaEvidence ? `<div class="evidence">From the posting: “…${esc(j.visaEvidence)}…”</div>` : ''}
       ${j.snippet ? `<details class="snippet"><summary>Preview</summary><p>${esc(j.snippet)}…</p></details>` : ''}
       ${j.location && j.location !== j.locationLabel ? `<div class="meta" style="margin-top:6px">${esc(j.location.slice(0, 160))}</div>` : ''}
@@ -115,7 +117,9 @@ function jobCard(j) {
         ${t ? `<span class="status-pill">${esc(status)}</span>` : `<button class="btn small" data-act="save">☆ Save</button><button class="btn small" data-act="applied">Mark applied</button>`}
         ${hidden ? '<button class="btn small" data-act="restore">Restore</button>' : t ? '' : '<button class="btn small ghost" data-act="dismiss">Not for me</button>'}
         <button class="btn small ghost" data-act="tailor">Tailor resume</button>
-        <a class="btn small ghost" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" title="Opens the employer's own careers site">Open on employer site ↗</a>
+        ${j.sourceType === 'alert'
+          ? `<a class="btn small ghost" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" title="Job-board listing from your alert email. Check the employer's own careers page before applying.">Open on ${esc((j.source || '').replace(' job alert', '') || 'job board')} ↗</a>`
+          : `<a class="btn small ghost" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" title="Opens the employer's own careers site">Open on employer site ↗</a>`}
       </div>
     </div>
   </article>`;
@@ -220,7 +224,7 @@ function renderSources() {
   $('#sources').innerHTML = `
     <p class="hint"><b>Verified sources only.</b> Every source is run by the employer itself: its applicant-tracking board (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) or its official careers site (Amazon, Microsoft, Oracle). Third-party job aggregators are not used, and every link opens the employer's own posting. A role is marked “visa sponsorship stated” only when the employer's posting says so; the quoted text is shown on the card.</p>
     <p class="hint">The scan runs every 6 hours on GitHub Actions. It checked <b>${s.sourcesTried ?? 0}</b> sources (${s.sourcesOk ?? 0} responded),
-    found <b>${s.rawMatches ?? 0}</b> postings with relevant titles, and kept <b>${s.kept ?? 0}</b> after scoring for fit, location and age.
+    found <b>${s.rawMatches ?? 0}</b> postings with relevant titles${s.alertJobs ? ` (including ${s.alertJobs} from your LinkedIn/Naukri/Indeed alert emails, labelled “Job-board alert”)` : ''}, and kept <b>${s.kept ?? 0}</b> after scoring for fit, location and age.
     Edit <code>config/sources.json</code> to add companies and <code>config/profile.json</code> to tune scoring.</p>
     ${data.profile ? `<p class="hint"><b>Scoring profile:</b> ${esc(data.profile.summary)}</p>` : ''}
     <div class="table-wrap"><table><thead><tr><th>Source</th><th>Status</th><th>Scanned</th><th>Relevant</th><th>Time</th></tr></thead>
@@ -231,7 +235,7 @@ function renderSources() {
 function bind() {
   document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));
 
-  const map = { 'f-q': 'q', 'f-loc': 'loc', 'f-domain': 'domain', 'f-tier': 'tier', 'f-age': 'age', 'f-sort': 'sort', 'f-new': 'onlyNew', 'f-hidden': 'showHidden' };
+  const map = { 'f-q': 'q', 'f-loc': 'loc', 'f-domain': 'domain', 'f-src': 'src', 'f-tier': 'tier', 'f-age': 'age', 'f-sort': 'sort', 'f-new': 'onlyNew', 'f-hidden': 'showHidden' };
   for (const [id, key] of Object.entries(map)) {
     const el = $('#' + id);
     if (el.type === 'checkbox') el.checked = !!ui[key]; else el.value = ui[key];
