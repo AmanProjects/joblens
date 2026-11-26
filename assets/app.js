@@ -484,7 +484,8 @@ async function boot() {
     const res = await fetch(`data/jobs.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
-    $('#updated').innerHTML = `Updated ${esc(ago(data.generatedAt))}<br>${new Date(data.generatedAt).toLocaleString()}`;
+    const version = document.querySelector('meta[name="app-version"]')?.content || 'dev';
+    $('#updated').innerHTML = `Jobs updated ${esc(ago(data.generatedAt))}<br>${new Date(data.generatedAt).toLocaleString()}<br><span class="version">App version ${esc(version)}</span>`;
   } catch (e) {
     $('#updated').textContent = 'Job data unavailable';
     console.error(e);
