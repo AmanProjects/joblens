@@ -319,7 +319,12 @@ const adapters = {
         const id = j.positionId || j.id || j.reqId;
         const title = j.postingTitle || j.title;
         if (!id || !title) continue;
-        if (search.pinned ? !isExcludedTitle(cp, title) : titleLooksRelevant(cp, title)) seen.set(id, j);
+        // A pinned search keeps titles containing one of its terms (by default
+        // the comma-separated parts of the query) plus anything that matches
+        // your profile; other searches keep only profile matches.
+        const terms = (search.mustInclude || search.query.split(',')).map((t) => t.trim().toLowerCase()).filter(Boolean);
+        const hit = search.pinned && !isExcludedTitle(cp, title) && terms.some((t) => title.toLowerCase().includes(t));
+        if (hit || titleLooksRelevant(cp, title)) seen.set(id, j);
       }
       if (results.length < 20) break;
     }
