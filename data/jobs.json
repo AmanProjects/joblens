@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-26T08:04:49.831Z",
- "durationMs": 57940,
+ "generatedAt": "2026-11-27T06:55:59.354Z",
+ "durationMs": 90631,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -19,15 +19,15 @@
   ]
  },
  "stats": {
-  "sourcesTried": 189,
-  "sourcesOk": 116,
-  "rawMatches": 153,
+  "sourcesTried": 193,
+  "sourcesOk": 120,
+  "rawMatches": 178,
   "alertJobs": 47,
-  "kept": 69,
+  "kept": 87,
   "dropped": {
-   "score": 59,
-   "age": 16,
-   "dup": 9
+   "score": 62,
+   "age": 19,
+   "dup": 10
   }
  },
  "sources": [
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 9
+   "ms": 34
   },
   {
    "source": "Ashby · huggingface",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 17
+   "ms": 48
   },
   {
    "source": "Ashby · jasper",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 11
+   "ms": 9
   },
   {
    "source": "Ashby · pitch",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 10
+   "ms": 36
   },
   {
    "source": "Ashby · speechify",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 12
+   "ms": 47
   },
   {
    "source": "Ashby · synthflow",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 11
+   "ms": 104
   },
   {
    "source": "Ashby · together-ai",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 37
   },
   {
    "source": "Ashby · typeface",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 37
   },
   {
    "source": "Greenhouse · ampere",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 56
   },
   {
    "source": "Greenhouse · atlassian",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 23
+   "ms": 44
   },
   {
    "source": "Greenhouse · booking",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 41
+   "ms": 38
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 30
+   "ms": 43
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 33
+   "ms": 44
   },
   {
    "source": "Greenhouse · deepmind",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 25
+   "ms": 38
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 34
+   "ms": 42
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 45
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 91
+   "ms": 45
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 29
+   "ms": 43
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 28
+   "ms": 87
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 43
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 34
+   "ms": 49
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 46
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 32
+   "ms": 47
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 35
+   "ms": 44
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 35
+   "ms": 41
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 23
+   "ms": 43
   },
   {
    "source": "Lever · mistral",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 322
+   "ms": 77
   },
   {
    "source": "Lever · scaler",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 104
+   "ms": 128
   },
   {
    "source": "Lever · simplilearn",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 91
+   "ms": 69
   },
   {
    "source": "Lever · unacademy",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 154
+   "ms": 66
   },
   {
    "source": "Lever · upgrad",
@@ -277,15 +277,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 86
+   "ms": 71
   },
   {
    "source": "Workday · Adobe",
    "ok": false,
-   "scanned": 0,
+   "scanned": 40,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19116
+   "ms": 45907
   },
   {
    "source": "Workday · AMD",
@@ -325,7 +325,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 18825
+   "ms": 25484
   },
   {
    "source": "Workday · Blackbaud",
@@ -349,7 +349,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 1
+   "ms": 0
   },
   {
    "source": "Workday · Citi",
@@ -469,7 +469,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19880
+   "ms": 19126
   },
   {
    "source": "Workday · NXP",
@@ -616,268 +616,282 @@
    "ms": 0
   },
   {
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "ok": true,
+   "scanned": 60,
+   "found": 22,
+   "ms": 758
+  },
+  {
    "source": "Greenhouse · datacamp",
    "ok": true,
    "scanned": 39,
    "found": 12,
-   "ms": 47
+   "ms": 83
   },
   {
    "source": "Ashby · openai",
    "ok": true,
    "scanned": 876,
    "found": 8,
-   "ms": 654
+   "ms": 532
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 161,
    "found": 7,
-   "ms": 5156
+   "ms": 5466
   },
   {
    "source": "Amazon",
    "ok": true,
-   "scanned": 269,
+   "scanned": 267,
    "found": 5,
-   "ms": 2985
+   "ms": 3918
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
-   "scanned": 878,
+   "scanned": 879,
    "found": 5,
-   "ms": 1557
+   "ms": 1464
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
-   "scanned": 391,
+   "scanned": 390,
    "found": 5,
-   "ms": 599
+   "ms": 871
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
-   "scanned": 200,
+   "scanned": 201,
    "found": 5,
-   "ms": 300
+   "ms": 234
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
    "scanned": 634,
    "found": 4,
-   "ms": 1518
+   "ms": 1610
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 54,
    "found": 4,
-   "ms": 82
+   "ms": 104
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
    "scanned": 362,
    "found": 4,
-   "ms": 879
+   "ms": 858
+  },
+  {
+   "source": "Apple · Documentation roles worldwide",
+   "ok": true,
+   "scanned": 40,
+   "found": 3,
+   "ms": 388
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
-   "scanned": 163,
+   "scanned": 161,
    "found": 3,
-   "ms": 239
+   "ms": 132
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 305,
    "found": 3,
-   "ms": 744
+   "ms": 9234
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
    "scanned": 390,
    "found": 2,
-   "ms": 199
+   "ms": 277
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 45,
    "found": 2,
-   "ms": 38
+   "ms": 36
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 392,
+   "scanned": 375,
    "found": 2,
-   "ms": 1191
+   "ms": 1264
   },
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 355,
+   "scanned": 360,
    "found": 2,
-   "ms": 245
+   "ms": 223
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
-   "scanned": 133,
+   "scanned": 134,
    "found": 2,
-   "ms": 238
+   "ms": 216
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
-   "scanned": 422,
+   "scanned": 421,
    "found": 2,
-   "ms": 936
+   "ms": 916
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 389,
+   "scanned": 388,
    "found": 2,
-   "ms": 603
+   "ms": 379
   },
   {
    "source": "Lever · spotify",
    "ok": true,
    "scanned": 97,
    "found": 2,
-   "ms": 606
+   "ms": 493
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 34,
    "found": 2,
-   "ms": 1201
+   "ms": 626
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
    "scanned": 92,
    "found": 2,
-   "ms": 1353
+   "ms": 509
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
-   "scanned": 122,
+   "scanned": 123,
    "found": 1,
-   "ms": 145
+   "ms": 137
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
-   "scanned": 106,
+   "scanned": 101,
    "found": 1,
-   "ms": 58
+   "ms": 84
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 53,
    "found": 1,
-   "ms": 47
+   "ms": 55
   },
   {
    "source": "Ashby · n8n",
    "ok": true,
-   "scanned": 74,
+   "scanned": 77,
    "found": 1,
-   "ms": 76
+   "ms": 163
   },
   {
    "source": "Ashby · notion",
    "ok": true,
    "scanned": 174,
    "found": 1,
-   "ms": 175
+   "ms": 186
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 150,
    "found": 1,
-   "ms": 109
+   "ms": 84
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
-   "scanned": 318,
+   "scanned": 319,
    "found": 1,
-   "ms": 348
+   "ms": 311
   },
   {
    "source": "Greenhouse · druva",
    "ok": true,
    "scanned": 24,
    "found": 1,
-   "ms": 43
+   "ms": 59
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
    "scanned": 141,
    "found": 1,
-   "ms": 165
+   "ms": 226
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
    "scanned": 243,
    "found": 1,
-   "ms": 723
+   "ms": 786
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
-   "scanned": 393,
+   "scanned": 398,
    "found": 1,
-   "ms": 430
+   "ms": 372
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
-   "scanned": 218,
+   "scanned": 222,
    "found": 1,
-   "ms": 461
+   "ms": 451
   },
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
-   "scanned": 77,
+   "scanned": 79,
    "found": 1,
-   "ms": 101
+   "ms": 99
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 772,
+   "scanned": 767,
    "found": 1,
-   "ms": 1061
+   "ms": 1091
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 111,
+   "scanned": 112,
    "found": 1,
-   "ms": 195
+   "ms": 295
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
-   "scanned": 100,
+   "scanned": 99,
    "found": 1,
    "ms": 122
   },
@@ -886,42 +900,58 @@
    "ok": true,
    "scanned": 42,
    "found": 1,
-   "ms": 586
+   "ms": 762
   },
   {
    "source": "Lever · meesho",
    "ok": true,
-   "scanned": 49,
+   "scanned": 60,
    "found": 1,
-   "ms": 563
+   "ms": 992
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
-   "scanned": 20,
+   "scanned": 17,
    "found": 1,
-   "ms": 494
+   "ms": 371
   },
   {
    "source": "Lever · zeta",
    "ok": true,
    "scanned": 38,
    "found": 1,
-   "ms": 553
+   "ms": 416
   },
   {
    "source": "SmartRecruiters · ServiceNow",
    "ok": true,
    "scanned": 169,
    "found": 1,
-   "ms": 1376
+   "ms": 668
+  },
+  {
+   "source": "Apple · Content & learning roles in India",
+   "ok": true,
+   "scanned": 1,
+   "found": 0,
+   "ms": 299,
+   "samples": []
+  },
+  {
+   "source": "Apple · Docs & content roles in India",
+   "ok": true,
+   "scanned": 15,
+   "found": 0,
+   "ms": 221,
+   "samples": []
   },
   {
    "source": "Ashby · anyscale",
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 32,
+   "ms": 21,
    "samples": [
     "Enterprise Account Executive",
     "Software Engineer, Ray Core",
@@ -934,7 +964,7 @@
    "ok": true,
    "scanned": 116,
    "found": 0,
-   "ms": 72,
+   "ms": 97,
    "samples": [
     "Technical Recruiter - Japan",
     "General Application - Cognition",
@@ -947,7 +977,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 21,
+   "ms": 11,
    "samples": []
   },
   {
@@ -955,7 +985,7 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 28,
+   "ms": 50,
    "samples": [
     "Head of Product Growth",
     "VP of Sales, AMER",
@@ -966,9 +996,9 @@
   {
    "source": "Ashby · elevenlabs",
    "ok": true,
-   "scanned": 112,
+   "scanned": 108,
    "found": 0,
-   "ms": 73,
+   "ms": 79,
    "samples": [
     "Full-Stack Engineer (Backend Leaning)",
     "Forward Deployed Engineer - Software Engineer - USA",
@@ -979,9 +1009,9 @@
   {
    "source": "Ashby · langchain",
    "ok": true,
-   "scanned": 101,
+   "scanned": 100,
    "found": 0,
-   "ms": 82,
+   "ms": 98,
    "samples": [
     "Web Lead",
     "Enterprise Account Executive (San Francisco Bay Area)",
@@ -994,7 +1024,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 11,
+   "ms": 83,
    "samples": []
   },
   {
@@ -1002,7 +1032,7 @@
    "ok": true,
    "scanned": 30,
    "found": 0,
-   "ms": 52,
+   "ms": 55,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1015,7 +1045,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 20,
+   "ms": 15,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1025,7 +1055,7 @@
    "ok": true,
    "scanned": 39,
    "found": 0,
-   "ms": 41,
+   "ms": 108,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Partner Sales Manager - Technology",
@@ -1038,7 +1068,7 @@
    "ok": true,
    "scanned": 8,
    "found": 0,
-   "ms": 38,
+   "ms": 21,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1064,7 +1094,7 @@
    "ok": true,
    "scanned": 183,
    "found": 0,
-   "ms": 158,
+   "ms": 177,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1077,7 +1107,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 51,
+   "ms": 73,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Engineering Manager, Mobile",
@@ -1090,7 +1120,7 @@
    "ok": true,
    "scanned": 40,
    "found": 0,
-   "ms": 50,
+   "ms": 41,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1101,9 +1131,9 @@
   {
    "source": "Ashby · sierra",
    "ok": true,
-   "scanned": 204,
+   "scanned": 203,
    "found": 0,
-   "ms": 189,
+   "ms": 226,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1116,7 +1146,7 @@
    "ok": true,
    "scanned": 35,
    "found": 0,
-   "ms": 36,
+   "ms": 35,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1129,7 +1159,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 68,
+   "ms": 56,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1140,11 +1170,11 @@
   {
    "source": "Ashby · synthesia",
    "ok": true,
-   "scanned": 24,
+   "scanned": 22,
    "found": 0,
-   "ms": 31,
+   "ms": 21,
    "samples": [
-    "SecOps Security Engineer (Staff-level, L6) ",
+    "Staff SecOps Security Engineer ",
     "Enterprise Account Executive",
     "Enterprise Account Executive DACH",
     "Strategic Account Executive"
@@ -1155,7 +1185,7 @@
    "ok": true,
    "scanned": 90,
    "found": 0,
-   "ms": 75,
+   "ms": 70,
    "samples": [
     "Technical Executive Communications, Senior Manager",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1168,7 +1198,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 20,
+   "ms": 26,
    "samples": []
   },
   {
@@ -1176,7 +1206,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 33,
+   "ms": 46,
    "samples": [
     "Global Account Manager",
     "Lead Solutions Engineer",
@@ -1187,11 +1217,11 @@
   {
    "source": "Greenhouse · adyen",
    "ok": true,
-   "scanned": 242,
+   "scanned": 234,
    "found": 0,
-   "ms": 239,
+   "ms": 129,
    "samples": [
-    " Account Manager",
+    "Account Manager",
     "Account Manager",
     "Account Manager",
     "Account Manager"
@@ -1200,9 +1230,9 @@
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 199,
+   "scanned": 202,
    "found": 0,
-   "ms": 431,
+   "ms": 539,
    "samples": [
     "Account Executive (Hotels)",
     "AirCover Specialist, Claims Experience",
@@ -1215,7 +1245,7 @@
    "ok": true,
    "scanned": 7,
    "found": 0,
-   "ms": 31,
+   "ms": 51,
    "samples": [
     "Account Executive, Corporate ",
     "Customer Success Manager",
@@ -1226,9 +1256,9 @@
   {
    "source": "Greenhouse · appian",
    "ok": true,
-   "scanned": 156,
+   "scanned": 158,
    "found": 0,
-   "ms": 273,
+   "ms": 191,
    "samples": [
     "Account Executive",
     "Account Executive",
@@ -1239,9 +1269,9 @@
   {
    "source": "Greenhouse · bitpanda",
    "ok": true,
-   "scanned": 39,
+   "scanned": 38,
    "found": 0,
-   "ms": 71,
+   "ms": 78,
    "samples": [
     "Business Operations Specialist",
     "CRM Automation Specialist  ",
@@ -1254,7 +1284,7 @@
    "ok": true,
    "scanned": 266,
    "found": 0,
-   "ms": 207,
+   "ms": 184,
    "samples": [
     "Account Executive, Small Business",
     "Account Executive, Small Business",
@@ -1265,9 +1295,9 @@
   {
    "source": "Greenhouse · celonis",
    "ok": true,
-   "scanned": 261,
+   "scanned": 258,
    "found": 0,
-   "ms": 273,
+   "ms": 217,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1280,7 +1310,7 @@
    "ok": true,
    "scanned": 106,
    "found": 0,
-   "ms": 127,
+   "ms": 118,
    "samples": [
     "Business Development Representative, Middle East",
     "Business Development Representative, Nordics",
@@ -1291,9 +1321,9 @@
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 523,
+   "scanned": 530,
    "found": 0,
-   "ms": 1379,
+   "ms": 1609,
    "samples": [
     "Account Executive, FedCiv",
     "Account Executive, Start Ups",
@@ -1304,14 +1334,14 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 257,
+   "scanned": 256,
    "found": 0,
-   "ms": 494,
+   "ms": 551,
    "samples": [
     "Acceleration Programs Intern",
     "Accounting Intern",
-    "Accounting Manager, Lending & Credit Products",
-    "Analyst, Privacy (Privacy Assessments)"
+    "Analyst, Privacy (Privacy Assessments)",
+    "Analytics Engineer Intern"
    ]
   },
   {
@@ -1319,7 +1349,7 @@
    "ok": true,
    "scanned": 49,
    "found": 0,
-   "ms": 101,
+   "ms": 107,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1330,9 +1360,9 @@
   {
    "source": "Greenhouse · coursera",
    "ok": true,
-   "scanned": 34,
+   "scanned": 37,
    "found": 0,
-   "ms": 62,
+   "ms": 139,
    "samples": [
     "Account Development Representative",
     "Account Lead - C4B",
@@ -1343,14 +1373,14 @@
   {
    "source": "Greenhouse · dataiku",
    "ok": true,
-   "scanned": 16,
+   "scanned": 15,
    "found": 0,
-   "ms": 57,
+   "ms": 61,
    "samples": [
     "Business Development Representative",
-    "Business Development Representative",
     "Director, Sales Engineering",
-    "Enterprise Account Executive, Japan | FSI "
+    "Enterprise Account Executive, Japan | FSI ",
+    "Enterprise Account Executive, South Korea"
    ]
   },
   {
@@ -1358,7 +1388,7 @@
    "ok": true,
    "scanned": 51,
    "found": 0,
-   "ms": 195,
+   "ms": 219,
    "samples": [
     "Application Security Engineer",
     "Application Security Engineer",
@@ -1371,15 +1401,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 43,
+   "ms": 45,
    "samples": []
   },
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 138,
+   "scanned": 137,
    "found": 0,
-   "ms": 246,
+   "ms": 192,
    "samples": [
     "Analyst Relations Manager | United States | Remote",
     "Commercial Account Executive, Growth | Remote | Germany",
@@ -1392,7 +1422,7 @@
    "ok": true,
    "scanned": 86,
    "found": 0,
-   "ms": 136,
+   "ms": 124,
    "samples": [
     "AI Control Lead",
     "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
@@ -1405,7 +1435,7 @@
    "ok": true,
    "scanned": 89,
    "found": 0,
-   "ms": 195,
+   "ms": 114,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1418,7 +1448,7 @@
    "ok": true,
    "scanned": 23,
    "found": 0,
-   "ms": 36,
+   "ms": 70,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Experience Intern - Part-Time ",
@@ -1431,7 +1461,7 @@
    "ok": true,
    "scanned": 41,
    "found": 0,
-   "ms": 120,
+   "ms": 108,
    "samples": [
     "Business Development Associate",
     "Customer Value Architect",
@@ -1442,14 +1472,14 @@
   {
    "source": "Greenhouse · monzo",
    "ok": true,
-   "scanned": 54,
+   "scanned": 58,
    "found": 0,
-   "ms": 209,
+   "ms": 101,
    "samples": [
     "Android Engineer",
     "Backend Engineer III ",
-    "Credit Model Validation Manager",
-    "Credit Model Validation Manager (Machine Learning & NPV Models)"
+    "Creator Marketing Executive",
+    "Credit Model Validation Manager"
    ]
   },
   {
@@ -1457,7 +1487,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 59,
+   "ms": 68,
    "samples": [
     "AFC Operations Team Lead (Italian Speaker)",
     "AFC Senior Associate / SAR Delegate",
@@ -1470,7 +1500,7 @@
    "ok": true,
    "scanned": 125,
    "found": 0,
-   "ms": 149,
+   "ms": 214,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1481,9 +1511,9 @@
   {
    "source": "Greenhouse · newrelic",
    "ok": true,
-   "scanned": 41,
+   "scanned": 42,
    "found": 0,
-   "ms": 233,
+   "ms": 212,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Associate HRBP",
@@ -1496,7 +1526,7 @@
    "ok": true,
    "scanned": 49,
    "found": 0,
-   "ms": 288,
+   "ms": 308,
    "samples": [
     "Account Manager",
     "Account Manager - Boston",
@@ -1507,14 +1537,14 @@
   {
    "source": "Greenhouse · samsara",
    "ok": true,
-   "scanned": 297,
+   "scanned": 298,
    "found": 0,
-   "ms": 285,
+   "ms": 314,
    "samples": [
     "Account Development Representative - Canada",
-    "Account Development Representative - Canada",
     "Account Development Representative - DACH",
-    "Account Development Representative - France"
+    "Account Development Representative - France",
+    "Account Development Representative II"
    ]
   },
   {
@@ -1522,7 +1552,7 @@
    "ok": true,
    "scanned": 158,
    "found": 0,
-   "ms": 288,
+   "ms": 133,
    "samples": [
     "Account Based Marketing Lead",
     "Account Executive, Air Force",
@@ -1535,7 +1565,7 @@
    "ok": true,
    "scanned": 84,
    "found": 0,
-   "ms": 116,
+   "ms": 165,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1546,9 +1576,9 @@
   {
    "source": "Greenhouse · sumologic",
    "ok": true,
-   "scanned": 27,
+   "scanned": 26,
    "found": 0,
-   "ms": 55,
+   "ms": 70,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1561,7 +1591,7 @@
    "ok": true,
    "scanned": 154,
    "found": 0,
-   "ms": 155,
+   "ms": 104,
    "samples": [
     "Accounting Manager ",
     "AI Accelerator Architect",
@@ -1572,9 +1602,9 @@
   {
    "source": "Greenhouse · toast",
    "ok": true,
-   "scanned": 299,
+   "scanned": 301,
    "found": 0,
-   "ms": 421,
+   "ms": 241,
    "samples": [
     "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
     "Android Software Engineer",
@@ -1587,7 +1617,7 @@
    "ok": true,
    "scanned": 2,
    "found": 0,
-   "ms": 40,
+   "ms": 48,
    "samples": [
     "Join Our Talent Community ",
     "Senior Merchandising Manager"
@@ -1598,7 +1628,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 55,
+   "ms": 97,
    "samples": [
     "Developer Advocate",
     "Director, HR",
@@ -1611,7 +1641,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 91,
+   "ms": 74,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1622,9 +1652,9 @@
   {
    "source": "Lever · cred",
    "ok": true,
-   "scanned": 11,
+   "scanned": 10,
    "found": 0,
-   "ms": 627,
+   "ms": 534,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1637,7 +1667,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 326,
+   "ms": 292,
    "samples": []
   },
   {
@@ -1645,15 +1675,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 89,
+   "ms": 69,
    "samples": []
   },
   {
    "source": "Lever · paytm",
    "ok": true,
-   "scanned": 193,
+   "scanned": 197,
    "found": 0,
-   "ms": 2119,
+   "ms": 578,
    "samples": [
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Bangalore",
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Noida",
@@ -1664,14 +1694,14 @@
   {
    "source": "Microsoft",
    "ok": true,
-   "scanned": 46,
+   "scanned": 47,
    "found": 0,
-   "ms": 4857,
+   "ms": 4435,
    "samples": [
-    "Senior Researcher - Self-Evolving Agentic Systems",
-    "Software Engineer II",
     "Senior Software Engineer",
-    "Senior Software Engineer"
+    "Software Engineer 2 - Frontend",
+    "Senior Researcher - Self-Evolving Agentic Systems",
+    "Software Engineer II"
    ]
   },
   {
@@ -1679,20 +1709,20 @@
    "ok": true,
    "scanned": 201,
    "found": 0,
-   "ms": 1392,
+   "ms": 769,
    "samples": [
     "[SO] Translation & Requirement Management Support Associate (Japanese + English required)",
-    "Secretary and Administrative Officer (Temporary contract until Dec 2027)",
-    "[BSV] Embedded Software Intern (C/C++, Modeling Language)",
-    "Compressor Engineer_HC"
+    "After Sales Technical Product and Field Expert",
+    "Lead Process Platform Architect",
+    "Senior Developer -  Flutter"
    ]
   },
   {
    "source": "SmartRecruiters · Canva",
    "ok": true,
-   "scanned": 19,
+   "scanned": 21,
    "found": 0,
-   "ms": 1875,
+   "ms": 724,
    "samples": [
     "Executive Operations, COO",
     "Staff Software Engineer - Export",
@@ -1705,20 +1735,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1082,
+   "ms": 508,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Experian",
    "ok": true,
-   "scanned": 83,
+   "scanned": 84,
    "found": 0,
-   "ms": 1472,
+   "ms": 532,
    "samples": [
+    "HR People Operations Governance & Compliance Lead",
+    "Senior Software Engineer",
     "Principal Cloud Platform Engineer",
-    "Product Knowledge Specialist",
-    "Application Support Analyst",
-    "Business Governance & Operational Analyst"
+    "Product Knowledge Specialist"
    ]
   },
   {
@@ -1726,7 +1756,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1120,
+   "ms": 452,
    "samples": []
   },
   {
@@ -1734,7 +1764,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1073,
+   "ms": 436,
    "samples": []
   },
   {
@@ -1742,7 +1772,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1075,
+   "ms": 427,
    "samples": []
   },
   {
@@ -1750,7 +1780,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1035,
+   "ms": 434,
    "samples": []
   },
   {
@@ -1758,20 +1788,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1084,
+   "ms": 435,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Ubisoft2",
    "ok": true,
-   "scanned": 122,
+   "scanned": 120,
    "found": 0,
-   "ms": 1169,
+   "ms": 526,
    "samples": [
-    "Administrative Coordinator",
-    "Coordonnateur·trice administratif·ve",
-    "Administrative Coordinator",
-    "Coordonnateur·trice administratif·ve"
+    "Security Specialist",
+    "Spécialiste sécurité",
+    "Data Scientist",
+    "VFX Artist - March of Giants"
    ]
   },
   {
@@ -1779,7 +1809,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1217,
+   "ms": 554,
    "samples": []
   },
   {
@@ -1787,7 +1817,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1058,
+   "ms": 460,
    "samples": []
   }
  ],
@@ -2748,6 +2778,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About DataCamp DataCamp's mission is to empower everyone with the data and AI skills essential for 21st-century success. By providing practical, engaging learning experiences, DataCamp equips learners and organizations of all sizes to harness the power of data and AI. As a trusted partner to over 17 million learners and 6,000+ companies, including 80% of the Fortune 1000, DataCamp is leading the charge in addressing ",
@@ -2781,6 +2812,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "The MongoDB Documentation team is a group of writers and engineers who develop and maintain the documentation for the MongoDB product family. Our goal is to help our readers, both humans and AI, successfully use MongoDB products by providing outstanding documentation. The MongoDB Documentation team is a part of the MongoDB Core Product organization and is tightly integrated with the engineering teams responsible for ",
@@ -2814,6 +2846,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Regional Learning Manager - FC At Amazon, our mission is to be Earth's most customer-centric company. Amazon is looking for an experienced Regional Learning Manager to lead and manage all aspects of the Learning & Development (L&D) function across Fulfillment Centers (FCs) in the region. Based in Bangalore with a degree of geographical flexibility, this role is pivotal in driving associate and manager capability, ens",
@@ -2851,6 +2884,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "yes",
    "visaEvidence": "les may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visa",
    "snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role As Platform Docs Lead at Anthropic, you will be the single-threaded",
@@ -2885,6 +2919,7 @@
     "Atlassian / GitHub"
    ],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing",
@@ -2918,6 +2953,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Relay Product Excellence (RPE) bridges Relay technology and operations. We deliver fast-paced investigations, exception management, and quality improvement programs that protect Carriers, Drivers, and Amazon Relay globally. We apply human judgment to the complex and ambiguous cases, identify gaps in automated and manual mechanisms, and surface the patterns in exceptions that point to a fix. Partnering with Relay Prod",
@@ -2945,6 +2981,7 @@
     "Automation"
    ],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -2977,6 +3014,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About Us\nBuild the future of banking.\nZeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to modernize their technology infrastructure and deliver secure, seamless digital banking experiences.\nOur Impact and Growth\nOur impact runs at ",
@@ -3009,6 +3047,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Amazon's Learning & Development (L&D) team within IN ATS Operations is seeking a highly experienced and results-oriented Learning Manager to lead and scale strategic L&D initiatives across our rapidly growing operations network. This is a pivotal role that sits at the intersection of talent strategy, learning innovation, and operational excellence — directly influencing how Amazon builds, develops, and retains world-",
@@ -3045,6 +3084,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "yes",
    "visaEvidence": "are based in San Francisco or willing to relocate with our relocation support, can be in the office every day a program runs, 3 days in a",
    "snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role The world's engineers want to get the most out of Claude. At Anthro",
@@ -3070,6 +3110,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3105,6 +3146,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Tru",
@@ -3137,6 +3179,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "As a QA Program Manager for Global Shared Services (GSS), you will support quality assurance initiatives for digital publishing campaigns within the team. You will manage straightforward QA projects tied to existing programs, collaborate with peers across teams, track project-level metrics, and execute quality processes within well-defined procedures — from asset creation support through campaign deployment and post-",
@@ -3173,6 +3216,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "yes",
    "visaEvidence": "age, marital status, veteran status, or disability status. We can sponsor visas to Germany; for any other country, you need to have e",
    "snippet": "The AI orchestration of your wildest imagination.\n\nn8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.\n\n",
@@ -3202,6 +3246,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3229,6 +3274,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3256,6 +3302,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3281,6 +3328,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3306,6 +3354,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3341,6 +3390,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Senior Technical Writer I, Technical Publications Location: Bangalore, India (Onsite) About the Team: We are a globally distributed, award-winning design organization of 70 talented individuals—including product designers, UX writers, technical writers, and UX researchers—spread across the U.S., Israel, and India. As our company and product portfolio rapidly grow, it's essential to scale our user experience and techn",
@@ -3377,6 +3427,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Tru",
@@ -3402,6 +3453,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3437,6 +3489,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team w",
@@ -3474,6 +3527,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing",
@@ -3510,6 +3564,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "yes",
    "visaEvidence": "les may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visa",
    "snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's sales organization is growing quickly across segments, ",
@@ -3542,6 +3597,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "🚀 About WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that u",
@@ -3574,6 +3630,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "🚀 About WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that u",
@@ -3608,6 +3665,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scali",
@@ -3642,6 +3700,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About the Team\n\nOpenAI Academy helps people develop the skills and judgment to use AI effectively in their work and communities. We deliver practical learning through workshops, online resources, and partners who train others. Our audiences include small businesses, nonprofits, educators, workforce organizations, and people learning to use AI for the first time.\n\nThe Academy team works closely with Customer Education",
@@ -3667,6 +3726,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3699,6 +3759,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Instructional designer - Job Description At Amazon, our mission is to be Earth's most customer-centric company. We're seeking an exceptional Instructional Designer to join our INFC Learning team to design, develop, and deliver innovative learning solutions that enhance strategic capabilities across the INFC organization. The ideal candidate will have proven experience in instructional design with a strong portfolio d",
@@ -3734,6 +3795,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are r",
@@ -3759,6 +3821,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3790,6 +3853,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "The MongoDB Documentation team is a group of writers and engineers who develop and maintain the documentation for the MongoDB product family. Our goal is to help our readers, both humans and AI, successfully use MongoDB products by providing outstanding documentation. The MongoDB Documentation team is a part of the MongoDB Core Product organization and is tightly integrated with the engineering teams responsible for ",
@@ -3819,6 +3883,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -3856,6 +3921,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing",
@@ -3888,6 +3954,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About the Role\n\nAt OpenAI, we are proud to build and operate our data centers with a community-first led approach. From construction to operations, we want to be positive partners within our data center communities that we are honored to call home…and we are just getting started.\n\nOpenAI is seeking a Workforce Development & Education Manager to help build local talent for data center construction, commissioning, and ",
@@ -3922,6 +3989,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "MKTQ427R49 We're looking for a content lead who sits at the intersection of brand content storytelling and AI-era discoverability. You will own the creation of high-quality and high-volume brand content, ensuring that content is structured, distributed, and measured to win visibility across AI answer engines. You will produce and edit compelling content and employ optimization strategies to make sure LLMs discover, p",
@@ -3957,24 +4025,25 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in brin",
    "description": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.\n\n\n\n\nABOUT THE ROLE:\n\n \n\nAs Manager, Enablement Programs, you will own the programs and operating system that help sellers ramp fast and execute with confidence — from global onboarding to role-readiness, Field OS, and AI-enabled enablement workflows. This role exists because we’re evolving our Enablement and GTM motion, and we need a leader to drive that change: set the standard for what “great” looks like in the era of AI, build an AI-native enablement model, and own the agentic workflows that help the field execute.\n\n\n\n\nWHAT YOU'LL ACHIEVE:\n\n - By day 90: Build the first version of the Field OS as a seller-ramp unlock (priority workflows, trusted resources, and AI-enabled execution moments by role).\n\n - By day 90: Map and prototype the core custom agents that help sellers ramp faster and apply the right support at each stage of the sales process.\n\n - By day 90: Refresh onboarding around continuous iteration (A/B testing, measurement, and role-specific alignment to the sales process) and implement onboarding engagement + impact metrics.\n\n - By day 90: Stand up a dedicated manager onboarding track to help managers ramp faster and reinforce new-hire success consistently.\n\n - By end of year 1: Make onboarding and role readiness a repeatable system that measurably improves ramp and raises the bar on enablement quality through tight feedback loops and durable workflows.\n\n\n\n\nSKILLS YOU'LL NEED TO BRING: \n\n - Proven ability to design and run global enablement programs end-to-end (especially onboarding), including live + async modalities across regions and time zones.\n\n - Strong program leadership and operating cadence: clear roadmaps, decision-making, stakeholder alignment, and measurement that drives iteration (not just reporting).\n\n - Experience building scalable enablement systems (resource governance, intake processes, comms rhythms) that sellers actually use.\n\n - AI-fluent approach to enablement: using AI and automation to improve quality, speed, and consistency of seller execution (and instrumenting adoption/impact).\n\n - People leadership experience managing and developing a small team; sets high standards and builds a calm, high-ownership operating rhythm.\n   \n   \n\nNotion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco, the estimated base salary range for this role is $220,000 - 275,000 per year.\n\n\n\nBy clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy https://notion.notion.site/Notion-Global-Recruiting-Privacy-Policy-fc3eb4e829354a26a2bb6fd5e289b550. https://dev.notion.so/a3ce416456924276a59de91bca740028?pvs=21\n\n\n\n#LI-Onsite\n\n\n\n\nA NOTE ON AI\n\nYou don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on.\n\n\n\n\nEQUAL OPPORTUNITY & ACCOMMODATIONS\n\nWe hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know.\n\n\n\nNotion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.\n\n\n\n"
   },
   {
-   "id": "gh-intercom-8155306",
+   "id": "gh-intercom-8337122",
    "title": "Senior Customer Education Manager, Live Programs",
    "company": "Fin",
-   "location": "London, England; London, Greater London, England, United Kingdom",
-   "locationLabel": "London, England; London, Greater London, England, United Kingdom",
+   "location": "Dublin, Ireland; London, Greater London, England, United Kingdom",
+   "locationLabel": "Dublin, Ireland; London, Greater London, England, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
    "source": "Greenhouse · intercom",
    "sourceType": "employer",
-   "postedAt": "2026-10-30T16:51:30.000Z",
-   "firstSeen": "2026-11-26T07:29:33.881Z",
+   "postedAt": "2026-10-30T16:51:32.000Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
    "score": 55,
    "tier": "fair",
    "reasons": [
@@ -3991,6 +4060,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel",
@@ -4023,6 +4093,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an",
@@ -4055,6 +4126,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About the Team\n\nOpenAI’s mission is to build safe artificial general intelligence that benefits all of humanity. Our Go To Market team helps customers understand, adopt, and deploy AI, bringing together Sales, Solutions, Support, Marketing, and Partnerships.\n\nOur education work spans higher education, country-level partnerships, and K–12 teachers. We help institutions and students build durable AI capabilities for th",
@@ -4088,6 +4160,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "As a Research Manager within Datadog AI Research ( DAIR ), you will lead a team working on fundamental research in post-training and multimodal observability-native decision models while remaining deeply engaged in the technical direction of the work. You will advance post-training approaches, simulated environments, synthetic data generation, and evaluation methods for agents operating across complex real-world syst",
@@ -4122,6 +4195,7 @@
    "domains": [
     "ai"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About Hevo\nAt Hevo Data, we’re building the future of data infrastructure for AI. Over 2,000 companies across 40+ countries trust Hevo to power their analytics. As a deep tech company, our engineering team solves some of the hardest problems in data integration, scale, and reliability.\nWe’re looking for a Technical Writer who goes beyond polishing prose. We want someone who tests the product hands-on, reads connector",
@@ -4154,6 +4228,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About the team\n\nCustomer Education helps enterprises develop the capabilities their workforce needs to use AI effectively, build and deploy AI solutions, and get more value from OpenAI’s products.\n\nAbout the role\n\nWe’re looking for a hands-on technical educator who enjoys building with AI and helping others learn to do the same. You’ll create practical education for enterprise developers building with OpenAI’s APIs a",
@@ -4187,41 +4262,11 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-c",
    "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... Learning is at the heart of Duolingo’s product, and AI is opening new ways to create, personalize, and evaluate learning experiences. We’re looking for a VP of Learning Design to lead our 40+ person Learning Experience (LX) organization day to day and help make every lesson more effective, motivating, and memorable for hundreds of millions of learners. Reporting to the VP of Learning Experience, you’ll help shape how Duolingo teaches, with your primary focus on building a strong organization and developing its people. You’ll lead through directors and other senior leaders, strengthen the team’s learning design and product capabilities, and ensure LX delivers strong results in partnership with Product, Design, Engineering, and Data across language, math, music, and chess. This role is based in our New York or Pittsburgh office. 🧠 You will... Help millions of people learn more effectively, identifying opportunities to improve how Duolingo teaches and guiding LX leaders to turn those opportunities into better learning experiences. Build a high-performing LX organization and leadership team, owning organizational design, hiring, leadership development, performance management, succession planning, and team health. Ensure LX delivers on its commitments, allocating resources to the highest-impact work, holding leaders accountable for results, and helping them resolve obstacles. Strengthen product capabilities across LX, helping leaders coach their teams to make sound product decisions, write clear specs and roadmaps, present effectively at Product Review, and use AI to ship small experiments independently. Represent LX in key cross-functional forums, build strong partnerships, and help its leaders influence product decisions and resolve cross-team challenges. ✅ You have... Experience leading a multidisciplinary organization through directors and other senior leaders in a fast-moving, product-led environment. A passion for people leadership, with a track record of developing strong leaders, empowering teams to take ownership, and delivering results through others. Meaningful grounding in learning design, learning science, or a related discipline, with the judgment to coach experts and connect learning principles to product decisions. Experience shaping consumer products through the teams you lead, including using AI to accelerate product development or content generation. Excellent executive communication and judgment, with the ability to make difficult tradeoffs, influence senior leaders across functions, and lead through ambiguity and change. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences or systems for generating and evaluating learning content at scale. Experience at a founder-led or rapidly scaling consumer technology company. Significant experience using Duolingo, and opinions about how to make it better. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $330,000 &mdash; $550,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
-  },
-  {
-   "id": "gh-datadog-8094924",
-   "title": "Program Manager, AI and Developer Community Content and Events",
-   "company": "Datadog",
-   "location": "San Francisco, California, USA; San Francisco, CA, United States",
-   "locationLabel": "San Francisco, California, USA; San Francisco, CA, United States",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://careers.datadoghq.com/detail/8094924/?gh_jid=8094924",
-   "source": "Greenhouse · datadog",
-   "sourceType": "employer",
-   "postedAt": "2026-07-29T19:09:40.000Z",
-   "firstSeen": "2026-11-26T07:29:33.881Z",
-   "score": 51,
-   "tier": "fair",
-   "reasons": [
-    "AI content/knowledge title"
-   ],
-   "skills": [
-    "People management",
-    "Automation",
-    "Change management"
-   ],
-   "domains": [
-    "ai"
-   ],
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "At Datadog we’re growing our investment in AI and Developer focused events. As we scale this program we’re looking to hire a Program Manager on our Community team to support our content and advocacy team efforts across these events. The Datadog Technical Advocacy team are focused on our local user communities, and bringing our technical content directly to our customers globally. You’ll be responsible for planning an",
-   "description": "At Datadog we’re growing our investment in AI and Developer focused events. As we scale this program we’re looking to hire a Program Manager on our Community team to support our content and advocacy team efforts across these events. The Datadog Technical Advocacy team are focused on our local user communities, and bringing our technical content directly to our customers globally. You’ll be responsible for planning and execution to deliver AI and Developer events, working across multiple teams at Datadog to ensure our event is high quality and a positive experience for our customers. At Datadog, we place value in our office culture - the relationships that it builds, the creativity it brings to the table, and the collaboration of being together. We operate as a hybrid workplace to ensure our employees can create a work-life harmony that best fits them. What You’ll Do: Growing Datadog’s presence at AI events and identifying opportunities for meetups, hands-on learning, and sponsored events, with a focus on AI or Developer events Planning technical programming for AI or developer events that Datadog hosts or sponsors Supporting AI and developer focused content at larger global events such as DASH, Datadog’s annual conference Tracking deadlines and deliverables for our content and events, including digital and physical assets, and working with vendors and procurement teams as needed to ensure event success Identifying and resolving risks and blockers for our event programing Maintaining our internal tools and public website for event agenda and speaker content Owning our onsite speaker experience for both internal and customer speakers Managing event programming onsite, coordinating rehearsals, staffing, and ensuring smooth onsite operations Collaborate closely with our Community teams, external stakeholders, and the VP of Community Create and refine processes; maintain focus on continual improvements, automation and scaling Communicate goals, status, risks, and impact to teams and stakeholders ensuring alignment and visibility of information across teams. Who You Are: You have approximately 2-5 years of experience in program management, leading similar initiatives such as large scale conferences and related programs within a similar technical environment (B2B SaaS company), partnering closely with technical stakeholders You have experience working collaboratively across cross-functional teams; strong leadership and interpersonal skills, experience building and fostering effective working relationships You have strong communication skills, attention to detail and enjoy building processes You take a data-driven approach to program management; building tools (workflows, custom work intake processes, estimation models), collecting and analyzing data, and driving stakeholder buy-in You have experience influencing without direct authority at senior levels internal and external to the organization Able to travel via train or air, domestically and internationally, up to 20% of the time Datadog values people from all walks of life. We understand not everyone will meet all the above qualifications on day one. That's okay. If you’re passionate about technology and want to grow your skills, we encourage you to apply. Benefits and Growth: New hire stock equity (RSUs) and employee stock purchase plan (ESPP) Continuous professional development, product training, and career pathing Intra-departmental mentor and buddy program for in-house networking An inclusive company culture, with the ability to join our Community Guilds Access to Inclusion Talks, our internal panel discussions Free, global Spring Health benefits for employees and dependents age 6+ Competitive global benefits Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog. #LI-Hybrid Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan. The reasonably estimated yearly salary for this role at Datadog is: $148,000 &mdash; $179,000 USD About Datadog: Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. Equal Opportunity at Datadog: Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference. Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications. Privacy and AI Guidelines: Any information you submit to Datadog as part of your application will be processed in accordance with Datadog’s Applican"
   },
   {
    "id": "li-4492176598",
@@ -4245,6 +4290,7 @@
    "domains": [
     "semi"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4276,6 +4322,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About the Role\n\nAs an Account Director for Higher Education in AMER, you will own strategic relationships with colleges, universities, and higher education systems as they move from AI experimentation to responsible, institution-wide transformation. You will work with presidents, provosts, CIOs, CTOs, academic and administrative leaders, researchers, security teams, and procurement stakeholders to define priority use",
@@ -4306,6 +4353,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "ABOUT THE TEAM\n\nCustomer Education helps people and organizations build the skills and confidence to use AI effectively. We create courses, live learning, community programs and product education that help people apply OpenAI’s products to their work.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for a User Education Lead who is excited about what AI can make possible for people at work and wants to bring more people along on th",
@@ -4339,6 +4387,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "FEQ427R548 The Impact You Will Have The pace of Data and AI is outrunning how most teams enable their field. Databricks ships at the edge of innovation, new products, frontier AI, deeper alliances, faster than any seller can absorb. The problem? Innovation the field can't explain simply doesn't drive adoption. In this role, you'll build the strategy, plan, process, and engine that turn our fast-moving products and GT",
@@ -4371,6 +4420,7 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About Druva Druva is the resilience foundation for the AI enterprise, helping organizations secure and recover from connected risk across data, cyber, identity, and AI. The Resilience Cloud is a fully managed, cloud-native SaaS platform that delivers air-gapped and immutable protection across cloud, SaaS, on-premises, endpoint, and edge environments. Powered by Dru MetaGraph, Druva’s graph-powered intelligence layer,",
@@ -4402,10 +4452,43 @@
    "domains": [
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-c",
    "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... The Duolingo English Test (DET) is a high-stakes assessment used by institutions around the world. Its integrity depends on proctors making accurate, consistent, and defensible decisions — even when sessions present ambiguous evidence or new forms of cheating. As the Proctor Quality and Learning Manager (L3) in Scaling Operations, you will own the end-to-end quality standard and learning system that keep our global proctor network aligned and effective as security threats, technology, and workflows evolve. You’ll define what “correct” looks like, run our calibration and adjudication program, and build ongoing training that measurably improves decision quality. You will partner with Psychometrics, Security, Operations, Product, and Engineering to ensure our human and AI-assisted workflows meet rigorous accuracy standards before and after deployment. This is an individual-contributor role within DET Proctoring Operations, with functional leadership over Training Specialists and adjudicators executing the program. 🧠 You will... Own the DET proctoring quality standard — maintain rubrics, decision rules, examples, and guidance that define accurate decisions across routine and difficult edge cases. Lead calibration and adjudication — operate recurring Proctor Certification Test cycles, resolve disputed decisions, identify patterns of disagreement, and ensure outcomes are consistent and auditable. Build and run an ongoing learning program — publish a forward-looking training calendar, deliver monthly interventions, and launch targeted training in response to quality signals, threats, or workflow changes. Measure effectiveness — use calibration results, audits, and performance trends to identify learning needs, evaluate training impact, and decide when to clarify standards, retrain, or update guidance. Guide specialist execution — set expectations for Training Specialists and adjudicators, assign deliverables, review outputs, and operate onboarding and certification that ramp new specialists quickly. Maintain durable sources of truth — keep calibration, adjudication, and training runbooks current so critical processes are documented and auditable. Evolve quality alongside proctoring — translate new threats and workflow changes into clear standards, training, and quality controls in partnership with Psychometrics, Security, Operations, Product, and Engineering. Represent the proctoring craft — bring frontline proctor evidence into product experiments and workflow decisions; assess whether launched changes preserve decision quality. Connect human and technology-assisted quality — establish benchmarks for AI-assisted workflows and validate automated capabilities against real sessions before deployment. ✅ You have... 5+ years in assessment development, scoring/rater quality, certification, quality assurance, or a field involving complex, consequential judgments; experience aligning reviewers to a shared standard through calibration programs. Adult-learning program experience spanning onboarding, certification, ongoing training, remediation, and effectiveness measurement (beyond one-off materials). Exceptional attention to detail and strong judgment in ambiguous cases; ability to produce clear, defensible decisions and guidance. Analytical fluency to interpret quality data, disagreement patterns, and performance trends and translate them into practical interventions. Clear written and verbal communication; ability to turn complex standards into precise, usable guidance and explain difficult calls. Cross-functional leadership without formal authority; experience directing contractors or partners toward clear accountability and outcomes. Demonstrated skill in quality standards and rubric design, building living systems with decision logs, change histories, and controls for auditability. Experience defining quality benchmarks and validation methods for human–technology workflows, including AI-assisted processes. Adaptability — comfort revising standards and programs as risks, products, and technology change. ⭐ Exceptional candidates will have... Experience in language assessment, test security, remote proctoring, trust and safety, or fraud prevention in high-integrity environments. Experience maintaining quality across large, distributed examiner/rater/reviewer/contractor populations. Familiarity with assessment concepts such as inter-rater agreement, reliability, standardization, and performance monitoring. Experience designing quality systems that span human judgment and technology-assisted workflows. Familiarity with learning-management systems, assessment platforms, quality-audit tools, or operational analytics. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: £90,630 &mdash; £122,617 GBP Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly "
+  },
+  {
+   "id": "apple-200684864",
+   "title": "Music Content Operations AIML Program Lead",
+   "company": "Apple (Machine Learning and AI)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200684864/music-content-operations-aiml-program-lead",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-09-21T18:44:57.713Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 46,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)",
+    "Content operations / strategy"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "RAG / knowledge for AI",
+    "Content operations",
+    "Automation"
+   ],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "A job at Apple is unlike any other you've had. You'll be challenged. You'll be inspired. And you'll be proud. Apple Music is looking for a Music Content Operations AIML Program Lead to help drive our strategic initiative to scale music content operations through models, agents, and automation. You'll lead the transition of music curation from a primarily manual operation toward a hybrid system where agents handle day",
+   "description": "A job at Apple is unlike any other you've had. You'll be challenged. You'll be inspired. And you'll be proud. Apple Music is looking for a Music Content Operations AIML Program Lead to help drive our strategic initiative to scale music content operations through models, agents, and automation. You'll lead the transition of music curation from a primarily manual operation toward a hybrid system where agents handle day-to-day work and human expertise is focused where it matters most — high-priority, high-risk, and quality-critical decisions. This is a full-time individual contributor role on our Content Operations team, reporting into Music Content Operations leadership. Sitting at the intersection of operations and advanced technology, you'll serve as the technical liaison between our operational workflows and the data science and engineering teams building the models, tools, and agentic systems that scale this work far beyond what manual review can achieve alone. You'll partner with engineering to develop agents, help establish the key infrastructure to support and integrate them, and define how humans stay in the loop as that infrastructure matures. You'll translate messy operational reality — everything from track-level metadata quirks to editorial judgment calls — into crisp technical requirements, evaluate the solutions that come back, and decide what ships."
   },
   {
    "id": "li-4462180957",
@@ -4429,6 +4512,7 @@
    "domains": [
     "semi"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4454,6 +4538,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4479,6 +4564,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4507,6 +4593,7 @@
     "ai",
     "learning"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "About the Team\n\nCustomer Education helps enterprises build an AI-enabled workforce. We help people develop the skills, confidence and judgment to use AI in their roles, build and deploy AI solutions, and lead changes in how work gets done.\n\nAbout the Role\n\nWe’re looking for an Advanced User Education Lead to help experienced and ambitious enterprise knowledge workers push further with AI. You’ll turn deep knowledge o",
@@ -4532,6 +4619,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4557,6 +4645,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4582,6 +4671,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4607,6 +4697,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4632,6 +4723,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4661,6 +4753,7 @@
     "Change management"
    ],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunit",
@@ -4690,6 +4783,7 @@
     "Change management"
    ],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that",
@@ -4717,6 +4811,7 @@
     "Structured authoring"
    ],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4742,6 +4837,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4769,6 +4865,7 @@
    "domains": [
     "semi"
    ],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4794,6 +4891,7 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
@@ -4819,10 +4917,497 @@
    ],
    "skills": [],
    "domains": [],
+   "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "",
    "description": ""
+  },
+  {
+   "id": "apple-200692963",
+   "title": "AI Optimization Content Strategist",
+   "company": "Apple (Marketing)",
+   "location": "Sunnyvale, United States of America",
+   "locationLabel": "Sunnyvale, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200692963/ai-optimization-content-strategist",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-11-05T04:41:25.797Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 35,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)",
+    "AI content/knowledge title"
+   ],
+   "skills": [],
+   "domains": [
+    "ai"
+   ],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Marcom is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all media and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring ma",
+   "description": "Marcom is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all media and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing and commerce experiences. The AI Search Strategy team is part of Marcom Strategy and is dedicated to creating inspiring and personalized experiences that help customers discover Apple products, services, and software through AI search."
+  },
+  {
+   "id": "apple-200691417",
+   "title": "Head of Content Strategy, Sales Coach",
+   "company": "Apple (Sales and Business Development)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200691417/head-of-content-strategy-sales-coach",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-26T17:48:34.354Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 34,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)",
+    "Docs/content leadership",
+    "Sales/customer training"
+   ],
+   "skills": [
+    "Content strategy"
+   ],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Imagine shaping how over 400,000 salespeople across 103 countries learn, connect, and share the Apple experience with customers every single day. Worldwide Channel Sales Programs (CSP) drives in-store sales across more than 50,000 points of sale worldwide. Together with our channel partners, we build an unmatched retail experience through store design, merchandising, demo technology, staffing, and the daily content t",
+   "description": "Imagine shaping how over 400,000 salespeople across 103 countries learn, connect, and share the Apple experience with customers every single day. Worldwide Channel Sales Programs (CSP) drives in-store sales across more than 50,000 points of sale worldwide. Together with our channel partners, we build an unmatched retail experience through store design, merchandising, demo technology, staffing, and the daily content that empowers every seller on the floor. We are looking for a Head of Content Strategy for Sales Coach, Apple's mobile engagement and learning platform for partner salespeople. Part content strategist, part creative leader, and part product owner, this role lives at the intersection of learning, culture, and mobile platform engagement. Your primary mission is driving active engagement: inspiring new sellers to open Sales Coach for the first time, and creating an experience so compelling that active users keep coming back. If you know how to build a modern content engine that feels like a feed people choose to watch rather than training they are assigned to complete, we want to talk to you."
+  },
+  {
+   "id": "apple-200694660",
+   "title": "Content Developer- Retail & Marcom Engineering",
+   "company": "Apple (Software and Services)",
+   "location": "Sunnyvale, United States of America",
+   "locationLabel": "Sunnyvale, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200694660/content-developer-retail-marcom-engineering",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-11-17T23:06:09.827Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purcha",
+   "description": "Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes. The Retail and Marcom Engineering team at Apple is seeking a hard-working, diligent Content Developer to handle data within our CMS and catalog management tools. This role will contribute to the success of the team by setting up content and guiding data infrastructure for new features and projects that the Apple Retail and Marcom Engineering team delivers into production. Your work will be seen by millions of customers world-wide."
+  },
+  {
+   "id": "apple-200694651",
+   "title": "Software Engineering Technical Lead, Apple Card & Savings",
+   "company": "Apple (Software and Services)",
+   "location": "New York City, United States of America",
+   "locationLabel": "New York City, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200694651/software-engineering-technical-lead-apple-card-savings",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-11-11T23:47:33.073Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "The Apple Card & Savings team is building the financial products that put users in control of their money. We built Apple Card to reinvent how credit cards work, and we continue to launch groundbreaking features used by millions of people every day. We are looking for a technical lead who craves the challenge of architecting mission-critical systems at scale, sets technical direction across teams, and is equally at h",
+   "description": "The Apple Card & Savings team is building the financial products that put users in control of their money. We built Apple Card to reinvent how credit cards work, and we continue to launch groundbreaking features used by millions of people every day. We are looking for a technical lead who craves the challenge of architecting mission-critical systems at scale, sets technical direction across teams, and is equally at home in a design review, a production incident, or a technical negotiation with a financial partner."
+  },
+  {
+   "id": "apple-200690757",
+   "title": "Software Engineer, Content Management Systems - Retail & Marcom Engineering",
+   "company": "Apple (Corporate Functions)",
+   "location": "Austin, United States of America",
+   "locationLabel": "Austin, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200690757/software-engineer-content-management-systems-retail-marcom-engineering",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-11-03T23:52:53.172Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purcha",
+   "description": "Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes. Marcom is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all medias and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing experiences. Marcom's Interactive Engineering team works on many high-impact projects that serve various Apple lines of business. We use the latest in open source technologies and continue to evolve and deliver solutions on a worldwide scale. Working with a variety of multi-functional teams, the Interactive Engineering group brings it all together to deliver the interactive experiences with an excellent group of software engineers while having fun along the way. This team is exciting and fast-paced; it’s a great place for people with exacting standards who want their work to matter."
+  },
+  {
+   "id": "apple-200689586",
+   "title": "Web Content Producer",
+   "company": "Apple (Corporate Functions)",
+   "location": "Austin, United States of America",
+   "locationLabel": "Austin, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200689586/web-content-producer",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-27T18:39:00.992Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish. The people here at Apple don’t just craft products— they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that i",
+   "description": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish. The people here at Apple don’t just craft products— they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental eﬀorts. Join Apple, and help us leave the world better than we found it."
+  },
+  {
+   "id": "apple-200690339",
+   "title": "EHS Content & Events Production Lead",
+   "company": "Apple (Corporate Functions)",
+   "location": "San Jose, United States of America",
+   "locationLabel": "San Jose, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200690339/ehs-content-events-production-lead",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-22T18:42:08.391Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages Apple’s retail stores, workplaces, and workplace services. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and ",
+   "description": "In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages Apple’s retail stores, workplaces, and workplace services. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and lead sustainability initiatives to reduce the environmental impact of all Apple facilities, including commute and renewable energy programs, and do everything we can to ensure the health and safety of all Apple personnel, facilities, and customers in our facilities around the world. The Environment Health & Safety team at Apple is growing and we are looking for an upbeat, dedicated and flexible professional to join a team committed to protecting the environment, health, and safety of our employees, customers and the global communities where we operate, while supporting our partners in their mission to develop amazing products. We are seeking an experienced, collaborative, and highly motivated EHS Content & Events Production Lead to provide dedicated EHS oversight for Apple's expanding storytelling — including World-Wide Events, Conference and Events Services, Apple Music, Apple TV, Apple Sports, PR, Marketing, and Experiential teams — driving in-person engagement with producing Business Unit (BU) leaders. You are a self-starter who works independently, anticipates the needs of the team, seeks out improvement opportunities, and thrives in a fast-paced environment. The successful candidate will possess a deep understanding of the culture, business practices, needs, and workflow across music, television/streaming, sports, and experiential event production. The role reports to the Manager, Content and Events Production EHS."
+  },
+  {
+   "id": "apple-200688011",
+   "title": "Manager, Technical Operations",
+   "company": "Apple (Marketing)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200688011/manager-technical-operations",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-09T19:26:08.807Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services, and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is responsible for managing end-to-end planning, production, in-person experiences, and all the unique details that make these events exception",
+   "description": "Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services, and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is responsible for managing end-to-end planning, production, in-person experiences, and all the unique details that make these events exceptional. The team includes professionals with backgrounds in event design, management, operations, broadcast, and production. We’re looking for inventive and collaborative people from a variety of creative and technical fields. We’re seeking a Manager, Technical Operations to lead a critical pillar within the WW Events organization focused on production. This role operates at the intersection of live event production and technical infrastructure, requiring a unique hybrid skillset across both disciplines. You will bring new ideas, technologies, and production approaches that evolve how we connect with global audiences. The Manager, Technical Operations will lead the strategy, engineering, and execution of the infrastructure and transmission pipelines that power Apple’s worldwide events, at any scale, in any format, for every audience."
+  },
+  {
+   "id": "apple-200687005",
+   "title": "Sr. Content Features Producer (Apple Services: Product, Design & Marketing)",
+   "company": "Apple (Design)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200687005/sr-content-features-producer-apple-services-product-design-marketing",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-02T16:42:27.041Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "The Apple Services Product, Design & Marketing organization is seeking a Senior Content Features Producer. Apple's entertainment services reach hundreds of millions of customers, and what nearly every one of them sees first is content — what gets surfaced, how it's framed, and whether it looks like something they'll love. Our team owns this layer, translating content design vision into technical execution. We help de",
+   "description": "The Apple Services Product, Design & Marketing organization is seeking a Senior Content Features Producer. Apple's entertainment services reach hundreds of millions of customers, and what nearly every one of them sees first is content — what gets surfaced, how it's framed, and whether it looks like something they'll love. Our team owns this layer, translating content design vision into technical execution. We help define and deliver content-driven experiences across services, test which of them actually work, and build the systems that let creative teams produce at a scale no manual process could reach. As a senior individual contributor, you will own a portfolio of those features end to end — deciding what they should be, writing the creative requirements engineering builds from, and carrying them to launch. Creative experimentation and creative data are a core part of that portfolio: you will work with Content Strategy to shape briefs that ask an answerable question, guide the development of creative made specifically to test it, and turn the results into practice that changes how creative gets made everywhere. The role asks for two ranges at once — the patience to set a year's direction and the instinct to catch a single broken fallback state the week before launch. You are credible in a design review and in an engineering review. You would rather create clarity than wait for it. Most of all, you care what it feels like to be the user on the other side of the screen: you are drawn to work that is visually rich and genuinely useful at once, and you treat the trade-off between the two as a problem to solve rather than a given."
+  },
+  {
+   "id": "apple-200686617",
+   "title": "Engineering Manager - Simulation Content",
+   "company": "Apple (Software and Services)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200686617/engineering-manager-simulation-content",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-01T19:27:40.672Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that insp",
+   "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something As an Engineering Manager in the Special Projects group, you will have an opportunity to be part of an innovation-focused organization within Apple that is exploring the overlapping space around Simulation and AI/ML. You will be able to work on ambitious, high-reward, and impactful projects in the early stages of development. This team has a strong focus on simulation in service of AI/ML projects. We use both traditional and generative AI techniques and we are looking for ways to adopt new techniques while making best use of long-standing ones. Our ideal engineering leader is fearless when it comes to trying new things and is willing to iterate on ideas. We value team members who can quickly prototype, and also iterate and polish all the way to high-quality implementations. Moreover, we value leaders who can foster collaboration within their team and with cross-functional groups."
+  },
+  {
+   "id": "apple-200658655",
+   "title": "Content Strategy & Planning Lead, Greenlights & Slate Management",
+   "company": "Apple (Corporate Functions)",
+   "location": "Culver City, United States of America",
+   "locationLabel": "Culver City, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200658655/content-strategy-planning-lead-greenlights-slate-management",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-01T00:48:10.339Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Imagine what you could do here. At Apple, new ideas have a way of becoming great products, services, and customer experiences very quickly. Do you love thinking analytically and have a passion for entertainment? This is a unique opportunity where you can marry the two in which your strategic thinking will have an impact on Apple TV’s content. Are you passionate about using your financial knowledge to navigate complex",
+   "description": "Imagine what you could do here. At Apple, new ideas have a way of becoming great products, services, and customer experiences very quickly. Do you love thinking analytically and have a passion for entertainment? This is a unique opportunity where you can marry the two in which your strategic thinking will have an impact on Apple TV’s content. Are you passionate about using your financial knowledge to navigate complex challenges? As part of this group, you'll play an integral role in ensuring our day-to-day financial health. You and your team will support Apple's growth, both top and bottom line, by applying the same level of innovation toward financial matters as we do toward our products and services. Join us, and you'll have an important role in continuing Apple's legacy of efficiency and success. This is an exciting opportunity, rich in analysis and playing a critical role in supporting strategic decision making. The Content Strategy & Planning team at Apple TV is responsible for managing the greenlight process, content valuation, slate management, deal analysis, and film ultimates. As this is a start-up initiative within Apple, the right person for this role will be able to work in a fast-paced, rapidly changing environment while juggling multiple priorities. Reporting to the Head of Content Strategy & Planning, as the Content Strategy & Planning Lead, Greenlights & Slate Management you will be a thought leader responsible for our most complex and ambiguous challenges in shaping financial and strategic value for Apple TV. You will serve as a key advisor to leadership, using your deep financial expertise to influence content decisions that will define the service years to come."
+  },
+  {
+   "id": "apple-200670842",
+   "title": "Technical Program & Quality Manager (System-in-Package)",
+   "company": "Apple (Operations and Supply Chain)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200670842/technical-program-quality-manager-system-in-package",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-09-30T20:24:38.652Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas tha",
+   "description": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it. Apple products are as alluring on the inside as they are on the outside. Inside every one of our products are some of the world's most challenging SiP designs. Imagine yourself as a select member of the team that brings these from concept to high-volume manufacturing."
+  },
+  {
+   "id": "apple-200648818",
+   "title": "Manager, Engineering Program Management - Claris",
+   "company": "Apple (Software and Services)",
+   "location": "San Francisco Bay Area, United States of America",
+   "locationLabel": "San Francisco Bay Area, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200648818/manager-engineering-program-management-claris",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-09-24T23:50:18.160Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Join Claris, an Apple company, as a Manager of Engineering Program Managers. We are seeking a talented manager to build and lead a high performing team of program managers that support the entire product development lifecycle across various functions including: Software Engineering, Product Management, QA, Legal, Customer Success, Design, Finance, and Marketing while fostering innovation, collaboration, and operation",
+   "description": "Join Claris, an Apple company, as a Manager of Engineering Program Managers. We are seeking a talented manager to build and lead a high performing team of program managers that support the entire product development lifecycle across various functions including: Software Engineering, Product Management, QA, Legal, Customer Success, Design, Finance, and Marketing while fostering innovation, collaboration, and operational effectiveness. Your leadership will be crucial in delivering high-quality software solutions for Claris to the market."
+  },
+  {
+   "id": "apple-200681844",
+   "title": "Technical Release Manager, Retail and Marcom Engineering",
+   "company": "Apple (Software and Services)",
+   "location": "Sunnyvale, United States of America",
+   "locationLabel": "Sunnyvale, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200681844/technical-release-manager-retail-and-marcom-engineering",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-09-08T21:09:19.920Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions",
+   "description": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless. Do you love building solutions to handle global complexity and immense scale? Imagine what you could do here. Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes."
+  },
+  {
+   "id": "apple-200675774",
+   "title": "Sr. Manager, Technical Production",
+   "company": "Apple (Marketing)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200675774/sr-manager-technical-production",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-08-10T19:02:37.725Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 30,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services, and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is responsible for managing end-to-end planning, production, in-person experiences, and all the unique details that make these events exception",
+   "description": "Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services, and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is responsible for managing end-to-end planning, production, in-person experiences, and all the unique details that make these events exceptional. The team includes professionals with backgrounds in event design, management, operations, broadcast, and production. We’re looking for inventive and collaborative people from a variety of creative and technical fields. We’re seeking a Senior Manager, Technical Production to lead a critical pillar within the WW Events organization focused on production. This role operates at the intersection of live event production and film production, requiring a unique hybrid skillset across both disciplines. You will bring new ideas, technologies, and production approaches that evolve how we connect with global audiences."
+  },
+  {
+   "id": "apple-200689351",
+   "title": "Graphics Software Content Engineer",
+   "company": "Apple (Hardware)",
+   "location": "Orlando, United States of America",
+   "locationLabel": "Orlando, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200689351/graphics-software-content-engineer",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-15T16:03:35.092Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 26,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)",
+    "Content operations / strategy"
+   ],
+   "skills": [
+    "Semiconductor / EDA",
+    "Governance / standards"
+   ],
+   "domains": [
+    "semi"
+   ],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Do you love problem solving and creating elegant solutions to highly complex technical challenges? As part of our Silicon Engineering team, you’ll help develop and manufacture our next-generation, high-performance, power-efficient graphics processors! You’ll ensure Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. Joining this team means you’ll be responsi",
+   "description": "Do you love problem solving and creating elegant solutions to highly complex technical challenges? As part of our Silicon Engineering team, you’ll help develop and manufacture our next-generation, high-performance, power-efficient graphics processors! You’ll ensure Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. Joining this team means you’ll be responsible for designing and building workloads that ensure Apple devices are best-in-class. Join us to help deliver the next groundbreaking product containing an Apple GPU! In this highly impactful role, you will be responsible for graphics workloads used by teams involved in all stages of the GPU development lifecycle, from early feature specification through silicon bring-up and beyond. You will work with other teams at engineering sites around the globe towards the shared goal of ensuring that Apple GPUs meet the highest quality and efficiency standards. This job involves designing, developing, and maintaining workloads for GPU architectural validation and design verification."
+  },
+  {
+   "id": "apple-200692032",
+   "title": "Technical Content Engineer, Claris",
+   "company": "Apple (Software and Services)",
+   "location": "Sunnyvale, United States of America",
+   "locationLabel": "Sunnyvale, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200692032/technical-content-engineer-claris",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-11-03T01:24:38.152Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 24,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)",
+    "Content operations / strategy"
+   ],
+   "skills": [
+    "Structured authoring",
+    "Automation"
+   ],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "At Claris, clear technical information helps customers turn ideas into working solutions. We're looking for a Technical Content Engineer who brings the practical skills of a software developer to our documentation team, and who will grow into the judgment of an excellent technical writer with support from our editorial team. You'll build and maintain the tools, pipelines, and workflows that make our documentation tea",
+   "description": "At Claris, clear technical information helps customers turn ideas into working solutions. We're looking for a Technical Content Engineer who brings the practical skills of a software developer to our documentation team, and who will grow into the judgment of an excellent technical writer with support from our editorial team. You'll build and maintain the tools, pipelines, and workflows that make our documentation team faster and more accurate — and you'll author customer-facing content directly as you develop that expertise. This role combines hands-on engineering and automation with technical writing, docs-as-code practices, and thoughtful use of AI."
+  },
+  {
+   "id": "apple-200635706",
+   "title": "Developer Publications - Content Engineer",
+   "company": "Apple (Software and Services)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200635706/developer-publications-content-engineer",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-09-25T04:18:20.203Z",
+   "firstSeen": "2026-11-27T06:55:59.354Z",
+   "score": 19,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)",
+    "Content operations / strategy"
+   ],
+   "skills": [],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or experience we deliver is the result of us making each other's ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It's the diversity of our people and",
+   "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or experience we deliver is the result of us making each other's ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It's the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you'll do more than join something — you'll add something. In Developer Publications, we teach people to design and build incredible products and software for Apple’s platforms. Our audience includes developers getting their first introduction to Apple platforms, designers using our Human Interface Guidelines, accessory makers and industry partners, and advanced engineers learning our hundreds of frameworks. As a Content Engineer focused on Car Experience, you'll contribute to technical documentation that enables automakers worldwide to integrate CarPlay, CarPlay Ultra, and car keys into vehicles, directly impacting the experiences of millions of drivers. You'll partner with the Car Experience engineering team, editors, engineers, designers, and other teams across Apple to define, edit, and author hardware specifications and integration requirements, while also developing documentation tooling and contributing to the broader documentation ecosystem."
   }
  ]
 }
