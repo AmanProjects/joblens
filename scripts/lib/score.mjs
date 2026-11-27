@@ -38,6 +38,8 @@ function excluded(cp, title) {
   return !!cp.engineeringRe && cp.engineeringRe.test(title) && !cp.docsWordsRe.test(title);
 }
 
+export const isExcludedTitle = (cp, title) => excluded(cp, title || '');
+
 // Cheap pre-filter so we only pull descriptions for promising titles.
 export function titleLooksRelevant(cp, title) {
   if (!title) return false;

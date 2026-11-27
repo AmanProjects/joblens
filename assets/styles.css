@@ -249,3 +249,4 @@ dialog input, dialog select, dialog textarea { width: 100%; margin-top: 3px; }
 .chip.verified { background: var(--surface-2); color: var(--excellent); }
 .chip.alert { background: var(--fair-soft); color: var(--fair); }
 .updated .version { font-size: 11.5px; opacity: .75; }
+.chip.pinned { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
