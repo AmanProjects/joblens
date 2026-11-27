@@ -75,7 +75,7 @@ function filtered() {
     if (ui.onlyNew && !isNew(j)) return false;
     if (ui.tier === 'excellent' && j.tier !== 'excellent') return false;
     if (ui.tier === 'good' && j.tier === 'fair') return false;
-    if (ui.loc === 'default' && !['india', 'remote', 'global-visa'].includes(j.fit)) return false;
+    if (ui.loc === 'default' && !(['india', 'remote', 'global-visa'].includes(j.fit) || j.pinned)) return false;
     if (ui.loc === 'visa' && j.fit !== 'global-visa') return false;
     if (ui.domain !== 'all' && !(j.domains || []).includes(ui.domain)) return false;
     if (ui.src === 'employer' && j.sourceType === 'alert') return false;
@@ -109,7 +109,7 @@ function jobCard(j) {
     <div>
       <h3><a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)}</a>${isNew(j) ? '<span class="badge-new">NEW</span>' : ''}</h3>
       <div class="meta"><span class="co">${esc(j.company)}</span><span>${esc(j.locationLabel)}</span><span>${posted}</span><span>${esc(j.source)}</span></div>
-      <div class="chips">${(j.domains || []).map((d) => `<span class="chip dom-${d}">${esc(DOMAIN_LABEL[d] || d)}</span>`).join('')}${j.sourceType === 'alert' ? '<span class="chip alert" title="From your job-alert email. A job-board listing, not read from the employer\'s own site.">Job-board alert</span>' : '<span class="chip verified" title="Read from the employer\'s own careers system">✓ Employer site</span>'}${j.visa === 'yes' ? `<span class="chip visa" title="${esc(j.visaEvidence)}">✈ Visa sponsorship stated</span>` : ''}${j.visa === 'no' ? `<span class="chip novisa" title="${esc(j.visaEvidence)}">No sponsorship</span>` : ''}${j.reasons.filter((r) => r !== 'Visa sponsorship offered').map((r) => `<span class="chip why">${esc(r)}</span>`).join('')}${j.skills.slice(0, 6).map((s) => `<span class="chip">${esc(s)}</span>`).join('')}</div>
+      <div class="chips">${(j.domains || []).map((d) => `<span class="chip dom-${d}">${esc(DOMAIN_LABEL[d] || d)}</span>`).join('')}${j.pinned ? '<span class="chip pinned" title="Result of a search you asked JobLens to follow">📌 Your search</span>' : ''}${j.sourceType === 'alert' ? '<span class="chip alert" title="From your job-alert email. A job-board listing, not read from the employer\'s own site.">Job-board alert</span>' : '<span class="chip verified" title="Read from the employer\'s own careers system">✓ Employer site</span>'}${j.visa === 'yes' ? `<span class="chip visa" title="${esc(j.visaEvidence)}">✈ Visa sponsorship stated</span>` : ''}${j.visa === 'no' ? `<span class="chip novisa" title="${esc(j.visaEvidence)}">No sponsorship</span>` : ''}${j.reasons.filter((r) => r !== 'Visa sponsorship offered').map((r) => `<span class="chip why">${esc(r)}</span>`).join('')}${j.skills.slice(0, 6).map((s) => `<span class="chip">${esc(s)}</span>`).join('')}</div>
       ${j.visa === 'yes' && j.visaEvidence ? `<div class="evidence">From the posting: “…${esc(j.visaEvidence)}…”</div>` : ''}
       ${j.snippet ? `<details class="snippet"><summary>Preview</summary><p>${esc(j.snippet)}…</p></details>` : ''}
       ${j.location && j.location !== j.locationLabel ? `<div class="meta" style="margin-top:6px">${esc(j.location.slice(0, 160))}</div>` : ''}
@@ -484,7 +484,8 @@ async function boot() {
     const res = await fetch(`data/jobs.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
-    $('#updated').innerHTML = `Updated ${esc(ago(data.generatedAt))}<br>${new Date(data.generatedAt).toLocaleString()}`;
+    const version = document.querySelector('meta[name="app-version"]')?.content || 'dev';
+    $('#updated').innerHTML = `Jobs updated ${esc(ago(data.generatedAt))}<br>${new Date(data.generatedAt).toLocaleString()}<br><span class="version">App version ${esc(version)}</span>`;
   } catch (e) {
     $('#updated').textContent = 'Job data unavailable';
     console.error(e);

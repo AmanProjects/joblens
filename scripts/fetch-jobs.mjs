@@ -4,7 +4,7 @@
 // No dependencies; needs Node 20+. Run: node scripts/fetch-jobs.mjs
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { compileProfile, scoreJob, titleLooksRelevant, tierOf } from './lib/score.mjs';
+import { compileProfile, scoreJob, titleLooksRelevant, tierOf, isExcludedTitle } from './lib/score.mjs';
 // Every source below is run by the employer itself (its applicant-tracking
 // board or official careers API), so each link goes to the employer's posting.
 
@@ -307,6 +307,45 @@ const adapters = {
     }));
   },
 
+  // Apple Careers (jobs.apple.com). Apple's search page calls an internal
+  // JSON API; its shape isn't documented, so this tries the API first and
+  // falls back to the data embedded in the server-rendered search page.
+  async apple(search) {
+    const seen = new Map();
+    for (let page = 1; page <= (search.pages || 2); page++) {
+      const results = await appleSearch(search, page);
+      scanned(results);
+      for (const j of results) {
+        const id = j.positionId || j.id || j.reqId;
+        const title = j.postingTitle || j.title;
+        if (!id || !title) continue;
+        // A pinned search keeps titles containing one of its terms (by default
+        // the comma-separated parts of the query) plus anything that matches
+        // your profile; other searches keep only profile matches.
+        const terms = (search.mustInclude || search.query.split(',')).map((t) => t.trim().toLowerCase()).filter(Boolean);
+        const hit = search.pinned && !isExcludedTitle(cp, title) && terms.some((t) => title.toLowerCase().includes(t));
+        if (hit || titleLooksRelevant(cp, title)) seen.set(id, j);
+      }
+      if (results.length < 20) break;
+    }
+    return [...seen.values()].map((j) => {
+      const id = j.positionId || j.id || j.reqId;
+      const slug = j.transformedPostingTitle || (j.postingTitle || j.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const locs = (j.locations || []).map((l) => [l.name, l.countryName].filter(Boolean).join(', '));
+      return {
+        id: `apple-${id}`,
+        title: j.postingTitle || j.title,
+        company: j.team?.teamName ? `Apple (${j.team.teamName})` : 'Apple',
+        location: [...new Set(locs)].join('; ') + (j.homeOffice ? '; Remote' : ''),
+        url: `https://jobs.apple.com/en-us/details/${id}/${slug}`,
+        postedAt: toISO(j.postDateInGMT || j.postingDate),
+        description: plain(j.jobSummary || ''),
+        pinned: !!search.pinned,
+        pinnedLabel: search.label,
+      };
+    });
+  },
+
   async oracle() {
     const seen = new Map();
     for (const q of QUERIES.slice(0, 4)) {
@@ -324,6 +363,49 @@ const adapters = {
   },
 };
 
+async function appleSearch(search, page) {
+  const errors = [];
+  // 1) JSON API, which needs a CSRF token and the cookies that come with it.
+  try {
+    const tok = await fetch('https://jobs.apple.com/api/v1/CSRFToken', { headers: { 'User-Agent': BROWSER_UA, Accept: 'application/json' } });
+    const csrf = tok.headers.get('x-apple-csrf-token');
+    const cookie = (tok.headers.getSetCookie?.() || []).map((c) => c.split(';')[0]).join('; ');
+    if (!csrf) throw new Error(`no CSRF token (HTTP ${tok.status})`);
+    const body = {
+      query: search.query, filters: search.locations?.length ? { locations: search.locations.map((l) => `postLocation-${l}`) } : {},
+      page, locale: 'en-us', sort: search.sort || 'relevance', format: { longDate: 'MMMM D, YYYY', mediumDate: 'MMM D, YYYY' },
+    };
+    const data = await http('https://jobs.apple.com/api/v1/search', {
+      method: 'POST', body,
+      headers: { 'User-Agent': BROWSER_UA, 'x-apple-csrf-token': csrf, Cookie: cookie, Origin: 'https://jobs.apple.com', Referer: 'https://jobs.apple.com/en-us/search' },
+    });
+    const res = data.res || data;
+    if (Array.isArray(res.searchResults)) return res.searchResults;
+    throw new Error('API answered without searchResults');
+  } catch (e) { errors.push(`api: ${e.message}`); }
+  // 2) Server-rendered search page with embedded hydration data.
+  try {
+    const q = new URLSearchParams({ search: search.query, sort: search.sort || 'relevance', page: String(page) });
+    if (search.pageLocation) q.set('location', search.pageLocation);
+    const html = await http(`https://jobs.apple.com/en-us/search?${q}`, { type: 'text', headers: { 'User-Agent': BROWSER_UA, Accept: 'text/html' } });
+    const m = html.match(/__staticRouterHydrationData\s*=\s*JSON\.parse\(("(?:[^"\\]|\\.)*")\)/);
+    if (m) {
+      const state = JSON.parse(JSON.parse(m[1]));
+      const found = findArray(state, 'searchResults');
+      if (found) return found;
+    }
+    throw new Error('no embedded search data in page');
+  } catch (e) { errors.push(`page: ${e.message}`); }
+  throw new Error(errors.join(' | '));
+}
+
+function findArray(obj, key, depth = 0) {
+  if (!obj || typeof obj !== 'object' || depth > 8) return null;
+  if (Array.isArray(obj[key])) return obj[key];
+  for (const v of Object.values(obj)) { const r = findArray(v, key, depth + 1); if (r) return r; }
+  return null;
+}
+
 // ---------- run ----------
 
 const tasks = [
@@ -332,6 +414,7 @@ const tasks = [
   ...sources.ashby.map((s) => ({ kind: 'ashby', key: s, label: `Ashby · ${s}` })),
   ...sources.smartrecruiters.map((s) => ({ kind: 'smartrecruiters', key: s, label: `SmartRecruiters · ${s}` })),
   ...sources.workday.map((w) => ({ kind: 'workday', key: w, label: `Workday · ${w.name}` })),
+  ...(sources.apple || []).map((a) => ({ kind: 'apple', key: a, label: `Apple · ${a.label}` })),
   ...sources.aggregators.map((a) => ({ kind: a, key: a, label: a.charAt(0).toUpperCase() + a.slice(1) })),
 ];
 
@@ -384,12 +467,19 @@ const byKey = new Map();
 let dropped = { score: 0, age: 0, dup: 0 };
 for (const j of raw) {
   if (!j.title || !j.url) continue;
-  const s = scoreJob(cp, j);
-  if (!s || s.score < profile.minScore) { dropped.score++; continue; }
+  let s = scoreJob(cp, j);
+  if (j.pinned) {
+    // Results of a search you asked for are always kept (unless the title is
+    // on the exclude list), whatever their score or location.
+    if (!s) s = { score: 30, fit: 'elsewhere', locationLabel: j.location || 'Location not stated', remote: false, reasons: [], skills: [], domains: [], visa: 'unknown', visaEvidence: '' };
+    s.reasons = [`Your search: ${j.pinnedLabel}`, ...s.reasons];
+  } else {
+    if (!s || s.score < profile.minScore) { dropped.score++; continue; }
   // Roles outside India stay when the employer's posting offers visa sponsorship
   // (fit "global-visa"), or, for reference, when the title is a strong leadership
   // match and the posting doesn't rule sponsorship out.
-  if (s.fit === 'elsewhere' && (s.score < 45 || s.visa === 'no')) { dropped.score++; continue; }
+    if (s.fit === 'elsewhere' && (s.score < 45 || s.visa === 'no')) { dropped.score++; continue; }
+  }
   if (j.postedAt && Date.parse(j.postedAt) < cutoff) { dropped.age++; continue; }
   const prev = prevById.get(j.id);
   const job = {
@@ -410,6 +500,7 @@ for (const j of raw) {
     reasons: s.reasons,
     skills: s.skills,
     domains: s.domains,
+    pinned: !!j.pinned,
     visa: s.visa,
     visaEvidence: s.visaEvidence,
     snippet: (j.description || '').slice(0, 420),

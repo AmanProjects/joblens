@@ -411,5 +411,40 @@
     "amazon",
     "microsoft",
     "oracle"
+  ],
+  "apple": [
+    {
+      "label": "Technical Content Engineer, Claris (USA)",
+      "query": "Technical Content Engineer, Claris",
+      "locations": [
+        "USA"
+      ],
+      "pageLocation": "united-states-USA",
+      "pages": 3,
+      "pinned": true
+    },
+    {
+      "label": "Docs & content roles in India",
+      "query": "technical writer",
+      "locations": [
+        "IND"
+      ],
+      "pageLocation": "india-IND",
+      "pages": 2
+    },
+    {
+      "label": "Content & learning roles in India",
+      "query": "content",
+      "locations": [
+        "IND"
+      ],
+      "pageLocation": "india-IND",
+      "pages": 2
+    },
+    {
+      "label": "Documentation roles worldwide",
+      "query": "documentation",
+      "pages": 2
+    }
   ]
 }

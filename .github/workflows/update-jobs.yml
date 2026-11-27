@@ -41,7 +41,18 @@ jobs:
       - name: Scan job sources
         run: node scripts/fetch-jobs.mjs
 
+      # Only main commits data. Scans on other branches keep it as a build
+      # artifact, so branches never conflict with main over data/jobs.json.
+      - name: Keep branch scan results
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobs-json
+          path: data/jobs.json
+          retention-days: 7
+
       - name: Commit refreshed data
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "joblens-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -60,6 +71,12 @@ jobs:
           mkdir -p _site/data
           cp -r index.html assets resume _site/
           cp data/jobs.json _site/data/
+          # Stamp asset URLs with the commit so browsers fetch new code after
+          # each deploy instead of reusing a cached copy for up to 10 minutes.
+          V="${GITHUB_SHA::7}"
+          sed -i "s#assets/styles.css#assets/styles.css?v=$V#; s#assets/app.js#assets/app.js?v=$V#; s#content=\"dev\"#content=\"$V\"#" _site/index.html
+          sed -i "s#'./resume.js'#'./resume.js?v=$V'#" _site/assets/app.js
+          grep -q "app.js?v=$V" _site/index.html && grep -q "resume.js?v=$V" _site/assets/app.js
 
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
