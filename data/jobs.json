@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-27T06:55:59.354Z",
- "durationMs": 90631,
+ "generatedAt": "2026-11-27T06:57:59.415Z",
+ "durationMs": 80743,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -21,12 +21,12 @@
  "stats": {
   "sourcesTried": 193,
   "sourcesOk": 120,
-  "rawMatches": 178,
+  "rawMatches": 164,
   "alertJobs": 47,
-  "kept": 87,
+  "kept": 75,
   "dropped": {
    "score": 62,
-   "age": 19,
+   "age": 17,
    "dup": 10
   }
  },
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 34
+   "ms": 54
   },
   {
    "source": "Ashby · huggingface",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 48
+   "ms": 52
   },
   {
    "source": "Ashby · jasper",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 9
+   "ms": 52
   },
   {
    "source": "Ashby · pitch",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 36
+   "ms": 55
   },
   {
    "source": "Ashby · speechify",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 47
+   "ms": 66
   },
   {
    "source": "Ashby · synthflow",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 104
+   "ms": 94
   },
   {
    "source": "Ashby · together-ai",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 179
   },
   {
    "source": "Ashby · typeface",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 50
   },
   {
    "source": "Greenhouse · ampere",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 56
+   "ms": 54
   },
   {
    "source": "Greenhouse · atlassian",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 56
   },
   {
    "source": "Greenhouse · booking",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 38
+   "ms": 53
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 43
+   "ms": 95
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 56
   },
   {
    "source": "Greenhouse · deepmind",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 38
+   "ms": 58
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 42
+   "ms": 47
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 45
+   "ms": 67
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 45
+   "ms": 49
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 43
+   "ms": 55
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 87
+   "ms": 145
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 43
+   "ms": 75
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 49
+   "ms": 76
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 46
+   "ms": 60
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 47
+   "ms": 50
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 54
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 41
+   "ms": 52
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 43
+   "ms": 49
   },
   {
    "source": "Lever · mistral",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 77
+   "ms": 69
   },
   {
    "source": "Lever · scaler",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 128
+   "ms": 63
   },
   {
    "source": "Lever · simplilearn",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 69
+   "ms": 77
   },
   {
    "source": "Lever · unacademy",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 68
   },
   {
    "source": "Lever · upgrad",
@@ -277,15 +277,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 71
+   "ms": 68
   },
   {
    "source": "Workday · Adobe",
    "ok": false,
-   "scanned": 40,
+   "scanned": 20,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 45907
+   "ms": 42228
   },
   {
    "source": "Workday · AMD",
@@ -325,7 +325,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 25484
+   "ms": 18789
   },
   {
    "source": "Workday · Blackbaud",
@@ -469,7 +469,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19126
+   "ms": 19605
   },
   {
    "source": "Workday · NXP",
@@ -616,326 +616,326 @@
    "ms": 0
   },
   {
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "ok": true,
-   "scanned": 60,
-   "found": 22,
-   "ms": 758
-  },
-  {
    "source": "Greenhouse · datacamp",
    "ok": true,
    "scanned": 39,
    "found": 12,
-   "ms": 83
+   "ms": 354
+  },
+  {
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "ok": true,
+   "scanned": 60,
+   "found": 8,
+   "ms": 863
   },
   {
    "source": "Ashby · openai",
    "ok": true,
    "scanned": 876,
    "found": 8,
-   "ms": 532
+   "ms": 651
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 161,
    "found": 7,
-   "ms": 5466
+   "ms": 5157
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 267,
    "found": 5,
-   "ms": 3918
+   "ms": 4050
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
    "scanned": 879,
    "found": 5,
-   "ms": 1464
+   "ms": 1713
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
    "scanned": 390,
    "found": 5,
-   "ms": 871
+   "ms": 752
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
    "scanned": 201,
    "found": 5,
-   "ms": 234
+   "ms": 302
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
    "scanned": 634,
    "found": 4,
-   "ms": 1610
+   "ms": 1620
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 54,
    "found": 4,
-   "ms": 104
+   "ms": 114
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
    "scanned": 362,
    "found": 4,
-   "ms": 858
+   "ms": 999
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 388
+   "ms": 439
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
    "scanned": 161,
    "found": 3,
-   "ms": 132
+   "ms": 217
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 305,
    "found": 3,
-   "ms": 9234
+   "ms": 611
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
    "scanned": 390,
    "found": 2,
-   "ms": 277
+   "ms": 345
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 45,
    "found": 2,
-   "ms": 36
+   "ms": 74
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
    "scanned": 375,
    "found": 2,
-   "ms": 1264
+   "ms": 1267
   },
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
    "scanned": 360,
    "found": 2,
-   "ms": 223
+   "ms": 216
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 134,
    "found": 2,
-   "ms": 216
+   "ms": 214
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
    "scanned": 421,
    "found": 2,
-   "ms": 916
+   "ms": 1082
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
    "scanned": 388,
    "found": 2,
-   "ms": 379
+   "ms": 370
   },
   {
    "source": "Lever · spotify",
    "ok": true,
    "scanned": 97,
    "found": 2,
-   "ms": 493
+   "ms": 541
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 34,
    "found": 2,
-   "ms": 626
+   "ms": 614
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
    "scanned": 92,
    "found": 2,
-   "ms": 509
+   "ms": 590
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
    "scanned": 123,
    "found": 1,
-   "ms": 137
+   "ms": 177
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
    "scanned": 101,
    "found": 1,
-   "ms": 84
+   "ms": 176
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 53,
    "found": 1,
-   "ms": 55
+   "ms": 93
   },
   {
    "source": "Ashby · n8n",
    "ok": true,
    "scanned": 77,
    "found": 1,
-   "ms": 163
+   "ms": 144
   },
   {
    "source": "Ashby · notion",
    "ok": true,
    "scanned": 174,
    "found": 1,
-   "ms": 186
+   "ms": 248
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 150,
    "found": 1,
-   "ms": 84
+   "ms": 109
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 319,
    "found": 1,
-   "ms": 311
+   "ms": 271
   },
   {
    "source": "Greenhouse · druva",
    "ok": true,
    "scanned": 24,
    "found": 1,
-   "ms": 59
+   "ms": 71
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
    "scanned": 141,
    "found": 1,
-   "ms": 226
+   "ms": 508
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
    "scanned": 243,
    "found": 1,
-   "ms": 786
+   "ms": 859
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
    "scanned": 398,
    "found": 1,
-   "ms": 372
+   "ms": 393
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
    "scanned": 222,
    "found": 1,
-   "ms": 451
+   "ms": 618
   },
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
    "scanned": 79,
    "found": 1,
-   "ms": 99
+   "ms": 139
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
    "scanned": 767,
    "found": 1,
-   "ms": 1091
+   "ms": 1208
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
    "scanned": 112,
    "found": 1,
-   "ms": 295
+   "ms": 286
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
    "scanned": 99,
    "found": 1,
-   "ms": 122
+   "ms": 166
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 42,
    "found": 1,
-   "ms": 762
+   "ms": 382
   },
   {
    "source": "Lever · meesho",
    "ok": true,
    "scanned": 60,
    "found": 1,
-   "ms": 992
+   "ms": 392
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 17,
    "found": 1,
-   "ms": 371
+   "ms": 341
   },
   {
    "source": "Lever · zeta",
    "ok": true,
    "scanned": 38,
    "found": 1,
-   "ms": 416
+   "ms": 419
   },
   {
    "source": "SmartRecruiters · ServiceNow",
    "ok": true,
    "scanned": 169,
    "found": 1,
-   "ms": 668
+   "ms": 684
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 299,
+   "ms": 251,
    "samples": []
   },
   {
@@ -943,7 +943,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 221,
+   "ms": 284,
    "samples": []
   },
   {
@@ -951,7 +951,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 21,
+   "ms": 41,
    "samples": [
     "Enterprise Account Executive",
     "Software Engineer, Ray Core",
@@ -964,7 +964,7 @@
    "ok": true,
    "scanned": 116,
    "found": 0,
-   "ms": 97,
+   "ms": 189,
    "samples": [
     "Technical Recruiter - Japan",
     "General Application - Cognition",
@@ -977,7 +977,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 11,
+   "ms": 55,
    "samples": []
   },
   {
@@ -985,7 +985,7 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 50,
+   "ms": 145,
    "samples": [
     "Head of Product Growth",
     "VP of Sales, AMER",
@@ -998,7 +998,7 @@
    "ok": true,
    "scanned": 108,
    "found": 0,
-   "ms": 79,
+   "ms": 108,
    "samples": [
     "Full-Stack Engineer (Backend Leaning)",
     "Forward Deployed Engineer - Software Engineer - USA",
@@ -1011,7 +1011,7 @@
    "ok": true,
    "scanned": 100,
    "found": 0,
-   "ms": 98,
+   "ms": 172,
    "samples": [
     "Web Lead",
     "Enterprise Account Executive (San Francisco Bay Area)",
@@ -1024,7 +1024,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 83,
+   "ms": 62,
    "samples": []
   },
   {
@@ -1032,7 +1032,7 @@
    "ok": true,
    "scanned": 30,
    "found": 0,
-   "ms": 55,
+   "ms": 122,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1045,7 +1045,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 15,
+   "ms": 52,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1068,7 +1068,7 @@
    "ok": true,
    "scanned": 8,
    "found": 0,
-   "ms": 21,
+   "ms": 64,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1081,7 +1081,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 27,
+   "ms": 114,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
@@ -1094,7 +1094,7 @@
    "ok": true,
    "scanned": 183,
    "found": 0,
-   "ms": 177,
+   "ms": 181,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1107,7 +1107,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 73,
+   "ms": 92,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Engineering Manager, Mobile",
@@ -1120,7 +1120,7 @@
    "ok": true,
    "scanned": 40,
    "found": 0,
-   "ms": 41,
+   "ms": 64,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1133,7 +1133,7 @@
    "ok": true,
    "scanned": 203,
    "found": 0,
-   "ms": 226,
+   "ms": 274,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1146,7 +1146,7 @@
    "ok": true,
    "scanned": 35,
    "found": 0,
-   "ms": 35,
+   "ms": 70,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1159,7 +1159,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 56,
+   "ms": 170,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1172,7 +1172,7 @@
    "ok": true,
    "scanned": 22,
    "found": 0,
-   "ms": 21,
+   "ms": 78,
    "samples": [
     "Staff SecOps Security Engineer ",
     "Enterprise Account Executive",
@@ -1185,7 +1185,7 @@
    "ok": true,
    "scanned": 90,
    "found": 0,
-   "ms": 70,
+   "ms": 101,
    "samples": [
     "Technical Executive Communications, Senior Manager",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1198,7 +1198,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 26,
+   "ms": 58,
    "samples": []
   },
   {
@@ -1206,7 +1206,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 46,
+   "ms": 76,
    "samples": [
     "Global Account Manager",
     "Lead Solutions Engineer",
@@ -1219,7 +1219,7 @@
    "ok": true,
    "scanned": 234,
    "found": 0,
-   "ms": 129,
+   "ms": 150,
    "samples": [
     "Account Manager",
     "Account Manager",
@@ -1232,7 +1232,7 @@
    "ok": true,
    "scanned": 202,
    "found": 0,
-   "ms": 539,
+   "ms": 535,
    "samples": [
     "Account Executive (Hotels)",
     "AirCover Specialist, Claims Experience",
@@ -1245,7 +1245,7 @@
    "ok": true,
    "scanned": 7,
    "found": 0,
-   "ms": 51,
+   "ms": 60,
    "samples": [
     "Account Executive, Corporate ",
     "Customer Success Manager",
@@ -1258,7 +1258,7 @@
    "ok": true,
    "scanned": 158,
    "found": 0,
-   "ms": 191,
+   "ms": 210,
    "samples": [
     "Account Executive",
     "Account Executive",
@@ -1271,7 +1271,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 78,
+   "ms": 102,
    "samples": [
     "Business Operations Specialist",
     "CRM Automation Specialist  ",
@@ -1284,7 +1284,7 @@
    "ok": true,
    "scanned": 266,
    "found": 0,
-   "ms": 184,
+   "ms": 214,
    "samples": [
     "Account Executive, Small Business",
     "Account Executive, Small Business",
@@ -1297,7 +1297,7 @@
    "ok": true,
    "scanned": 258,
    "found": 0,
-   "ms": 217,
+   "ms": 208,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1310,7 +1310,7 @@
    "ok": true,
    "scanned": 106,
    "found": 0,
-   "ms": 118,
+   "ms": 131,
    "samples": [
     "Business Development Representative, Middle East",
     "Business Development Representative, Nordics",
@@ -1323,7 +1323,7 @@
    "ok": true,
    "scanned": 530,
    "found": 0,
-   "ms": 1609,
+   "ms": 1426,
    "samples": [
     "Account Executive, FedCiv",
     "Account Executive, Start Ups",
@@ -1336,7 +1336,7 @@
    "ok": true,
    "scanned": 256,
    "found": 0,
-   "ms": 551,
+   "ms": 615,
    "samples": [
     "Acceleration Programs Intern",
     "Accounting Intern",
@@ -1349,7 +1349,7 @@
    "ok": true,
    "scanned": 49,
    "found": 0,
-   "ms": 107,
+   "ms": 118,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1362,7 +1362,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 139,
+   "ms": 69,
    "samples": [
     "Account Development Representative",
     "Account Lead - C4B",
@@ -1375,7 +1375,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 61,
+   "ms": 93,
    "samples": [
     "Business Development Representative",
     "Director, Sales Engineering",
@@ -1388,7 +1388,7 @@
    "ok": true,
    "scanned": 51,
    "found": 0,
-   "ms": 219,
+   "ms": 218,
    "samples": [
     "Application Security Engineer",
     "Application Security Engineer",
@@ -1401,7 +1401,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 45,
+   "ms": 54,
    "samples": []
   },
   {
@@ -1409,7 +1409,7 @@
    "ok": true,
    "scanned": 137,
    "found": 0,
-   "ms": 192,
+   "ms": 319,
    "samples": [
     "Analyst Relations Manager | United States | Remote",
     "Commercial Account Executive, Growth | Remote | Germany",
@@ -1422,7 +1422,7 @@
    "ok": true,
    "scanned": 86,
    "found": 0,
-   "ms": 124,
+   "ms": 176,
    "samples": [
     "AI Control Lead",
     "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
@@ -1435,7 +1435,7 @@
    "ok": true,
    "scanned": 89,
    "found": 0,
-   "ms": 114,
+   "ms": 103,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1448,7 +1448,7 @@
    "ok": true,
    "scanned": 23,
    "found": 0,
-   "ms": 70,
+   "ms": 62,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Experience Intern - Part-Time ",
@@ -1461,7 +1461,7 @@
    "ok": true,
    "scanned": 41,
    "found": 0,
-   "ms": 108,
+   "ms": 136,
    "samples": [
     "Business Development Associate",
     "Customer Value Architect",
@@ -1474,7 +1474,7 @@
    "ok": true,
    "scanned": 58,
    "found": 0,
-   "ms": 101,
+   "ms": 112,
    "samples": [
     "Android Engineer",
     "Backend Engineer III ",
@@ -1487,7 +1487,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 68,
+   "ms": 71,
    "samples": [
     "AFC Operations Team Lead (Italian Speaker)",
     "AFC Senior Associate / SAR Delegate",
@@ -1500,7 +1500,7 @@
    "ok": true,
    "scanned": 125,
    "found": 0,
-   "ms": 214,
+   "ms": 174,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1513,7 +1513,7 @@
    "ok": true,
    "scanned": 42,
    "found": 0,
-   "ms": 212,
+   "ms": 219,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Associate HRBP",
@@ -1526,7 +1526,7 @@
    "ok": true,
    "scanned": 49,
    "found": 0,
-   "ms": 308,
+   "ms": 336,
    "samples": [
     "Account Manager",
     "Account Manager - Boston",
@@ -1539,7 +1539,7 @@
    "ok": true,
    "scanned": 298,
    "found": 0,
-   "ms": 314,
+   "ms": 426,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - DACH",
@@ -1552,7 +1552,7 @@
    "ok": true,
    "scanned": 158,
    "found": 0,
-   "ms": 133,
+   "ms": 142,
    "samples": [
     "Account Based Marketing Lead",
     "Account Executive, Air Force",
@@ -1565,7 +1565,7 @@
    "ok": true,
    "scanned": 84,
    "found": 0,
-   "ms": 165,
+   "ms": 192,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1578,7 +1578,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 70,
+   "ms": 77,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1591,7 +1591,7 @@
    "ok": true,
    "scanned": 154,
    "found": 0,
-   "ms": 104,
+   "ms": 126,
    "samples": [
     "Accounting Manager ",
     "AI Accelerator Architect",
@@ -1604,7 +1604,7 @@
    "ok": true,
    "scanned": 301,
    "found": 0,
-   "ms": 241,
+   "ms": 191,
    "samples": [
     "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
     "Android Software Engineer",
@@ -1617,7 +1617,7 @@
    "ok": true,
    "scanned": 2,
    "found": 0,
-   "ms": 48,
+   "ms": 57,
    "samples": [
     "Join Our Talent Community ",
     "Senior Merchandising Manager"
@@ -1628,7 +1628,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 97,
+   "ms": 73,
    "samples": [
     "Developer Advocate",
     "Director, HR",
@@ -1641,7 +1641,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 74,
+   "ms": 537,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1654,7 +1654,7 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 534,
+   "ms": 414,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1667,7 +1667,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 292,
+   "ms": 270,
    "samples": []
   },
   {
@@ -1675,7 +1675,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 69,
+   "ms": 11649,
    "samples": []
   },
   {
@@ -1683,7 +1683,7 @@
    "ok": true,
    "scanned": 197,
    "found": 0,
-   "ms": 578,
+   "ms": 530,
    "samples": [
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Bangalore",
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Noida",
@@ -1696,7 +1696,7 @@
    "ok": true,
    "scanned": 47,
    "found": 0,
-   "ms": 4435,
+   "ms": 1305,
    "samples": [
     "Senior Software Engineer",
     "Software Engineer 2 - Frontend",
@@ -1709,7 +1709,7 @@
    "ok": true,
    "scanned": 201,
    "found": 0,
-   "ms": 769,
+   "ms": 741,
    "samples": [
     "[SO] Translation & Requirement Management Support Associate (Japanese + English required)",
     "After Sales Technical Product and Field Expert",
@@ -1722,7 +1722,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 724,
+   "ms": 782,
    "samples": [
     "Executive Operations, COO",
     "Staff Software Engineer - Export",
@@ -1735,7 +1735,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 508,
+   "ms": 537,
    "samples": []
   },
   {
@@ -1743,7 +1743,7 @@
    "ok": true,
    "scanned": 84,
    "found": 0,
-   "ms": 532,
+   "ms": 592,
    "samples": [
     "HR People Operations Governance & Compliance Lead",
     "Senior Software Engineer",
@@ -1756,7 +1756,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 452,
+   "ms": 508,
    "samples": []
   },
   {
@@ -1764,7 +1764,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 436,
+   "ms": 499,
    "samples": []
   },
   {
@@ -1772,7 +1772,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 427,
+   "ms": 503,
    "samples": []
   },
   {
@@ -1780,7 +1780,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 434,
+   "ms": 504,
    "samples": []
   },
   {
@@ -1788,7 +1788,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 435,
+   "ms": 492,
    "samples": []
   },
   {
@@ -1796,7 +1796,7 @@
    "ok": true,
    "scanned": 120,
    "found": 0,
-   "ms": 526,
+   "ms": 541,
    "samples": [
     "Security Specialist",
     "Spécialiste sécurité",
@@ -1809,7 +1809,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 554,
+   "ms": 602,
    "samples": []
   },
   {
@@ -1817,7 +1817,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 460,
+   "ms": 515,
    "samples": []
   }
  ],
@@ -4983,266 +4983,6 @@
    "description": "Imagine shaping how over 400,000 salespeople across 103 countries learn, connect, and share the Apple experience with customers every single day. Worldwide Channel Sales Programs (CSP) drives in-store sales across more than 50,000 points of sale worldwide. Together with our channel partners, we build an unmatched retail experience through store design, merchandising, demo technology, staffing, and the daily content that empowers every seller on the floor. We are looking for a Head of Content Strategy for Sales Coach, Apple's mobile engagement and learning platform for partner salespeople. Part content strategist, part creative leader, and part product owner, this role lives at the intersection of learning, culture, and mobile platform engagement. Your primary mission is driving active engagement: inspiring new sellers to open Sales Coach for the first time, and creating an experience so compelling that active users keep coming back. If you know how to build a modern content engine that feels like a feed people choose to watch rather than training they are assigned to complete, we want to talk to you."
   },
   {
-   "id": "apple-200694660",
-   "title": "Content Developer- Retail & Marcom Engineering",
-   "company": "Apple (Software and Services)",
-   "location": "Sunnyvale, United States of America",
-   "locationLabel": "Sunnyvale, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200694660/content-developer-retail-marcom-engineering",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-11-17T23:06:09.827Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purcha",
-   "description": "Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes. The Retail and Marcom Engineering team at Apple is seeking a hard-working, diligent Content Developer to handle data within our CMS and catalog management tools. This role will contribute to the success of the team by setting up content and guiding data infrastructure for new features and projects that the Apple Retail and Marcom Engineering team delivers into production. Your work will be seen by millions of customers world-wide."
-  },
-  {
-   "id": "apple-200694651",
-   "title": "Software Engineering Technical Lead, Apple Card & Savings",
-   "company": "Apple (Software and Services)",
-   "location": "New York City, United States of America",
-   "locationLabel": "New York City, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200694651/software-engineering-technical-lead-apple-card-savings",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-11-11T23:47:33.073Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "The Apple Card & Savings team is building the financial products that put users in control of their money. We built Apple Card to reinvent how credit cards work, and we continue to launch groundbreaking features used by millions of people every day. We are looking for a technical lead who craves the challenge of architecting mission-critical systems at scale, sets technical direction across teams, and is equally at h",
-   "description": "The Apple Card & Savings team is building the financial products that put users in control of their money. We built Apple Card to reinvent how credit cards work, and we continue to launch groundbreaking features used by millions of people every day. We are looking for a technical lead who craves the challenge of architecting mission-critical systems at scale, sets technical direction across teams, and is equally at home in a design review, a production incident, or a technical negotiation with a financial partner."
-  },
-  {
-   "id": "apple-200690757",
-   "title": "Software Engineer, Content Management Systems - Retail & Marcom Engineering",
-   "company": "Apple (Corporate Functions)",
-   "location": "Austin, United States of America",
-   "locationLabel": "Austin, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200690757/software-engineer-content-management-systems-retail-marcom-engineering",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-11-03T23:52:53.172Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purcha",
-   "description": "Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes. Marcom is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all medias and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing experiences. Marcom's Interactive Engineering team works on many high-impact projects that serve various Apple lines of business. We use the latest in open source technologies and continue to evolve and deliver solutions on a worldwide scale. Working with a variety of multi-functional teams, the Interactive Engineering group brings it all together to deliver the interactive experiences with an excellent group of software engineers while having fun along the way. This team is exciting and fast-paced; it’s a great place for people with exacting standards who want their work to matter."
-  },
-  {
-   "id": "apple-200689586",
-   "title": "Web Content Producer",
-   "company": "Apple (Corporate Functions)",
-   "location": "Austin, United States of America",
-   "locationLabel": "Austin, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200689586/web-content-producer",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-10-27T18:39:00.992Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish. The people here at Apple don’t just craft products— they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that i",
-   "description": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish. The people here at Apple don’t just craft products— they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental eﬀorts. Join Apple, and help us leave the world better than we found it."
-  },
-  {
-   "id": "apple-200690339",
-   "title": "EHS Content & Events Production Lead",
-   "company": "Apple (Corporate Functions)",
-   "location": "San Jose, United States of America",
-   "locationLabel": "San Jose, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200690339/ehs-content-events-production-lead",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-10-22T18:42:08.391Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages Apple’s retail stores, workplaces, and workplace services. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and ",
-   "description": "In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages Apple’s retail stores, workplaces, and workplace services. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and lead sustainability initiatives to reduce the environmental impact of all Apple facilities, including commute and renewable energy programs, and do everything we can to ensure the health and safety of all Apple personnel, facilities, and customers in our facilities around the world. The Environment Health & Safety team at Apple is growing and we are looking for an upbeat, dedicated and flexible professional to join a team committed to protecting the environment, health, and safety of our employees, customers and the global communities where we operate, while supporting our partners in their mission to develop amazing products. We are seeking an experienced, collaborative, and highly motivated EHS Content & Events Production Lead to provide dedicated EHS oversight for Apple's expanding storytelling — including World-Wide Events, Conference and Events Services, Apple Music, Apple TV, Apple Sports, PR, Marketing, and Experiential teams — driving in-person engagement with producing Business Unit (BU) leaders. You are a self-starter who works independently, anticipates the needs of the team, seeks out improvement opportunities, and thrives in a fast-paced environment. The successful candidate will possess a deep understanding of the culture, business practices, needs, and workflow across music, television/streaming, sports, and experiential event production. The role reports to the Manager, Content and Events Production EHS."
-  },
-  {
-   "id": "apple-200688011",
-   "title": "Manager, Technical Operations",
-   "company": "Apple (Marketing)",
-   "location": "Cupertino, United States of America",
-   "locationLabel": "Cupertino, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200688011/manager-technical-operations",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-10-09T19:26:08.807Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services, and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is responsible for managing end-to-end planning, production, in-person experiences, and all the unique details that make these events exception",
-   "description": "Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services, and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is responsible for managing end-to-end planning, production, in-person experiences, and all the unique details that make these events exceptional. The team includes professionals with backgrounds in event design, management, operations, broadcast, and production. We’re looking for inventive and collaborative people from a variety of creative and technical fields. We’re seeking a Manager, Technical Operations to lead a critical pillar within the WW Events organization focused on production. This role operates at the intersection of live event production and technical infrastructure, requiring a unique hybrid skillset across both disciplines. You will bring new ideas, technologies, and production approaches that evolve how we connect with global audiences. The Manager, Technical Operations will lead the strategy, engineering, and execution of the infrastructure and transmission pipelines that power Apple’s worldwide events, at any scale, in any format, for every audience."
-  },
-  {
-   "id": "apple-200687005",
-   "title": "Sr. Content Features Producer (Apple Services: Product, Design & Marketing)",
-   "company": "Apple (Design)",
-   "location": "Cupertino, United States of America",
-   "locationLabel": "Cupertino, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200687005/sr-content-features-producer-apple-services-product-design-marketing",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-10-02T16:42:27.041Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "The Apple Services Product, Design & Marketing organization is seeking a Senior Content Features Producer. Apple's entertainment services reach hundreds of millions of customers, and what nearly every one of them sees first is content — what gets surfaced, how it's framed, and whether it looks like something they'll love. Our team owns this layer, translating content design vision into technical execution. We help de",
-   "description": "The Apple Services Product, Design & Marketing organization is seeking a Senior Content Features Producer. Apple's entertainment services reach hundreds of millions of customers, and what nearly every one of them sees first is content — what gets surfaced, how it's framed, and whether it looks like something they'll love. Our team owns this layer, translating content design vision into technical execution. We help define and deliver content-driven experiences across services, test which of them actually work, and build the systems that let creative teams produce at a scale no manual process could reach. As a senior individual contributor, you will own a portfolio of those features end to end — deciding what they should be, writing the creative requirements engineering builds from, and carrying them to launch. Creative experimentation and creative data are a core part of that portfolio: you will work with Content Strategy to shape briefs that ask an answerable question, guide the development of creative made specifically to test it, and turn the results into practice that changes how creative gets made everywhere. The role asks for two ranges at once — the patience to set a year's direction and the instinct to catch a single broken fallback state the week before launch. You are credible in a design review and in an engineering review. You would rather create clarity than wait for it. Most of all, you care what it feels like to be the user on the other side of the screen: you are drawn to work that is visually rich and genuinely useful at once, and you treat the trade-off between the two as a problem to solve rather than a given."
-  },
-  {
-   "id": "apple-200686617",
-   "title": "Engineering Manager - Simulation Content",
-   "company": "Apple (Software and Services)",
-   "location": "Cupertino, United States of America",
-   "locationLabel": "Cupertino, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200686617/engineering-manager-simulation-content",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-10-01T19:27:40.672Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that insp",
-   "description": "Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do more than join something — you’ll add something As an Engineering Manager in the Special Projects group, you will have an opportunity to be part of an innovation-focused organization within Apple that is exploring the overlapping space around Simulation and AI/ML. You will be able to work on ambitious, high-reward, and impactful projects in the early stages of development. This team has a strong focus on simulation in service of AI/ML projects. We use both traditional and generative AI techniques and we are looking for ways to adopt new techniques while making best use of long-standing ones. Our ideal engineering leader is fearless when it comes to trying new things and is willing to iterate on ideas. We value team members who can quickly prototype, and also iterate and polish all the way to high-quality implementations. Moreover, we value leaders who can foster collaboration within their team and with cross-functional groups."
-  },
-  {
-   "id": "apple-200658655",
-   "title": "Content Strategy & Planning Lead, Greenlights & Slate Management",
-   "company": "Apple (Corporate Functions)",
-   "location": "Culver City, United States of America",
-   "locationLabel": "Culver City, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200658655/content-strategy-planning-lead-greenlights-slate-management",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-10-01T00:48:10.339Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Imagine what you could do here. At Apple, new ideas have a way of becoming great products, services, and customer experiences very quickly. Do you love thinking analytically and have a passion for entertainment? This is a unique opportunity where you can marry the two in which your strategic thinking will have an impact on Apple TV’s content. Are you passionate about using your financial knowledge to navigate complex",
-   "description": "Imagine what you could do here. At Apple, new ideas have a way of becoming great products, services, and customer experiences very quickly. Do you love thinking analytically and have a passion for entertainment? This is a unique opportunity where you can marry the two in which your strategic thinking will have an impact on Apple TV’s content. Are you passionate about using your financial knowledge to navigate complex challenges? As part of this group, you'll play an integral role in ensuring our day-to-day financial health. You and your team will support Apple's growth, both top and bottom line, by applying the same level of innovation toward financial matters as we do toward our products and services. Join us, and you'll have an important role in continuing Apple's legacy of efficiency and success. This is an exciting opportunity, rich in analysis and playing a critical role in supporting strategic decision making. The Content Strategy & Planning team at Apple TV is responsible for managing the greenlight process, content valuation, slate management, deal analysis, and film ultimates. As this is a start-up initiative within Apple, the right person for this role will be able to work in a fast-paced, rapidly changing environment while juggling multiple priorities. Reporting to the Head of Content Strategy & Planning, as the Content Strategy & Planning Lead, Greenlights & Slate Management you will be a thought leader responsible for our most complex and ambiguous challenges in shaping financial and strategic value for Apple TV. You will serve as a key advisor to leadership, using your deep financial expertise to influence content decisions that will define the service years to come."
-  },
-  {
-   "id": "apple-200670842",
-   "title": "Technical Program & Quality Manager (System-in-Package)",
-   "company": "Apple (Operations and Supply Chain)",
-   "location": "Cupertino, United States of America",
-   "locationLabel": "Cupertino, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200670842/technical-program-quality-manager-system-in-package",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-09-30T20:24:38.652Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas tha",
-   "description": "Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job, and there's no telling what you could accomplish. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it. Apple products are as alluring on the inside as they are on the outside. Inside every one of our products are some of the world's most challenging SiP designs. Imagine yourself as a select member of the team that brings these from concept to high-volume manufacturing."
-  },
-  {
    "id": "apple-200648818",
    "title": "Manager, Engineering Program Management - Claris",
    "company": "Apple (Software and Services)",
@@ -5267,58 +5007,6 @@
    "visaEvidence": "",
    "snippet": "Join Claris, an Apple company, as a Manager of Engineering Program Managers. We are seeking a talented manager to build and lead a high performing team of program managers that support the entire product development lifecycle across various functions including: Software Engineering, Product Management, QA, Legal, Customer Success, Design, Finance, and Marketing while fostering innovation, collaboration, and operation",
    "description": "Join Claris, an Apple company, as a Manager of Engineering Program Managers. We are seeking a talented manager to build and lead a high performing team of program managers that support the entire product development lifecycle across various functions including: Software Engineering, Product Management, QA, Legal, Customer Success, Design, Finance, and Marketing while fostering innovation, collaboration, and operational effectiveness. Your leadership will be crucial in delivering high-quality software solutions for Claris to the market."
-  },
-  {
-   "id": "apple-200681844",
-   "title": "Technical Release Manager, Retail and Marcom Engineering",
-   "company": "Apple (Software and Services)",
-   "location": "Sunnyvale, United States of America",
-   "locationLabel": "Sunnyvale, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200681844/technical-release-manager-retail-and-marcom-engineering",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-09-08T21:09:19.920Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions",
-   "description": "Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless. Do you love building solutions to handle global complexity and immense scale? Imagine what you could do here. Retail and Marcom Engineering, an IS&T team, builds and operates the systems and experiences that connect Apple's products with its customers. The team owns the technology behind both Apple's online and physical stores and drives the interactive marketing experiences and tools that keep creative operations moving. Together, those functions deliver the technology behind every product story Apple tells and every purchase a customer makes."
-  },
-  {
-   "id": "apple-200675774",
-   "title": "Sr. Manager, Technical Production",
-   "company": "Apple (Marketing)",
-   "location": "Cupertino, United States of America",
-   "locationLabel": "Cupertino, United States of America",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.apple.com/en-us/details/200675774/sr-manager-technical-production",
-   "source": "Apple · Technical Content Engineer, Claris (USA)",
-   "sourceType": "employer",
-   "postedAt": "2026-08-10T19:02:37.725Z",
-   "firstSeen": "2026-11-27T06:55:59.354Z",
-   "score": 30,
-   "tier": "fair",
-   "reasons": [
-    "Your search: Technical Content Engineer, Claris (USA)"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": true,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services, and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is responsible for managing end-to-end planning, production, in-person experiences, and all the unique details that make these events exception",
-   "description": "Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services, and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is responsible for managing end-to-end planning, production, in-person experiences, and all the unique details that make these events exceptional. The team includes professionals with backgrounds in event design, management, operations, broadcast, and production. We’re looking for inventive and collaborative people from a variety of creative and technical fields. We’re seeking a Senior Manager, Technical Production to lead a critical pillar within the WW Events organization focused on production. This role operates at the intersection of live event production and film production, requiring a unique hybrid skillset across both disciplines. You will bring new ideas, technologies, and production approaches that evolve how we connect with global audiences."
   },
   {
    "id": "apple-200689351",
