@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T20:14:43.417Z",
- "durationMs": 58120,
+ "generatedAt": "2026-11-29T07:38:17.551Z",
+ "durationMs": 58490,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 10
+   "ms": 13
   },
   {
    "source": "Ashby · huggingface",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 25
+   "ms": 26
   },
   {
    "source": "Ashby · jasper",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 16
+   "ms": 22
   },
   {
    "source": "Ashby · pitch",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 13
+   "ms": 28
   },
   {
    "source": "Ashby · speechify",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 14
   },
   {
    "source": "Ashby · synthflow",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 13
+   "ms": 48
   },
   {
    "source": "Ashby · together-ai",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 11
+   "ms": 18
   },
   {
    "source": "Ashby · typeface",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 17
   },
   {
    "source": "Greenhouse · ampere",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 39
   },
   {
    "source": "Greenhouse · atlassian",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 38
+   "ms": 30
   },
   {
    "source": "Greenhouse · booking",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 34
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 51
+   "ms": 28
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 36
+   "ms": 30
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 33
+   "ms": 29
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 25
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 28
+   "ms": 36
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 28
+   "ms": 71
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 28
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 34
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 72
+   "ms": 56
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 25
+   "ms": 198
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 27
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 28
+   "ms": 36
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 28
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 52
   },
   {
    "source": "Lever · mistral",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 91
+   "ms": 83
   },
   {
    "source": "Lever · scaler",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 100
+   "ms": 106
   },
   {
    "source": "Lever · simplilearn",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 86
+   "ms": 83
   },
   {
    "source": "Lever · unacademy",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 86
+   "ms": 84
   },
   {
    "source": "Lever · upgrad",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 94
+   "ms": 159
   },
   {
    "source": "Workday · Adobe",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19512
+   "ms": 18825
   },
   {
    "source": "Workday · AMD",
@@ -325,7 +325,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 18761
+   "ms": 19045
   },
   {
    "source": "Workday · Blackbaud",
@@ -469,7 +469,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19655
+   "ms": 20367
   },
   {
    "source": "Workday · NXP",
@@ -477,7 +477,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 1
+   "ms": 0
   },
   {
    "source": "Workday · onsemi",
@@ -620,315 +620,315 @@
    "ok": true,
    "scanned": 40,
    "found": 12,
-   "ms": 97
+   "ms": 68
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
    "scanned": 889,
    "found": 9,
-   "ms": 1340
+   "ms": 1321
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 8,
-   "ms": 787
+   "ms": 824
   },
   {
    "source": "Ashby · openai",
    "ok": true,
    "scanned": 876,
    "found": 8,
-   "ms": 501
+   "ms": 787
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 161,
    "found": 7,
-   "ms": 5580
+   "ms": 5673
   },
   {
    "source": "Amazon",
    "ok": true,
-   "scanned": 265,
+   "scanned": 267,
    "found": 5,
-   "ms": 3389
+   "ms": 3658
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
    "scanned": 392,
    "found": 5,
-   "ms": 608
+   "ms": 438
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
    "scanned": 200,
    "found": 5,
-   "ms": 246
+   "ms": 282
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
    "scanned": 634,
    "found": 4,
-   "ms": 1549
+   "ms": 1447
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 54,
    "found": 4,
-   "ms": 69
+   "ms": 105
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
    "scanned": 360,
    "found": 4,
-   "ms": 730
+   "ms": 718
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 359
+   "ms": 405
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
    "scanned": 162,
    "found": 3,
-   "ms": 177
+   "ms": 196
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 305,
    "found": 3,
-   "ms": 765
+   "ms": 712
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
    "scanned": 387,
    "found": 2,
-   "ms": 269
+   "ms": 325
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 45,
    "found": 2,
-   "ms": 37
+   "ms": 65
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
    "scanned": 376,
    "found": 2,
-   "ms": 1074
+   "ms": 938
   },
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
    "scanned": 355,
    "found": 2,
-   "ms": 268
+   "ms": 166
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 135,
    "found": 2,
-   "ms": 145
+   "ms": 168
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
    "scanned": 424,
    "found": 2,
-   "ms": 817
+   "ms": 764
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
    "scanned": 385,
    "found": 2,
-   "ms": 331
+   "ms": 398
   },
   {
    "source": "Lever · spotify",
    "ok": true,
    "scanned": 98,
    "found": 2,
-   "ms": 622
+   "ms": 639
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 34,
    "found": 2,
-   "ms": 541
+   "ms": 510
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
    "scanned": 91,
    "found": 2,
-   "ms": 500
+   "ms": 531
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
    "scanned": 121,
    "found": 1,
-   "ms": 126
+   "ms": 189
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
    "scanned": 101,
    "found": 1,
-   "ms": 61
+   "ms": 135
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 53,
    "found": 1,
-   "ms": 43
+   "ms": 102
   },
   {
    "source": "Ashby · notion",
    "ok": true,
    "scanned": 174,
    "found": 1,
-   "ms": 137
+   "ms": 230
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 150,
    "found": 1,
-   "ms": 88
+   "ms": 182
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 319,
    "found": 1,
-   "ms": 325
+   "ms": 304
   },
   {
    "source": "Greenhouse · druva",
    "ok": true,
    "scanned": 24,
    "found": 1,
-   "ms": 58
+   "ms": 163
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
    "scanned": 140,
    "found": 1,
-   "ms": 420
+   "ms": 131
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
    "scanned": 244,
    "found": 1,
-   "ms": 561
+   "ms": 616
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
    "scanned": 401,
    "found": 1,
-   "ms": 405
+   "ms": 382
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
    "scanned": 231,
    "found": 1,
-   "ms": 414
+   "ms": 470
   },
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
    "scanned": 79,
    "found": 1,
-   "ms": 95
+   "ms": 121
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
    "scanned": 771,
    "found": 1,
-   "ms": 1012
+   "ms": 854
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
    "scanned": 114,
    "found": 1,
-   "ms": 213
+   "ms": 170
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
    "scanned": 100,
    "found": 1,
-   "ms": 135
+   "ms": 129
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 42,
    "found": 1,
-   "ms": 540
+   "ms": 659
   },
   {
    "source": "Lever · meesho",
    "ok": true,
    "scanned": 63,
    "found": 1,
-   "ms": 554
+   "ms": 589
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 17,
    "found": 1,
-   "ms": 482
+   "ms": 229
   },
   {
    "source": "Lever · zeta",
    "ok": true,
    "scanned": 38,
    "found": 1,
-   "ms": 578
+   "ms": 549
   },
   {
    "source": "SmartRecruiters · ServiceNow",
    "ok": true,
    "scanned": 169,
    "found": 1,
-   "ms": 584
+   "ms": 703
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 280,
+   "ms": 178,
    "samples": []
   },
   {
@@ -936,7 +936,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 240,
+   "ms": 271,
    "samples": []
   },
   {
@@ -944,7 +944,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 23,
+   "ms": 31,
    "samples": [
     "Enterprise Account Executive",
     "Software Engineer, Ray Core",
@@ -957,7 +957,7 @@
    "ok": true,
    "scanned": 120,
    "found": 0,
-   "ms": 77,
+   "ms": 116,
    "samples": [
     "Technical Recruiter - Japan",
     "General Application - Cognition",
@@ -970,7 +970,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 16,
+   "ms": 15,
    "samples": []
   },
   {
@@ -978,7 +978,7 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 24,
+   "ms": 43,
    "samples": [
     "Head of Product Growth",
     "VP of Sales, AMER",
@@ -991,7 +991,7 @@
    "ok": true,
    "scanned": 109,
    "found": 0,
-   "ms": 76,
+   "ms": 112,
    "samples": [
     "Full-Stack Engineer (Backend Leaning)",
     "Forward Deployed Engineer - Software Engineer - USA",
@@ -1004,7 +1004,7 @@
    "ok": true,
    "scanned": 100,
    "found": 0,
-   "ms": 85,
+   "ms": 153,
    "samples": [
     "Web Lead",
     "Enterprise Account Executive (San Francisco Bay Area)",
@@ -1017,7 +1017,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 9,
+   "ms": 15,
    "samples": []
   },
   {
@@ -1025,7 +1025,7 @@
    "ok": true,
    "scanned": 30,
    "found": 0,
-   "ms": 36,
+   "ms": 53,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1038,7 +1038,7 @@
    "ok": true,
    "scanned": 77,
    "found": 0,
-   "ms": 152,
+   "ms": 109,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1051,7 +1051,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 12,
+   "ms": 14,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1061,7 +1061,7 @@
    "ok": true,
    "scanned": 39,
    "found": 0,
-   "ms": 51,
+   "ms": 43,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Partner Sales Manager - Technology",
@@ -1074,7 +1074,7 @@
    "ok": true,
    "scanned": 8,
    "found": 0,
-   "ms": 28,
+   "ms": 22,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1087,7 +1087,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 31,
+   "ms": 51,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
@@ -1100,7 +1100,7 @@
    "ok": true,
    "scanned": 183,
    "found": 0,
-   "ms": 131,
+   "ms": 245,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1113,7 +1113,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 54,
+   "ms": 45,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Engineering Manager, Mobile",
@@ -1126,7 +1126,7 @@
    "ok": true,
    "scanned": 40,
    "found": 0,
-   "ms": 26,
+   "ms": 33,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1139,7 +1139,7 @@
    "ok": true,
    "scanned": 203,
    "found": 0,
-   "ms": 242,
+   "ms": 197,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1152,7 +1152,7 @@
    "ok": true,
    "scanned": 35,
    "found": 0,
-   "ms": 37,
+   "ms": 36,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1165,7 +1165,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 103,
+   "ms": 111,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1178,7 +1178,7 @@
    "ok": true,
    "scanned": 22,
    "found": 0,
-   "ms": 32,
+   "ms": 49,
    "samples": [
     "Staff SecOps Security Engineer ",
     "Enterprise Account Executive",
@@ -1191,7 +1191,7 @@
    "ok": true,
    "scanned": 90,
    "found": 0,
-   "ms": 63,
+   "ms": 105,
    "samples": [
     "Technical Executive Communications, Senior Manager",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1204,7 +1204,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 13,
+   "ms": 39,
    "samples": []
   },
   {
@@ -1212,7 +1212,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 32,
+   "ms": 31,
    "samples": [
     "Global Account Manager",
     "Lead Solutions Engineer",
@@ -1225,7 +1225,7 @@
    "ok": true,
    "scanned": 233,
    "found": 0,
-   "ms": 173,
+   "ms": 128,
    "samples": [
     "Account Manager",
     "Account Manager",
@@ -1238,7 +1238,7 @@
    "ok": true,
    "scanned": 200,
    "found": 0,
-   "ms": 262,
+   "ms": 233,
    "samples": [
     "Account Executive (Hotels)",
     "AirCover Specialist, Claims Experience",
@@ -1251,7 +1251,7 @@
    "ok": true,
    "scanned": 7,
    "found": 0,
-   "ms": 75,
+   "ms": 71,
    "samples": [
     "Account Executive, Corporate ",
     "Customer Success Manager",
@@ -1264,7 +1264,7 @@
    "ok": true,
    "scanned": 158,
    "found": 0,
-   "ms": 201,
+   "ms": 223,
    "samples": [
     "Account Executive",
     "Account Executive",
@@ -1277,7 +1277,7 @@
    "ok": true,
    "scanned": 36,
    "found": 0,
-   "ms": 47,
+   "ms": 61,
    "samples": [
     "Business Operations Specialist",
     "CRM Automation Specialist  ",
@@ -1288,9 +1288,9 @@
   {
    "source": "Greenhouse · brex",
    "ok": true,
-   "scanned": 266,
+   "scanned": 262,
    "found": 0,
-   "ms": 221,
+   "ms": 200,
    "samples": [
     "Account Executive, Small Business",
     "Account Executive, Small Business",
@@ -1303,7 +1303,7 @@
    "ok": true,
    "scanned": 256,
    "found": 0,
-   "ms": 211,
+   "ms": 430,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1316,7 +1316,7 @@
    "ok": true,
    "scanned": 104,
    "found": 0,
-   "ms": 111,
+   "ms": 101,
    "samples": [
     "Business Development Representative, Middle East",
     "Business Development Representative, Nordics",
@@ -1329,7 +1329,7 @@
    "ok": true,
    "scanned": 532,
    "found": 0,
-   "ms": 1274,
+   "ms": 1378,
    "samples": [
     "Account Executive, FedCiv",
     "Account Executive, Start Ups",
@@ -1340,9 +1340,9 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 256,
+   "scanned": 257,
    "found": 0,
-   "ms": 349,
+   "ms": 306,
    "samples": [
     "Acceleration Programs Intern",
     "Accounting Intern",
@@ -1355,7 +1355,7 @@
    "ok": true,
    "scanned": 49,
    "found": 0,
-   "ms": 182,
+   "ms": 83,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1368,7 +1368,7 @@
    "ok": true,
    "scanned": 34,
    "found": 0,
-   "ms": 41,
+   "ms": 55,
    "samples": [
     "Account Development Representative",
     "Account Lead - C4B",
@@ -1381,7 +1381,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 61,
+   "ms": 38,
    "samples": [
     "Business Development Representative",
     "Director, Sales Engineering",
@@ -1394,7 +1394,7 @@
    "ok": true,
    "scanned": 51,
    "found": 0,
-   "ms": 203,
+   "ms": 118,
    "samples": [
     "Application Security Engineer",
     "Application Security Engineer",
@@ -1407,7 +1407,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 33,
+   "ms": 29,
    "samples": []
   },
   {
@@ -1415,7 +1415,7 @@
    "ok": true,
    "scanned": 137,
    "found": 0,
-   "ms": 229,
+   "ms": 367,
    "samples": [
     "Analyst Relations Manager | United States | Remote",
     "Commercial Account Executive, Growth | Remote | Germany",
@@ -1428,7 +1428,7 @@
    "ok": true,
    "scanned": 85,
    "found": 0,
-   "ms": 113,
+   "ms": 124,
    "samples": [
     "AI Control Lead",
     "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
@@ -1441,7 +1441,7 @@
    "ok": true,
    "scanned": 89,
    "found": 0,
-   "ms": 72,
+   "ms": 95,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1454,7 +1454,7 @@
    "ok": true,
    "scanned": 23,
    "found": 0,
-   "ms": 77,
+   "ms": 37,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Experience Intern - Part-Time ",
@@ -1467,7 +1467,7 @@
    "ok": true,
    "scanned": 41,
    "found": 0,
-   "ms": 83,
+   "ms": 86,
    "samples": [
     "Business Development Associate",
     "Customer Value Architect",
@@ -1480,7 +1480,7 @@
    "ok": true,
    "scanned": 55,
    "found": 0,
-   "ms": 93,
+   "ms": 89,
    "samples": [
     "Android Engineer",
     "Backend Engineer III ",
@@ -1493,7 +1493,7 @@
    "ok": true,
    "scanned": 27,
    "found": 0,
-   "ms": 58,
+   "ms": 60,
    "samples": [
     "AFC Operations Team Lead (Italian Speaker)",
     "AFC Senior Associate / SAR Delegate",
@@ -1506,7 +1506,7 @@
    "ok": true,
    "scanned": 123,
    "found": 0,
-   "ms": 113,
+   "ms": 168,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1519,7 +1519,7 @@
    "ok": true,
    "scanned": 42,
    "found": 0,
-   "ms": 136,
+   "ms": 144,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Associate HRBP",
@@ -1532,7 +1532,7 @@
    "ok": true,
    "scanned": 49,
    "found": 0,
-   "ms": 196,
+   "ms": 237,
    "samples": [
     "Account Manager",
     "Account Manager - Boston",
@@ -1543,9 +1543,9 @@
   {
    "source": "Greenhouse · samsara",
    "ok": true,
-   "scanned": 297,
+   "scanned": 316,
    "found": 0,
-   "ms": 320,
+   "ms": 401,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
@@ -1558,7 +1558,7 @@
    "ok": true,
    "scanned": 158,
    "found": 0,
-   "ms": 181,
+   "ms": 129,
    "samples": [
     "Account Based Marketing Lead",
     "Account Executive, Air Force",
@@ -1571,7 +1571,7 @@
    "ok": true,
    "scanned": 84,
    "found": 0,
-   "ms": 168,
+   "ms": 98,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1584,7 +1584,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 43,
+   "ms": 56,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1597,7 +1597,7 @@
    "ok": true,
    "scanned": 153,
    "found": 0,
-   "ms": 111,
+   "ms": 116,
    "samples": [
     "Accounting Manager ",
     "AI Accelerator Architect",
@@ -1610,7 +1610,7 @@
    "ok": true,
    "scanned": 298,
    "found": 0,
-   "ms": 325,
+   "ms": 306,
    "samples": [
     "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
     "Android Software Engineer",
@@ -1623,7 +1623,7 @@
    "ok": true,
    "scanned": 3,
    "found": 0,
-   "ms": 30,
+   "ms": 47,
    "samples": [
     "Join Our Talent Community ",
     "Marketing Programs Manager",
@@ -1635,7 +1635,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 31,
+   "ms": 57,
    "samples": [
     "Developer Advocate",
     "Director, HR",
@@ -1648,7 +1648,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 92,
+   "ms": 306,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1661,7 +1661,7 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 1075,
+   "ms": 368,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1674,7 +1674,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 394,
+   "ms": 364,
    "samples": []
   },
   {
@@ -1682,7 +1682,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 99,
+   "ms": 89,
    "samples": []
   },
   {
@@ -1690,7 +1690,7 @@
    "ok": true,
    "scanned": 198,
    "found": 0,
-   "ms": 752,
+   "ms": 775,
    "samples": [
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Bangalore",
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Noida",
@@ -1703,7 +1703,7 @@
    "ok": true,
    "scanned": 47,
    "found": 0,
-   "ms": 1620,
+   "ms": 1424,
    "samples": [
     "Software Engineer II",
     "Software Engineer II",
@@ -1716,7 +1716,7 @@
    "ok": true,
    "scanned": 201,
    "found": 0,
-   "ms": 625,
+   "ms": 745,
    "samples": [
     "[SO] Translation & Requirement Management Support Associate (Japanese + English required)",
     "Manufacturing Engineer – Molding (Thermoplastic Injection Process)",
@@ -1729,7 +1729,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 743,
+   "ms": 738,
    "samples": [
     "Executive Operations, COO",
     "Staff Software Engineer - Export",
@@ -1742,7 +1742,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 534,
+   "ms": 482,
    "samples": []
   },
   {
@@ -1750,7 +1750,7 @@
    "ok": true,
    "scanned": 84,
    "found": 0,
-   "ms": 550,
+   "ms": 607,
    "samples": [
     "Information Security Specialist Lead",
     "HR People Operations Governance & Compliance Lead",
@@ -1763,7 +1763,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 447,
+   "ms": 454,
    "samples": []
   },
   {
@@ -1771,7 +1771,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 475,
+   "ms": 459,
    "samples": []
   },
   {
@@ -1779,7 +1779,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 448,
+   "ms": 444,
    "samples": []
   },
   {
@@ -1787,7 +1787,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 507,
+   "ms": 472,
    "samples": []
   },
   {
@@ -1795,7 +1795,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 429,
+   "ms": 460,
    "samples": []
   },
   {
@@ -1803,7 +1803,7 @@
    "ok": true,
    "scanned": 122,
    "found": 0,
-   "ms": 532,
+   "ms": 543,
    "samples": [
     "Senior Lighting Artist - Assassin's Creed Franchise",
     "Éclairagiste sénior - Franchise Assassin's Creed",
@@ -1816,7 +1816,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 533,
+   "ms": 496,
    "samples": []
   },
   {
@@ -1824,7 +1824,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 490,
+   "ms": 559,
    "samples": []
   }
  ],
