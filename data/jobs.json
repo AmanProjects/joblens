@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T08:36:13.787Z",
- "durationMs": 64835,
+ "generatedAt": "2026-12-01T02:25:21.313Z",
+ "durationMs": 87523,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -21,12 +21,12 @@
  "stats": {
   "sourcesTried": 193,
   "sourcesOk": 119,
-  "rawMatches": 166,
+  "rawMatches": 168,
   "alertJobs": 47,
   "kept": 75,
   "dropped": {
-   "score": 61,
-   "age": 17,
+   "score": 64,
+   "age": 16,
    "dup": 13
   }
  },
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 11
+   "ms": 99
   },
   {
    "source": "Ashby · huggingface",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 13
+   "ms": 150
   },
   {
    "source": "Ashby · jasper",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 9
+   "ms": 126
   },
   {
    "source": "Ashby · pitch",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 15
+   "ms": 87
   },
   {
    "source": "Ashby · speechify",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 19
+   "ms": 135
   },
   {
    "source": "Ashby · synthflow",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 10
+   "ms": 100
   },
   {
    "source": "Ashby · together-ai",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 13
+   "ms": 104
   },
   {
    "source": "Ashby · typeface",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 11
+   "ms": 122
   },
   {
    "source": "Greenhouse · ampere",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 23
+   "ms": 56
   },
   {
    "source": "Greenhouse · atlassian",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 21
+   "ms": 44
   },
   {
    "source": "Greenhouse · booking",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 30
+   "ms": 53
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 25
+   "ms": 43
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 25
+   "ms": 52
   },
   {
    "source": "Greenhouse · deepmind",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 21
+   "ms": 49
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 64
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 25
+   "ms": 44
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 27
+   "ms": 45
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 28
+   "ms": 41
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 25
+   "ms": 42
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 29
+   "ms": 45
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 42
+   "ms": 50
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 27
+   "ms": 59
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 46
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 23
+   "ms": 44
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 50
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 46
   },
   {
    "source": "Lever · kraken",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 84
+   "ms": 128
   },
   {
    "source": "Lever · mistral",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 119
+   "ms": 33
   },
   {
    "source": "Lever · scaler",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 84
+   "ms": 24
   },
   {
    "source": "Lever · simplilearn",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 83
+   "ms": 38
   },
   {
    "source": "Lever · unacademy",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 82
+   "ms": 38
   },
   {
    "source": "Lever · upgrad",
@@ -285,15 +285,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 143
+   "ms": 29
   },
   {
    "source": "Workday · Adobe",
    "ok": false,
-   "scanned": 0,
+   "scanned": 20,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19044
+   "ms": 27064
   },
   {
    "source": "Workday · AMD",
@@ -333,7 +333,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19257
+   "ms": 41244
   },
   {
    "source": "Workday · Blackbaud",
@@ -474,10 +474,10 @@
   {
    "source": "Workday · NVIDIA",
    "ok": false,
-   "scanned": 20,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 26372
+   "ms": 19099
   },
   {
    "source": "Workday · NXP",
@@ -626,310 +626,324 @@
   {
    "source": "Greenhouse · datacamp",
    "ok": true,
-   "scanned": 40,
+   "scanned": 39,
    "found": 12,
-   "ms": 63
+   "ms": 65
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
-   "scanned": 892,
+   "scanned": 881,
    "found": 9,
-   "ms": 1933
+   "ms": 1337
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 8,
-   "ms": 793
+   "ms": 977
   },
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 875,
-   "found": 8,
-   "ms": 871
+   "scanned": 865,
+   "found": 7,
+   "ms": 397
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 160,
    "found": 7,
-   "ms": 6190
+   "ms": 5360
   },
   {
    "source": "Amazon",
    "ok": true,
-   "scanned": 267,
+   "scanned": 264,
    "found": 5,
-   "ms": 3878
+   "ms": 3064
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
    "scanned": 391,
    "found": 5,
-   "ms": 677
+   "ms": 510
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
-   "scanned": 200,
+   "scanned": 186,
    "found": 5,
-   "ms": 306
+   "ms": 452
+  },
+  {
+   "source": "Greenhouse · okta",
+   "ok": true,
+   "scanned": 362,
+   "found": 5,
+   "ms": 766
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
-   "scanned": 634,
+   "scanned": 630,
    "found": 4,
-   "ms": 1970
+   "ms": 1455
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 54,
    "found": 4,
-   "ms": 91
-  },
-  {
-   "source": "Greenhouse · okta",
-   "ok": true,
-   "scanned": 358,
-   "found": 4,
-   "ms": 1170
+   "ms": 88
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 398
+   "ms": 553
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
-   "scanned": 162,
+   "scanned": 163,
    "found": 3,
-   "ms": 200
+   "ms": 155
   },
   {
    "source": "Lever · palantir",
    "ok": true,
-   "scanned": 301,
+   "scanned": 299,
    "found": 3,
-   "ms": 906
+   "ms": 299
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
-   "scanned": 386,
+   "scanned": 377,
    "found": 2,
-   "ms": 267
+   "ms": 191
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 45,
    "found": 2,
-   "ms": 51
+   "ms": 33
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 371,
+   "scanned": 367,
    "found": 2,
-   "ms": 1581
+   "ms": 1064
   },
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 357,
+   "scanned": 353,
    "found": 2,
-   "ms": 228
+   "ms": 213
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
-   "scanned": 135,
+   "scanned": 132,
    "found": 2,
-   "ms": 190
+   "ms": 232
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
-   "scanned": 423,
+   "scanned": 417,
    "found": 2,
-   "ms": 1348
+   "ms": 834
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 386,
+   "scanned": 384,
    "found": 2,
-   "ms": 426
+   "ms": 438
   },
   {
    "source": "Lever · spotify",
    "ok": true,
-   "scanned": 98,
+   "scanned": 102,
    "found": 2,
-   "ms": 777
+   "ms": 195
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 34,
    "found": 2,
-   "ms": 571
+   "ms": 710
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
-   "scanned": 91,
+   "scanned": 90,
    "found": 2,
-   "ms": 579
-  },
-  {
-   "source": "Ashby · cohere",
-   "ok": true,
-   "scanned": 122,
-   "found": 1,
-   "ms": 234
+   "ms": 821
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
-   "scanned": 101,
+   "scanned": 94,
    "found": 1,
-   "ms": 78
+   "ms": 74
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 53,
    "found": 1,
-   "ms": 62
+   "ms": 46
   },
   {
    "source": "Ashby · notion",
    "ok": true,
-   "scanned": 173,
+   "scanned": 177,
    "found": 1,
-   "ms": 305
+   "ms": 161
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
-   "scanned": 150,
+   "scanned": 148,
    "found": 1,
-   "ms": 167
+   "ms": 106
+  },
+  {
+   "source": "Greenhouse · adyen",
+   "ok": true,
+   "scanned": 233,
+   "found": 1,
+   "ms": 132
+  },
+  {
+   "source": "Greenhouse · airbnb",
+   "ok": true,
+   "scanned": 194,
+   "found": 1,
+   "ms": 471
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 319,
    "found": 1,
-   "ms": 351
+   "ms": 330
+  },
+  {
+   "source": "Greenhouse · chainguard",
+   "ok": true,
+   "scanned": 105,
+   "found": 1,
+   "ms": 105
+  },
+  {
+   "source": "Greenhouse · coursera",
+   "ok": true,
+   "scanned": 36,
+   "found": 1,
+   "ms": 73
   },
   {
    "source": "Greenhouse · druva",
    "ok": true,
-   "scanned": 24,
+   "scanned": 22,
    "found": 1,
-   "ms": 62
+   "ms": 69
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
-   "scanned": 138,
+   "scanned": 134,
    "found": 1,
-   "ms": 138
+   "ms": 335
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
-   "scanned": 244,
+   "scanned": 243,
    "found": 1,
-   "ms": 1051
-  },
-  {
-   "source": "Greenhouse · purestorage",
-   "ok": true,
-   "scanned": 409,
-   "found": 1,
-   "ms": 400
+   "ms": 684
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
-   "scanned": 237,
+   "scanned": 240,
    "found": 1,
-   "ms": 443
+   "ms": 511
   },
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
-   "scanned": 78,
+   "scanned": 76,
    "found": 1,
-   "ms": 85
+   "ms": 108
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 770,
+   "scanned": 769,
    "found": 1,
-   "ms": 1519
+   "ms": 959
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 113,
+   "scanned": 114,
    "found": 1,
-   "ms": 309
+   "ms": 239
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 42,
    "found": 1,
-   "ms": 664
+   "ms": 185
   },
   {
    "source": "Lever · meesho",
    "ok": true,
    "scanned": 60,
    "found": 1,
-   "ms": 515
+   "ms": 336
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 17,
    "found": 1,
-   "ms": 486
+   "ms": 82
   },
   {
    "source": "Lever · zeta",
    "ok": true,
    "scanned": 38,
    "found": 1,
-   "ms": 545
+   "ms": 214
   },
   {
    "source": "SmartRecruiters · ServiceNow",
    "ok": true,
-   "scanned": 168,
+   "scanned": 167,
    "found": 1,
-   "ms": 717
+   "ms": 831
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 226,
+   "ms": 398,
    "samples": []
   },
   {
@@ -937,7 +951,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 233,
+   "ms": 328,
    "samples": []
   },
   {
@@ -945,7 +959,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 38,
+   "ms": 25,
    "samples": [
     "Enterprise Account Executive",
     "Software Engineer, Ray Core",
@@ -956,9 +970,9 @@
   {
    "source": "Ashby · cognition",
    "ok": true,
-   "scanned": 120,
+   "scanned": 119,
    "found": 0,
-   "ms": 93,
+   "ms": 61,
    "samples": [
     "Technical Recruiter - Japan",
     "General Application - Cognition",
@@ -967,11 +981,24 @@
    ]
   },
   {
+   "source": "Ashby · cohere",
+   "ok": true,
+   "scanned": 118,
+   "found": 0,
+   "ms": 152,
+   "samples": [
+    "Senior Full-Stack Engineer, Annotation Platform ",
+    "Member of Technical Staff, Modeling",
+    "Senior Member of Technical Staff, Multimodal AI",
+    "Data Annotation Specialist - German Writer/Translator"
+   ]
+  },
+  {
    "source": "Ashby · deel",
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 17,
+   "ms": 12,
    "samples": []
   },
   {
@@ -979,7 +1006,7 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 23,
+   "ms": 120,
    "samples": [
     "Head of Product Growth",
     "VP of Sales, AMER",
@@ -990,9 +1017,9 @@
   {
    "source": "Ashby · elevenlabs",
    "ok": true,
-   "scanned": 105,
+   "scanned": 106,
    "found": 0,
-   "ms": 86,
+   "ms": 59,
    "samples": [
     "Full-Stack Engineer (Backend Leaning)",
     "Forward Deployed Engineer - Software Engineer - USA",
@@ -1005,7 +1032,7 @@
    "ok": true,
    "scanned": 101,
    "found": 0,
-   "ms": 150,
+   "ms": 87,
    "samples": [
     "Web Lead",
     "Enterprise Account Executive (San Francisco Bay Area)",
@@ -1018,7 +1045,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 10,
+   "ms": 89,
    "samples": []
   },
   {
@@ -1026,7 +1053,7 @@
    "ok": true,
    "scanned": 30,
    "found": 0,
-   "ms": 57,
+   "ms": 44,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1037,9 +1064,9 @@
   {
    "source": "Ashby · n8n",
    "ok": true,
-   "scanned": 77,
+   "scanned": 83,
    "found": 0,
-   "ms": 77,
+   "ms": 49,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1052,7 +1079,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 23,
+   "ms": 18,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1060,14 +1087,14 @@
   {
    "source": "Ashby · parloa",
    "ok": true,
-   "scanned": 39,
+   "scanned": 40,
    "found": 0,
-   "ms": 47,
+   "ms": 30,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Partner Sales Manager - Technology",
-    "Senior IS&T Governance Partner",
-    "Partner Sales Manager - SAP"
+    "Social & Influence Lead",
+    "Senior IS&T Governance Partner"
    ]
   },
   {
@@ -1075,7 +1102,7 @@
    "ok": true,
    "scanned": 8,
    "found": 0,
-   "ms": 31,
+   "ms": 22,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1088,7 +1115,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 24,
+   "ms": 32,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
@@ -1099,9 +1126,9 @@
   {
    "source": "Ashby · ramp",
    "ok": true,
-   "scanned": 183,
+   "scanned": 181,
    "found": 0,
-   "ms": 241,
+   "ms": 136,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1112,9 +1139,9 @@
   {
    "source": "Ashby · replit",
    "ok": true,
-   "scanned": 38,
+   "scanned": 39,
    "found": 0,
-   "ms": 57,
+   "ms": 33,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Engineering Manager, Mobile",
@@ -1127,7 +1154,7 @@
    "ok": true,
    "scanned": 40,
    "found": 0,
-   "ms": 120,
+   "ms": 84,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1138,9 +1165,9 @@
   {
    "source": "Ashby · sierra",
    "ok": true,
-   "scanned": 203,
+   "scanned": 201,
    "found": 0,
-   "ms": 243,
+   "ms": 96,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1153,7 +1180,7 @@
    "ok": true,
    "scanned": 35,
    "found": 0,
-   "ms": 40,
+   "ms": 27,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1166,7 +1193,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 100,
+   "ms": 52,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1179,7 +1206,7 @@
    "ok": true,
    "scanned": 22,
    "found": 0,
-   "ms": 27,
+   "ms": 19,
    "samples": [
     "Staff SecOps Security Engineer ",
     "Enterprise Account Executive",
@@ -1190,9 +1217,9 @@
   {
    "source": "Ashby · temporal",
    "ok": true,
-   "scanned": 90,
+   "scanned": 89,
    "found": 0,
-   "ms": 85,
+   "ms": 55,
    "samples": [
     "Technical Executive Communications, Senior Manager",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1205,7 +1232,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 44,
+   "ms": 24,
    "samples": []
   },
   {
@@ -1213,7 +1240,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 37,
+   "ms": 52,
    "samples": [
     "Global Account Manager",
     "Lead Solutions Engineer",
@@ -1222,37 +1249,11 @@
    ]
   },
   {
-   "source": "Greenhouse · adyen",
-   "ok": true,
-   "scanned": 233,
-   "found": 0,
-   "ms": 282,
-   "samples": [
-    "Account Manager",
-    "Account Manager",
-    "Account Manager",
-    "Account Manager"
-   ]
-  },
-  {
-   "source": "Greenhouse · airbnb",
-   "ok": true,
-   "scanned": 199,
-   "found": 0,
-   "ms": 494,
-   "samples": [
-    "Account Executive (Hotels)",
-    "AirCover Specialist, Claims Experience",
-    "AirCover Specialist, Claims Experience",
-    "Associate Legal Counsel, Japan"
-   ]
-  },
-  {
    "source": "Greenhouse · airtable",
    "ok": true,
-   "scanned": 7,
+   "scanned": 8,
    "found": 0,
-   "ms": 40,
+   "ms": 52,
    "samples": [
     "Account Executive, Corporate ",
     "Customer Success Manager",
@@ -1263,9 +1264,9 @@
   {
    "source": "Greenhouse · appian",
    "ok": true,
-   "scanned": 158,
+   "scanned": 156,
    "found": 0,
-   "ms": 261,
+   "ms": 251,
    "samples": [
     "Account Executive",
     "Account Executive",
@@ -1278,7 +1279,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 61,
+   "ms": 102,
    "samples": [
     "Associate, Business Analyst",
     "Associate, Project Management",
@@ -1289,9 +1290,9 @@
   {
    "source": "Greenhouse · brex",
    "ok": true,
-   "scanned": 262,
+   "scanned": 271,
    "found": 0,
-   "ms": 242,
+   "ms": 192,
    "samples": [
     "Account Executive, Small Business",
     "Account Executive, Small Business",
@@ -1304,7 +1305,7 @@
    "ok": true,
    "scanned": 256,
    "found": 0,
-   "ms": 157,
+   "ms": 203,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1313,37 +1314,24 @@
    ]
   },
   {
-   "source": "Greenhouse · chainguard",
-   "ok": true,
-   "scanned": 104,
-   "found": 0,
-   "ms": 118,
-   "samples": [
-    "Business Development Representative, Middle East",
-    "Business Development Representative, Nordics",
-    "Business Development Representative, Singapore",
-    "Business Development Representative, UK"
-   ]
-  },
-  {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 534,
+   "scanned": 538,
    "found": 0,
-   "ms": 1786,
+   "ms": 1265,
    "samples": [
     "Account Executive, FedCiv",
+    "Account Executive Public Sector UKI Central Government ",
     "Account Executive, Start Ups",
-    "AI Security Research & Red Team Engineer",
-    "Associate, Strategic Finance & Investor Relations"
+    "AI Security Research & Red Team Engineer"
    ]
   },
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 257,
+   "scanned": 253,
    "found": 0,
-   "ms": 292,
+   "ms": 539,
    "samples": [
     "Acceleration Programs Intern",
     "Accounting Intern",
@@ -1354,9 +1342,9 @@
   {
    "source": "Greenhouse · contentful",
    "ok": true,
-   "scanned": 49,
+   "scanned": 48,
    "found": 0,
-   "ms": 86,
+   "ms": 85,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1365,24 +1353,11 @@
    ]
   },
   {
-   "source": "Greenhouse · coursera",
-   "ok": true,
-   "scanned": 35,
-   "found": 0,
-   "ms": 97,
-   "samples": [
-    "Account Development Representative",
-    "Account Lead - C4B",
-    "Account Lead - C4X",
-    "Commercial Account executive - Italian Speaking "
-   ]
-  },
-  {
    "source": "Greenhouse · dataiku",
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 37,
+   "ms": 63,
    "samples": [
     "Business Development Representative",
     "Director, Sales Engineering",
@@ -1393,9 +1368,9 @@
   {
    "source": "Greenhouse · dropbox",
    "ok": true,
-   "scanned": 51,
+   "scanned": 50,
    "found": 0,
-   "ms": 191,
+   "ms": 162,
    "samples": [
     "Application Security Engineer",
     "Application Security Engineer",
@@ -1408,15 +1383,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 148,
+   "ms": 46,
    "samples": []
   },
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 136,
+   "scanned": 133,
    "found": 0,
-   "ms": 258,
+   "ms": 212,
    "samples": [
     "Analyst Relations Manager | United States | Remote",
     "Commercial Account Executive, Growth | Remote | Germany",
@@ -1427,7 +1402,7 @@
   {
    "source": "Greenhouse · gusto",
    "ok": true,
-   "scanned": 86,
+   "scanned": 83,
    "found": 0,
    "ms": 146,
    "samples": [
@@ -1442,7 +1417,7 @@
    "ok": true,
    "scanned": 89,
    "found": 0,
-   "ms": 110,
+   "ms": 98,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1453,9 +1428,9 @@
   {
    "source": "Greenhouse · lucidsoftware",
    "ok": true,
-   "scanned": 23,
+   "scanned": 22,
    "found": 0,
-   "ms": 33,
+   "ms": 75,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Experience Intern - Part-Time ",
@@ -1466,9 +1441,9 @@
   {
    "source": "Greenhouse · mixpanel",
    "ok": true,
-   "scanned": 41,
+   "scanned": 39,
    "found": 0,
-   "ms": 64,
+   "ms": 176,
    "samples": [
     "Business Development Associate",
     "Customer Value Architect",
@@ -1479,22 +1454,22 @@
   {
    "source": "Greenhouse · monzo",
    "ok": true,
-   "scanned": 55,
+   "scanned": 59,
    "found": 0,
-   "ms": 115,
+   "ms": 84,
    "samples": [
+    "Anaplan Support Analyst",
     "Android Engineer",
     "Backend Engineer III ",
-    "Credit Model Validation Manager",
-    "Credit Model Validation Manager (Machine Learning & NPV Models)"
+    "Credit Analyst"
    ]
   },
   {
    "source": "Greenhouse · n26",
    "ok": true,
-   "scanned": 27,
+   "scanned": 25,
    "found": 0,
-   "ms": 43,
+   "ms": 58,
    "samples": [
     "AFC Operations Team Lead (Italian Speaker)",
     "AFC Senior Associate / SAR Delegate",
@@ -1505,9 +1480,9 @@
   {
    "source": "Greenhouse · netskope",
    "ok": true,
-   "scanned": 124,
+   "scanned": 123,
    "found": 0,
-   "ms": 102,
+   "ms": 237,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1518,9 +1493,9 @@
   {
    "source": "Greenhouse · newrelic",
    "ok": true,
-   "scanned": 42,
+   "scanned": 39,
    "found": 0,
-   "ms": 213,
+   "ms": 146,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Associate HRBP",
@@ -1531,48 +1506,61 @@
   {
    "source": "Greenhouse · pagerduty",
    "ok": true,
-   "scanned": 49,
+   "scanned": 47,
    "found": 0,
-   "ms": 304,
+   "ms": 249,
    "samples": [
-    "Account Manager",
     "Account Manager - Boston",
     "Account Manager (US)",
-    "Business Development Representative - ATL"
+    "Business Development Representative - ATL",
+    "Business Development Representative - San Francisco"
+   ]
+  },
+  {
+   "source": "Greenhouse · purestorage",
+   "ok": true,
+   "scanned": 413,
+   "found": 0,
+   "ms": 371,
+   "samples": [
+    "パートナーセールスマネージャー",
+    "Account Executive, AI/HPC, Neo / Sovereign Cloud (EMEA)",
+    "Account Executive, Air Force",
+    "Account Executive, Cloud and Data Services-Federal "
    ]
   },
   {
    "source": "Greenhouse · samsara",
    "ok": true,
-   "scanned": 312,
+   "scanned": 307,
    "found": 0,
-   "ms": 411,
+   "ms": 359,
    "samples": [
     "Account Development Representative - Canada",
-    "Account Development Representative - Canada",
     "Account Development Representative - DACH",
-    "Account Development Representative - France"
+    "Account Development Representative - France",
+    "Account Development Representative II"
    ]
   },
   {
    "source": "Greenhouse · scaleai",
    "ok": true,
-   "scanned": 158,
+   "scanned": 157,
    "found": 0,
-   "ms": 137,
+   "ms": 140,
    "samples": [
-    "Account Based Marketing Lead",
     "Account Executive, Air Force",
     "Account Executive, Army",
-    "Account Executive, Defense Intelligence Agency (DIA)"
+    "Account Executive, Defense Intelligence Agency (DIA)",
+    "Account Executive, Navy"
    ]
   },
   {
    "source": "Greenhouse · sigmacomputing",
    "ok": true,
-   "scanned": 84,
+   "scanned": 83,
    "found": 0,
-   "ms": 94,
+   "ms": 131,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1583,22 +1571,22 @@
   {
    "source": "Greenhouse · sumologic",
    "ok": true,
-   "scanned": 24,
+   "scanned": 26,
    "found": 0,
-   "ms": 48,
+   "ms": 57,
    "samples": [
     "Account Executive",
     "Account Executive III",
     "Backend Software Engineer II Backend - Cloud SIEM, CyberSecurity",
-    "Enterprise Account Executive III"
+    "Consultant II"
    ]
   },
   {
    "source": "Greenhouse · tenstorrent",
    "ok": true,
-   "scanned": 153,
+   "scanned": 148,
    "found": 0,
-   "ms": 158,
+   "ms": 98,
    "samples": [
     "Accounting Manager ",
     "AI Accelerator Architect",
@@ -1609,9 +1597,9 @@
   {
    "source": "Greenhouse · toast",
    "ok": true,
-   "scanned": 295,
+   "scanned": 289,
    "found": 0,
-   "ms": 336,
+   "ms": 251,
    "samples": [
     "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
     "Android Software Engineer",
@@ -1622,21 +1610,20 @@
   {
    "source": "Greenhouse · udemy",
    "ok": true,
-   "scanned": 3,
+   "scanned": 2,
    "found": 0,
-   "ms": 61,
+   "ms": 50,
    "samples": [
     "Join Our Talent Community ",
-    "Marketing Programs Manager",
     "Senior Merchandising Manager"
    ]
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
-   "scanned": 100,
+   "scanned": 98,
    "found": 0,
-   "ms": 105,
+   "ms": 156,
    "samples": [
     "Accounts Receivable Specialist",
     "Applied Data Scientist Expert ",
@@ -1649,7 +1636,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 82,
+   "ms": 90,
    "samples": [
     "Developer Advocate",
     "Director, HR",
@@ -1662,7 +1649,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 96,
+   "ms": 675,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1673,9 +1660,9 @@
   {
    "source": "Lever · cred",
    "ok": true,
-   "scanned": 11,
+   "scanned": 12,
    "found": 0,
-   "ms": 4005,
+   "ms": 160,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1688,15 +1675,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 362,
+   "ms": 115,
    "samples": []
   },
   {
    "source": "Lever · paytm",
    "ok": true,
-   "scanned": 196,
+   "scanned": 198,
    "found": 0,
-   "ms": 14382,
+   "ms": 1393,
    "samples": [
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Bangalore",
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Noida",
@@ -1707,14 +1694,14 @@
   {
    "source": "Microsoft",
    "ok": true,
-   "scanned": 46,
+   "scanned": 44,
    "found": 0,
-   "ms": 1360,
+   "ms": 4324,
    "samples": [
+    "Software Engineer 2",
     "Senior Software Engineer",
     "Software Engineer II",
-    "Software Engineer II",
-    "Senior Software Engineer - GitHub"
+    "Software Engineer II"
    ]
   },
   {
@@ -1722,12 +1709,12 @@
    "ok": true,
    "scanned": 201,
    "found": 0,
-   "ms": 776,
+   "ms": 1028,
    "samples": [
     "[SO] Translation & Requirement Management Support Associate (Japanese + English required)",
-    "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) ",
-    "D365 F&O Technical Consultant",
-    "[SO] IT Security Consultant"
+    "Digital Customer Service Center Specialist, Mobility Aftermarket Division (Japanese Speaking)",
+    "SENIOR TECHNICAL CONSULTANT - HCM (TIME) - 36515",
+    "SENIOR TECHNICAL CONSULTANT - HCM (ABAP & FIORI) - 36512"
    ]
   },
   {
@@ -1735,7 +1722,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 740,
+   "ms": 871,
    "samples": [
     "Executive Operations, COO",
     "Staff Software Engineer - Export",
@@ -1748,20 +1735,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 460,
+   "ms": 651,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Experian",
    "ok": true,
-   "scanned": 84,
+   "scanned": 86,
    "found": 0,
-   "ms": 598,
+   "ms": 718,
    "samples": [
-    "Information Security Specialist Lead",
-    "HR People Operations Governance & Compliance Lead",
+    "Senior Director, Customer Acquisition (Remote)",
     "Senior Software Engineer",
-    "Principal Cloud Platform Engineer"
+    "Senior Sales & Account Manager (m/f/d)",
+    "Expert Data Protection Engineer"
    ]
   },
   {
@@ -1769,7 +1756,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 468,
+   "ms": 693,
    "samples": []
   },
   {
@@ -1777,7 +1764,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 461,
+   "ms": 627,
    "samples": []
   },
   {
@@ -1785,7 +1772,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 471,
+   "ms": 660,
    "samples": []
   },
   {
@@ -1793,7 +1780,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 449,
+   "ms": 600,
    "samples": []
   },
   {
@@ -1801,20 +1788,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 478,
+   "ms": 626,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Ubisoft2",
    "ok": true,
-   "scanned": 122,
+   "scanned": 121,
    "found": 0,
-   "ms": 562,
+   "ms": 683,
    "samples": [
-    "Full Stack Developer (WordPress - PHP - Angular)",
-    "Senior Lighting Artist - Assassin's Creed Franchise",
-    "Éclairagiste sénior - Franchise Assassin's Creed",
-    "Communications & Creator Strategy Manager (M/F/NB) "
+    "Product Specialist - Data platform",
+    "Spécialiste de produit - plateformes de données",
+    "Security Specialist - GRC (F/H/NB)",
+    "Network Administrator"
    ]
   },
   {
@@ -1822,7 +1809,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 615,
+   "ms": 685,
    "samples": []
   },
   {
@@ -1830,7 +1817,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 495,
+   "ms": 693,
    "samples": []
   }
  ],
@@ -2869,8 +2856,8 @@
    "id": "gh-anthropic-5482310008",
    "title": "Docs Lead, Platform",
    "company": "Anthropic",
-   "location": "San Francisco, CA | New York City, NY; San Francisco, California, United States",
-   "locationLabel": "San Francisco, CA | New York City, NY; San Francisco, California, United States · visa sponsorship",
+   "location": "San Francisco, CA | New York City, NY; USA",
+   "locationLabel": "San Francisco, CA | New York City, NY; USA · visa sponsorship",
    "fit": "global-visa",
    "remote": false,
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482310008",
@@ -3070,8 +3057,8 @@
    "id": "gh-anthropic-5415529008",
    "title": "Head of Technical Training",
    "company": "Anthropic",
-   "location": "San Francisco, CA; San Francisco, California, United States",
-   "locationLabel": "San Francisco, CA; San Francisco, California, United States · visa sponsorship",
+   "location": "San Francisco, CA; USA",
+   "locationLabel": "San Francisco, CA; USA · visa sponsorship",
    "fit": "global-visa",
    "remote": false,
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5415529008",
@@ -3513,8 +3500,8 @@
    "id": "gh-anthropic-5461190008",
    "title": "Head of Enablement Experience & Innovation",
    "company": "Anthropic",
-   "location": "San Francisco, CA | New York City, NY; San Francisco, California, United States",
-   "locationLabel": "San Francisco, CA | New York City, NY; San Francisco, California, United States · visa sponsorship",
+   "location": "San Francisco, CA | New York City, NY; USA",
+   "locationLabel": "San Francisco, CA | New York City, NY; USA · visa sponsorship",
    "fit": "global-visa",
    "remote": false,
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461190008",
@@ -3545,6 +3532,42 @@
    "visaEvidence": "les may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visa",
    "snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's sales organization is growing quickly across segments, ",
    "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's sales organization is growing quickly across segments, industries, and geographies, and enablement needs to be reinvented to keep up. We are looking for a Head of Enablement Experience & Innovation to build the next generation of enablement with a Claude-first approach: hyper-personalized for each seller, delivered in the flow of work, and measured by what it changes. Most sales enablement still runs on courses, content libraries, and one-size-fits-all programs. You will start instead from what Claude makes possible: understanding what sellers need, designing experiences around their role, tenure, and live deals, and bringing the right guidance into the tools where they already work. This is a rare chance to define what enablement looks like when it is built on the product we sell. This is a leadership role for an innovator with deep expertise in using AI for enablement and a background in user experience design, product management, or workflow design. You have shipped experiences at scale and can show that people used them and performed better. You will start as an individual contributor, set direction, and build a team over time, staying close enough to the field to know when something is not working. Key responsibilities: Set the vision and roadmap for a Claude-first approach to enablement, deciding what to build, what to retire, and how enablement is designed and delivered Use Claude to tailor learning to each seller's role, tenure, and live deals Design workflows that bring guidance to sellers in the tools they already use, at the moment they need it Lead the learning platform, enablement tools, playbooks, and content hub, using Claude to keep knowledge accurate, current, and easy to find Run enablement like a product: lead discovery with sellers and sales leaders, work with engineering and design, and test on live deals before scaling Track adoption and the impact on ramp time, win rate, and attainment, and act on what the data shows Partner with Sales Leadership, Revenue Operations, Product, Marketing, and the wider Sales Enablement team so that programs, systems, and workflows feel like one experience Run fast experiments with new Claude capabilities, scale what works, and set clear standards for responsible AI use and data governance in enablement Minimum qualifications: Deep, hands-on expertise using AI to design and deliver enablement or learning at scale, such as personalized learning, AI coaching, or guidance in daily workflows Background in user experience design, product management, or workflow design, applied to enablement, learning, or sales tools Have led the design and launch of a product or learning experience at scale, and can show how adoption and results changed Have worked directly with senior sales leaders and frontline managers to secure sponsorship for change, including holding a position constructively when they disagreed Have tested and improved programs with sellers and sales leaders before scaling them Have defined and tracked adoption and impact measures that go beyond completion and satisfaction scores Have run programs across multiple geographies, segments, or roles Preferred qualifications: Experience building and leading a team of senior enablement professionals, and comfort delivering hands-on until you have one A clear, experience-based view of why learning programs often fail to change how sellers work Prior experience in a sales or customer-facing role Experience at an AI company or an enterprise technology company during a period of rapid sales team scaling Hands-on experience building with Claude or similar AI tools to personalize learning or improve how people find knowledge Clear written and spoken communication with executive audiences Experience selecting and running learning platforms and enablement tools The annual compensation range for this role is listed below. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $310,000 &mdash; $360,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from "
+  },
+  {
+   "id": "gh-airbnb-8401203",
+   "title": "Senior AI Enablement Lead",
+   "company": "Airbnb",
+   "location": "United States ; United States",
+   "locationLabel": "United States ; United States",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://careers.airbnb.com/positions/8401203?gh_jid=8401203",
+   "source": "Greenhouse · airbnb",
+   "sourceType": "employer",
+   "postedAt": "2026-11-19T17:24:11.000Z",
+   "firstSeen": "2026-12-01T02:25:21.313Z",
+   "score": 67,
+   "tier": "good",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "AI evaluation / quality",
+    "People management",
+    "Learning & training",
+    "API / SDK docs",
+    "Automation"
+   ],
+   "domains": [
+    "ai",
+    "learning"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join We're the AI & ML Enablement t",
+   "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join We're the AI & ML Enablement team in Supply Tech. Teams across Airbnb come to us when they want AI to take over a process, or to ship an AI feature they can trust. We're helping business and field teams use AI to take on high volume-low value tasks, and helping product teams understand whether an AI feature works before it reaches our users. Day to day, we move manual review processes to AI and put people where their judgment matters most. We design new workflows so AI does the work from the start. We also build the labeled datasets that show whether the AI is right, and we keep everything running as models and policies change. Our methods and projects change as the models do, and we expect the scope of this role to grow with them. The Difference You Will Make You'd work with whichever team has a problem AI could take on, whether that's a business team with a process that's slow, expensive or inconsistent, or a product team getting an AI feature ready to launch. The job looks much the same either way. You start with how the work really gets done, build an AI version of it, and test it until you trust the results. Then you graduate it and use what worked on the next problem. The mix of projects will keep changing as AI takes on more of the work, so we care more about how you work than about a fixed list of projects. This is a hands-on role. You design and build the workflow, prove it works with data, and ship it with engineering and product. A Typical Day Drive the AI workflows and features we support from design to launch, defining the quality bar and measurement plan with engineering, product and business partners. Prioritize projects by business impact, making trade-offs in partnership with your manager and the business and product leads you support. Sit with the team that owns a problem, map how the work gets done today, and work out how AI can do it and where people step in for the hard cases. Design and build AI workflows: write the prompts when needed, set up the pipeline and tooling, and monitor quality and drift once it's live. Design the evaluation framework: build test sets, define accuracy and agreement metrics, and calibrate LLM judges against human reviewers. Work with engineers on architecture and tooling decisions, and pressure-test estimates and scope. Turn unclear guidelines into criteria a reviewer can apply consistently, working with product, Legal and Policy. Work with subject matter experts to write labeling guidelines and produce human-verified labels on real data. Run labeling at scale with vendor labeling teams, and check their work against agreement metrics and your own spot checks. Work with product teams early to agree on what \"good enough to launch\" means for an AI feature, and bring the evidence and a recommendation for the go/no-go decision. Build reusable evaluation and workflow components, document what you learn, and get other teams using them so the next team gets to production faster. Keep our methods current as models, tools and policies change, and recommend what to retire when it stops working. Your Expertise 8+ years in product or program management, analytics, consulting or applied AI, with a proven record of taking technical programs from idea to production and owning results such as backlog, cycle time or launch speed among others. You're strong in SQL and in the statistics of quality: accuracy, precision and recall, sampling and reviewer agreement. You pull and analyze the data yourself instead of waiting for a report. You’ve shipped something built on AI that other people rely on, such as a workflow, an agent or an automation, and you can show the before-and-after numbers. You can tell us where it failed and what you changed. You're technically fluent enough to pressure-test an engineering estimate, understand how prompts, pipelines and evaluations fit together, and know when a workaround is the right call. You're curious about how work actually gets done, including the awkward exceptions, and you've taken a messy process and made it measurable. You state the desired result first and measure success in business outcomes, not features shipped. You have good judgment on quality. You can take messy qualitative feedback, such as reviewer comments or disagreements, and boil it down to what matters and what is worth changing. You write clearly and can work with sales, operations, PMs and engineers in the same week, getting results through people you don't manage. You're fine being the first person on a problem, and you try things yourself instead of waiting for someone to build them. Nice to have Hands-on Python and API experience, such as scripting data pulls, calling model APIs or building small automations. Experience with LLM evaluation: building test sets, calibrating LLM judges or fine-tuning models. Experience with experimentation and measurement, such as A/B tests, metric design and dashboards. Trust and safety, content moderation, customer support automation, annotation operations or other human-in-the-loop work at scale. Background in a two-sided marketplace, travel, or another operations-heavy business. Your Location: This position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list If your positi"
   },
   {
    "id": "ab-writer-761a70a7-672c-4069-a451-f8bab5921d4d",
@@ -3648,18 +3671,18 @@
    "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nAs Harvey's first Content Designer, you'll shape how people understand, interact with, and trust our product. You'll lead content design across interfaces and AI responses, defining everything from terminology and interaction patterns to how Harvey expresses itself.\n\nWorking closely with product designers, engineers, PMs, and AI researchers, you'll bring clarity and consistency to experiences across the Harvey ecosystem. You'll lay the foundations for our content practice and develop the tools and guidance that help teams put content principles into practice as they design and ship.\n\nWe're looking for someone who combines strong writing craft with systems thinking and a clear point of view on AI experiences.\n\n\n\n\nWHAT YOU'LL DO\n\n - Define Harvey's voice, tone, and content principles across interfaces and AI responses.\n\n - Lead content design of key experiences, from initial concept through polished execution.\n\n - Develop AI-assisted tools and guidance that help teams apply content standards as they build.\n\n - Champion a high design bar, helping the team make thoughtful, intentional decisions at every step.\n   \n   \n\n\nWHAT YOU HAVE\n\n - 8+ years (Staff) in content design, UX writing, or content strategy, with a portfolio that demonstrates your best work.\n\n - Ability to translate complex concepts into clear, intuitive language for expert audiences.\n\n - Deep understanding of voice, tone, and content systems, with a strong sense of writing craft.\n\n - Ability to design AI experiences and use AI-assisted tools to scale content quality.\n\n - Ability to move between content details and broader strategy, building a content practice while maintaining a high pace of execution and quality bar.\n\n - Ability to clearly articulate system decisions and tradeoffs to designers, engineers, and cross-functional partners\n\n - Strong opinions, loosely held, being comfortable challenging conventions and evolving best practices as the discipline changes\n\n - Comfort operating in ambiguous problem spaces and bringing structure where it doesn't yet exist\n\n - Excellent communication and storytelling skills to articulate content decisions and rationale.\n\n\n\n\nCOMPENSATION\n\n$195,500- 264,500 USD \n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-MV1\n\n\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
   },
   {
-   "id": "gh-databricks-8963388002",
+   "id": "gh-databricks-8964095002",
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
    "company": "Databricks",
-   "location": "London, United Kingdom",
-   "locationLabel": "London, United Kingdom",
+   "location": "Munich, Germany; London, United Kingdom",
+   "locationLabel": "Munich, Germany; London, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963388002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002",
    "source": "Greenhouse · databricks",
    "sourceType": "employer",
-   "postedAt": "2026-11-27T11:46:51.000Z",
-   "firstSeen": "2026-11-29T20:39:39.093Z",
+   "postedAt": "2026-11-27T15:44:44.000Z",
+   "firstSeen": "2026-12-01T02:25:21.313Z",
    "score": 65,
    "tier": "good",
    "reasons": [
@@ -3684,41 +3707,6 @@
    "visaEvidence": "",
    "snippet": "About This Role Databricks is experiencing tremendous growth as enterprise organizations transition from evaluating AI to rapidly deploying production-grade AI systems. This role exists to redefine how we enable our largest customers to move faster, activate their data workforces, and convert platform investments into measurable business outcomes. As the Senior Manager of Capability Engineering & AI Adoption for EMEA",
    "description": "About This Role Databricks is experiencing tremendous growth as enterprise organizations transition from evaluating AI to rapidly deploying production-grade AI systems. This role exists to redefine how we enable our largest customers to move faster, activate their data workforces, and convert platform investments into measurable business outcomes. As the Senior Manager of Capability Engineering & AI Adoption for EMEA, you will lead two complementary teams: a regional group of Customer Enablement Architects who act as trusted advisors and builder-enablement partners for Databricks’ largest, most complex accounts, and the EMEA Scaled User Programmes team, whose mission is to design and execute broad, high-impact enablement initiatives across the region. Operating at the intersection of technical depth, program strategy, and business outcomes, you will translate advanced product roadmaps into both personalized, just-in-time capability programs and scalable enablement engines that meet customers wherever they are in their modernization and AI adoption journeys. The Impact You Will Have People Leadership: Lead, coach, and develop an elite regional team of Customer Enablement Architects across EMEA, setting a high standard for technical depth, customer impact, and creative problem-solving. Capability Engineering at Scale: Redesign enterprise enablement workflows, moving away from legacy episodic models to continuous, contextual, and hyper-personalized capability building aligned with customers' modernization curves. AI Adoption & MAU Activation: Partner directly with account teams and field leadership to diagnose capability blockers and drive measurable increases in Monthly Active Users (MAU) across strategic enterprise accounts. Hands-on Builder Innovation: Cultivate a builder culture within the team to design and deploy custom enablement applications, tools, and prototypes (e.g., via Databricks Apps, Genie, or agentic frameworks) when standard curricula fall short. Executive & Stakeholder Alignment: Conduct deep discovery sessions with enterprise technical leaders and C-suite executives, aligning strategic capability roadmaps with the customer's high-level AI transformation goals. Global Operational Integrity: Serve as the regional voice into global curriculum and certification teams to prioritize EMEA market needs and skill gaps, while maintaining strict operational rigor with training logistics teams. Strategic Regional Presence: Undertake regional travel across EMEA to engage directly with strategic enterprise accounts on-site , lead high-stakes executive alignment sessions , and provide hands-on leadership to a geographically dispersed team. What We Look For Technical Depth: Deep foundational understanding of lakehouse architecture, data engineering/ETL pipelines, data governance, and generative AI/agentic workflows to earn immediate respect from customer data teams. Hands-on Builder Mindset: A non-negotiable track record of personally designing, building, and deploying working prototypes, automation tools, or technical apps. Customer-Facing Solutioning: Prior experience in a solutions architect, customer success engineering, customer enablement, or advanced delivery role, with a proven ability to confidently navigate ambiguity and discover core user friction points. Enablement Reinvention: Passion for moving beyond legacy classroom-style or completion-centric learning models into just-in-time, contextual capability building embedded directly in user workflows. Commercial & Business Insight: Ability to connect technical skill outcomes to core P&L levers, influence renewals/expansions, and collaborate effectively with sales on strategic account planning. EMEA Fluency & Mobility (Required) : Lived experience operating across EMEA markets . Ability and willingness to travel to meet customers and support team members across different EMEA locations. Leadership and Credibility: Prior experience leading and managing technical or customer-facing engineering teams, with a proven ability to mentor talent, hold a high bar, and build a cohesive team identity. About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . Our Commitment to Diversity and Inclusion At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics. Compliance If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone."
-  },
-  {
-   "id": "ab-openai-97493ce9-9491-4384-9be9-8069625cd766",
-   "title": "Learning & Instruction Lead, Academy",
-   "company": "Openai",
-   "location": "San Francisco; New York City; Washington, DC",
-   "locationLabel": "Remote (San Francisco; New York City; Washington  DC)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/openai/97493ce9-9491-4384-9be9-8069625cd766",
-   "source": "Ashby · openai",
-   "sourceType": "employer",
-   "postedAt": "2026-11-24T19:26:39.754Z",
-   "firstSeen": "2026-11-26T07:29:33.881Z",
-   "score": 65,
-   "tier": "good",
-   "reasons": [
-    "Learning & training leadership"
-   ],
-   "skills": [
-    "GenAI / LLM",
-    "People management",
-    "Learning & training",
-    "Governance / standards",
-    "API / SDK docs"
-   ],
-   "domains": [
-    "ai",
-    "learning"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "About the Team\n\nOpenAI Academy helps people develop the skills and judgment to use AI effectively in their work and communities. We deliver practical learning through workshops, online resources, and partners who train others. Our audiences include small businesses, nonprofits, educators, workforce organizations, and people learning to use AI for the first time.\n\nThe Academy team works closely with Customer Education",
-   "description": "About the Team\n\nOpenAI Academy helps people develop the skills and judgment to use AI effectively in their work and communities. We deliver practical learning through workshops, online resources, and partners who train others. Our audiences include small businesses, nonprofits, educators, workforce organizations, and people learning to use AI for the first time.\n\nThe Academy team works closely with Customer Education and Technical Success to bring accurate product knowledge and strong instructional practices into community learning. This role will connect Academy’s audience needs with the training content, product expertise, and enablement practices across those teams.\n\nAbout the Role\n\nWe’re looking for a Learning & Instruction Lead to own the design, delivery, and ongoing improvement of Academy’s learning programs. You will lead priority workshops, build live and self-paced curriculum, and develop the training, assessments, and credentials that prepare community trainers and advisors to support others.\n\nThis role combines exceptional live instruction with hands-on learning design and program ownership. You will connect Academy’s audience needs with shared content, competency frameworks, and credentialing standards across Customer Education, Technical Success, and other education teams. You will create polished materials yourself and lead work with external learning partners, taking programs from an initial learning objective through launch and ongoing updates.\n\nIn this role, you will:\n\n - Define competencies and learning paths for priority Academy audiences and community trainer and advisor roles. Map existing content to those needs, identify gaps, and establish clear evidence of product proficiency and readiness to teach or advise others.\n\n - Lead in-person and virtual workshops, hands-on labs, and priority Jams; adapt your instruction to different levels of experience and troubleshoot live questions and demos.\n\n - Create polished, ready-to-deliver curriculum, presentations, interactive learning experiences, and facilitator and participant resources.\n\n - Use AI directly in the design and production workflow to prototype, build, test, and refine training materials. Evaluate new capabilities quickly and turn useful advances into better learning experiences, with careful review for accuracy, accessibility, and reliability.\n\n - Partner with Customer Education and Technical Success to adapt shared resources for Academy audiences and keep programs current as products and learner needs change.\n\n - Test demos and activities in the accounts and environments learners will use, including access, feature availability, timing, privacy, and appropriate verification of AI outputs.\n\n - Own training and credential requirements for community trainers and advisors, aligned with shared OpenAI frameworks and Academy audience needs. Lead the development of assessments and credentials with internal experts and external learning partners, setting clear standards for quality and evidence of learning.\n\n - Prepare and coach instructors and mentors through train-the-trainer sessions, practice, and reusable guidance.\n\n - Partner with Academy program and partnerships colleagues to scope learning experiences that fit the audience, available staffing, and delivery capacity.\n\n - Manage external learning partners and coordinate internal contributors to develop, launch, and improve Academy programs. Own priorities, quality, and the overall learner experience.\n\n - Use learner work, feedback, and recurring product friction to improve programs and inform relevant internal teams.\n\nYou might thrive in this role if you:\n\n - Have a track record of designing and delivering practical adult learning, customer education, technical enablement, or workforce training.\n\n - Have taken a learning program from design through launch and ongoing operation, coordinating content, assessments, learner access, and external contributors.\n\n - Are an exceptional live instructor with a track record of leading engaging, hands-on sessions, explaining complex ideas clearly, reading the room, and adapting in real time for beginners and experienced participants.\n\n - Use ChatGPT and Codex confidently to build, test, and refine practical demonstrations and learning resources, with sound judgment about accuracy and limitations.\n\n - Are an excellent learning designer who can translate an audience need into clear objectives, well-sequenced instruction, meaningful practice, and useful evidence of learning.\n\n - Have a portfolio of fully polished training resources that you personally created and brought to delivery quality, combining strong writing, visual judgment, instructional design, and attention to detail.\n\n - Have coached instructors or partners and can define observable standards for teaching readiness and quality.\n\n - Bring the judgment to distinguish a beginner workshop from a session requiring deeper engineering expertise and involve the right specialists.\n\n - Work well across content owners, product experts, program managers, and external partners, with clear ownership and follow-through.\n\n - Care about expanding access to useful AI skills and have experience adapting learning for varied professional and community contexts.\n\nHelpful experience\n\n - Train-the-trainer programs, facilitator networks, or partner-led education.\n\n - Learning assessment, accessibility, localization, or delivery to nonprofit, small-business, education, and workforce audiences.\n\n - Familiarity with APIs, agents, and evaluations to support collaboration with technical instructors and appropriate builder content.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its"
   },
   {
    "id": "li-4436809511",
@@ -3874,6 +3862,39 @@
    "description": "The MongoDB Documentation team is a group of writers and engineers who develop and maintain the documentation for the MongoDB product family. Our goal is to help our readers, both humans and AI, successfully use MongoDB products by providing outstanding documentation. The MongoDB Documentation team is a part of the MongoDB Core Product organization and is tightly integrated with the engineering teams responsible for each product. The Docs team is responsible for documenting all aspects of the MongoDB data platform including the database, query language, Atlas, Vector Search, VoyageAI models, Full-Text Search, Stream Processing, client libraries, administrative tools, connectors, and more. Your AI-forward mindset coupled with strong writing and technical skills will create clear reference docs and tutorials on high-complexity features. Your work, along with the other two MongoDB Docs teams, support AI agents, answer engines, and a large global community of new and experienced MongoDB users. We are looking to speak to candidates who are based in Gurgaon, Bengaluru or Mumbai for our hybrid working model. Candidate Profile: Candidates must have experience in a technical writing, technical communications, developer relations, or similar role in the software industry. Beyond industry experience, we are looking for someone who: Has experience writing technical documentation from scratch in English Possesses strong critical reading and writing skills Has hands-on experience using AI tools to accelerate documentation work Leverages sound editorial judgment to evaluate AI-generated content against source material for technical accuracy Has experience with cloud and database technologies Is able to read code for technical examples in at least one programming language (e.g., C++, C#, Java, Python, JavaScript) Has experience testing and validating documentable features and concepts Position Expectations: Advocate for users in everything you write Work with technical and non-technical teams to meet the documentation needs of our users Research complex product features and validate with diligent testing Produce technically accurate and well-written documentation Contribute feedback to the team through copy review and planning discussions Success Measures: In 3 months: You'll be comfortable with our toolchain, AI tooling, and writing workflow You can implement small to medium complexity documentation requests You're getting to know our server engineers and are getting comfortable with participating in intra and inter team discussions You've completed the required technical training and courses required for MongoDB Engineering In 6 months: You are getting comfortable doing deep dives into database architecture and technology as part of feature documentation You've got a working knowledge of the MongoDB data platform and know who to follow up with when you need to learn more You've adapted to our style of writing and your work demonstrates technical writing best practices You begin reviewing the work of your peers and learning from it You and your manager have discussed your career trajectory and growth opportunities You've helped the team improve and establish effective, well-vetted AI-assisted workflows for drafting and review In 12 months: You're creating consistently high quality documentation for entire feature sets, complex tutorials, and high level concepts You know how much work you can manage and are contributing at a healthy pace You provide quality copy and technical reviews for your team members You provide best practices and coaching on AI-assisted workflows for your team members About MongoDB MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure. With offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software. Our compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB. To drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world! MongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter. MongoDB is an equal opportunities employer. Req ID - 3273561980"
   },
   {
+   "id": "gh-chainguard-4732715006",
+   "title": "Sr Lead, Developer Education & Engagement",
+   "company": "Chainguard",
+   "location": "Spain - Remote; United Kingdom - Remote; United States - Remote; Remote - INTL; Remote - US",
+   "locationLabel": "Remote (Spain   ; United Kingdom   Remote; United States   Remote; Remote   INTL; Remote   US)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4732715006",
+   "source": "Greenhouse · chainguard",
+   "sourceType": "employer",
+   "postedAt": "2026-11-30T18:24:59.000Z",
+   "firstSeen": "2026-12-01T02:25:21.313Z",
+   "score": 59,
+   "tier": "good",
+   "reasons": [
+    "Learning & training leadership"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "People management",
+    "Automation"
+   ],
+   "domains": [
+    "ai",
+    "learning"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Sn",
+   "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. Chainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital. The role in a nutshell: At Chainguard we're focused on securing the software supply chain, and the fastest way for developers to understand what we do is to get hands-on with it. We're hiring a Sr Lead, Developer Education & Engagement, a highly technical role to build the programs that make that happen: workshops, training, skill badges, certification, hackathons and gamified experiences like capture the flag (CTF) challenges. Everything you build will drive platform discovery through hands-on experience. You're as comfortable building the lab behind a CI or security challenge as you are teaching a room how to find and fix it. This is a player-coach role. You'll own our engagement strategy from day one, with high potential to grow into a people manager as the function scales. Reporting to the Head of Developer Relations, you'll coordinate and build experience content across a highly collaborative, world-class Developer Relations team, collaborate with product and engineering, and partner closely with our event, demand gen, and creative teams to raise the bar on in-person and online engagement. What you'll do Craft and own Chainguard's developer engagement strategy, with programs designed to drive platform discovery and first use through hands-on experience and education Design and deliver hands-on workshops and technical training that take developers from a first look to secure workflows Build and maintain the technical foundation behind the programs: lab environments, challenge infrastructure, scoring, and automated checks that keep content working as the product changes Build education paths, skill badges and a certification program that recognize real skills and give developers a reason to go deeper Design and build gamified experiences, like CTF challenges and hackathons, around real attack patterns, from challenge design to scoring to follow-up Set the technical bar for \"experience content\" across Developer Relations (labs, tutorials, challenges and demos), reviewing it for accuracy and keeping it up to date Partner with the events team to turn engagement at booths and sessions into hands-on labs and live challenges Track discovery, activation and completion across your programs, and double down on what helps developers succeed Represent the learner's voice to product and engineering: test features hands-on, report friction with reproduction steps, and propose fixes Work with Product Marketing, Brand and GTM teams so programs match our messaging and extend to target accounts What we're looking for Technical instruction experience (required): you've designed and delivered hands-on workshops, labs or training for technical audiences, and you know how to teach complex topics so they stick A proven record of driving developer adoption through hands-on programs, measured by what people went on to build and use, beyond attendance and views 7+ years of technical experience with a software engineering foundation. You have been involved in hands-on technical work: you write and debug code (Python, Java, Javascript, Go, or shell), build container images and CI/CD pipelines, and are at home with the supply chain security toolchain (SBOMs, signing, provenance) 5+ years building developer education, training, certification or engagement programs, whether in Developer Relations, technical instruction or professional services Experience running hackathons, CTFs or other gamified technical experiences, from challenge design to scoring to follow-up Experience partnering with events teams to deliver hands-on programs at conferences and large-scale events Strong program management skills: you can coordinate contributors across teams and ship content on a schedule A public body of work: workshops, tutorials, talks or code you've shared to enable developers An active practitioner: you build and maintain your own projects, so you know firsthand what developers care about (in DevOps, AppSec, CI or agentic coding) and can shape experiences that meet their interests Outgoing, personable and highly collaborative, leading with empathy for how developers learn Nice to have People management experience, or a track record of leading and mentoring program contributors Built a skill badge, certification or credentialing program from the ground up, including assessment design Experience with hands-on lab platforms and learning management systems Maintainer or leading contributor to an open-source project, ideally in the DevOps or application security space Familiarity supporting account-based programs alongside a go-to-market team About Us We live and breathe our company values: We are customer obsessed — We focus on delivering solutions to our customers that create value and make their lives better. We have a bias for intentional action — We prioritize, plan, try things, and fail fast. We don't take ourselves too seriously (but we do serious work) — We are solving an important problem which takes focus, but we also like to enjoy the journey. We trust each other and assume good intentions — We're transparent with decisions to empower team members to make well informed decisions. A few of the benefits we offer: Flexible & Remote-First Culture: Work remotely with team meetup opportunities, bi-annual destination summits, and a monthly stipend for coworking spaces, phone and internet costs. Our Approach to Equity:"
+  },
+  {
    "id": "li-4492009837",
    "title": "Technical Enablement Content Engineer",
    "company": "Hewlett Packard Enterprise",
@@ -3904,18 +3925,18 @@
    "description": ""
   },
   {
-   "id": "gh-fivetran-8214601003",
+   "id": "gh-fivetran-8214589003",
    "title": "Manager, Technical Enablement",
    "company": "Fivetran",
-   "location": "Remote, Colorado, United States, AMER; USA - New York (dbt)",
-   "locationLabel": "Remote (Colorado  United States  AMER; USA   New York  dbt)",
+   "location": "Remote, New York, United States, AMER; USA - New York (dbt)",
+   "locationLabel": "Remote (New York  United States  AMER; USA   New York  dbt)",
    "fit": "remote-restricted",
    "remote": true,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214589003",
    "source": "Greenhouse · fivetran",
    "sourceType": "employer",
-   "postedAt": "2026-11-23T23:14:03.000Z",
-   "firstSeen": "2026-11-30T08:36:13.787Z",
+   "postedAt": "2026-11-23T23:07:12.000Z",
+   "firstSeen": "2026-12-01T02:25:21.313Z",
    "score": 58,
    "tier": "good",
    "reasons": [
@@ -4078,7 +4099,7 @@
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel",
-   "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI. Ready to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce. What's the opportunity? Fin's Customer Education team drives customer onboarding, adoption, and transformation at scale through on-demand and live educational experiences. Live programming has the opportunity to genuinely connect with customers in unique ways that cut through the noise to build relationships that drive adoption. As a result, we’re looking for someone who can make this program exceptional. As our Senior Customer Education Manager, Live Programs, you'll own the live training program end-to-end: designing the curriculum, building and delivering the content, running our flagship Fin Academy Live event, and supporting strategic customers alongside our Deployment Services team. This is a high-visibility role where you'll regularly present to users, admins and C-suite audiences, and shape how Fin shows up in the room. This role requires travel to support live events and customer engagements throughout the year. What will I be doing? Own the live education program end-to-end by setting the vision, roadmap, and success metrics for what we run, for whom, and to what outcome. Design and deliver engaging, live experiences including webinars, cohorts, in-person workshops, and our annual Fin Academy Live event in order to drive customer outcomes and retention. Partner with the Deployment Services team to define, create, and deliver tailored training to Enterprise customers, ensuring their teams are able to manage and scale Fin past the initial deployment. Partner with the Customer Education team to plan and maintain a holistic training curriculum that supports our customers’ and company’s objectives to provide a cohesive, end-to-end learning experience across all of Fin Academy’s offerings. Continually iterate on offerings to increase their impact on onboarding, feature adoption, and automation rate and to incorporate feedback from customers, partners, and cross-functional teams. What skills do I need? 8+ years of training experience with 3–5 years in a SaaS or tech environment; professional services and/or customer success experience required. Strong grasp of adult learning principles and best practices that underpin effective and supportive live training experiences. Proven content design skills with a track record of producing presentations and training that have clear information hierarchy, a relentless focus on driving customer action, and uses grounded examples to ensure concepts land. Able to understand and clearly communicate complex, technical concepts and the nuances of AI products. Strong executive presence with the ability to deliver compellingly to both large audiences and small groups. This includes an ability to present in high stakes situations with our largest customers and their senior management. Skilled at maintaining engagement with all audiences and adapting in the moment whether that's managing a derailed discussion, a difficult question, or an unengaged group. Superb program management skills, including stakeholder management, SME engagement, and end-to-end project management to lead large initiatives. #LI-Hybrid Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. At Fin, we want to give people what they need to do the best work of their careers. Our benefits and programs are designed to support your health and wellbeing, your family, your time away from work, and your financial future. Offerings vary by location in line with local practices and requirements. Learn more about working at Fin and the benefits we offer at fin.ai/careers . Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records. Policies Fin has a hybrid working policy. We believe that working in person helps us stay connected, collaborate easier and create a great culture while still providing flexibility to work from home. We expect employees to be in the office at least three days per week. We have a radically open and accepting culture at Fin. We avoid spending time on divisive subjects to foster a safe and cohesive work environment for everyone. As an organization,"
+   "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI. Ready to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce. What's the opportunity? Fin's Customer Education team drives customer onboarding, adoption, and transformation at scale through on-demand and live educational experiences. Live programming has the opportunity to genuinely connect with customers in unique ways that cut through the noise to build relationships that drive adoption. As a result, we’re looking for someone who can make this program exceptional. As our Senior Customer Education Manager, Live Programs, you'll own the live training program end-to-end: designing the curriculum, building and delivering the content, running our flagship Fin Academy Live event, and supporting strategic customers alongside our Deployment Services team. This is a high-visibility role where you'll regularly present to users, admins and C-suite audiences, and shape how Fin shows up in the room. This role requires travel to support live events and customer engagements throughout the year. What will I be doing? Own the live education program end-to-end by setting the vision, roadmap, and success metrics for what we run, for whom, and to what outcome. Design and deliver engaging, live experiences including webinars, cohorts, in-person workshops, and our annual Fin Academy Live event in order to drive customer outcomes and retention. Partner with the Deployment Services team to define, create, and deliver tailored training to Enterprise customers, ensuring their teams are able to manage and scale Fin past the initial deployment. Partner with the Customer Education team to plan and maintain a holistic training curriculum that supports our customers’ and company’s objectives to provide a cohesive, end-to-end learning experience across all of Fin Academy’s offerings. Continually iterate on offerings to increase their impact on onboarding, feature adoption, and automation rate and to incorporate feedback from customers, partners, and cross-functional teams. What skills do I need? 8+ years of training experience with 3–5 years in a SaaS or tech environment; professional services and/or customer success experience required. Strong grasp of adult learning principles and best practices that underpin effective and supportive live training experiences. Proven content design skills with a track record of producing presentations and training that have clear information hierarchy, a relentless focus on driving customer action, and uses grounded examples to ensure concepts land. Able to understand and clearly communicate complex, technical concepts and the nuances of AI products. Strong executive presence with the ability to deliver compellingly to both large audiences and small groups. This includes an ability to present in high stakes situations with our largest customers and their senior management. Skilled at maintaining engagement with all audiences and adapting in the moment whether that's managing a derailed discussion, a difficult question, or an unengaged group. Superb program management skills, including stakeholder management, SME engagement, and end-to-end project management to lead large initiatives. #LI-Hybrid Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. At Fin, we want to give people what they need to do the best work of their careers. Our benefits and programs are designed to support your health and wellbeing, your family, your time away from work, and your financial future. Offerings vary by location in line with local practices and requirements. Learn more about working at Fin and the benefits we offer at fin.ai/careers . Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records. Policies Fin has a hybrid working policy. We believe that working in person helps us stay connected, collaborate easier and create a great culture while still providing flexibility to work from home. We expect employees to be in the office at least three days per week. We have a radically open and accepting culture at Fin. We avoid spending time on divisive subjects to foster a safe and cohesive work environment for everyone. As an organization, our policy is to not advocate on behalf of the company or our employees on any social or political topics out of our internal or"
   },
   {
    "id": "gh-okta-8407531",
@@ -4441,18 +4462,18 @@
    "description": "About Druva Druva is the resilience foundation for the AI enterprise, helping organizations secure and recover from connected risk across data, cyber, identity, and AI. The Resilience Cloud is a fully managed, cloud-native SaaS platform that delivers air-gapped and immutable protection across cloud, SaaS, on-premises, endpoint, and edge environments. Powered by Dru MetaGraph, Druva’s graph-powered intelligence layer, the platform connects critical business context so customers can understand risk, respond faster, recover cleanly, and govern data with greater confidence. Trusted by nearly 7,500 customers, including 75 of the Fortune 500, Druva helps safeguard the critical information and systems businesses depend on in an increasingly connected world. Visit druva.com and follow us on LinkedIn , X and Facebook . About the Team The Learning & Development (L&D) team is dedicated to fostering a culture of continuous improvement and growth. The team provides essential resources for continuous skill development, enabling employee success. Our programs are designed to support high-ownership work, ensuring employees can thrive, deliver maximum ROI for customers, and build key career skills as Druva shapes the future of data security. Role Purpose & Impact The Learning and Development Director will architect and execute our enterprise-wide learning strategy, building scalable programs that drive leadership excellence, accelerate capability development, and strengthen employee engagement. This role reports to the Sr. Director, HR and serves as a strategic partner to senior leadership, translating business objectives into targeted development initiatives that enhance organizational performance and prepare our workforce for future challenges in the rapidly evolving data security landscape. What You’ll Do Strategic Learning Architecture Design and implement a comprehensive learning ecosystem aligned with business priorities, including revenue growth, operational efficiency, product innovation, and market expansion. Develop multi-year learning roadmaps that anticipate future skill requirements in data security, AI/ML technologies, and SaaS business models. Partner with executive leadership to identify critical capability gaps and create targeted interventions that accelerate time-to-productivity and strengthen competitive positioning. Leadership Development Programs Build and scale leadership development pathways from emerging leaders through executive levels, creating cohort-based experiences that develop strategic thinking, people management excellence, and organizational leadership capabilities. Design succession planning frameworks integrated with learning interventions, ensuring robust talent pipelines for critical roles. Facilitate executive coaching, 360-degree feedback processes, and action learning projects that drive measurable leadership behavior change and business impact. Employee Engagement Through Development Create engaging learning experiences that strengthen retention, belonging, and career growth for high-performing talent. Develop career frameworks with clear competency progression, enabling employees to visualize and navigate development paths. Build manager enablement programs that equip people leaders to conduct effective development conversations, provide meaningful feedback, and create growth opportunities within their teams. Sales and Technical Enablement Collaboration Partner with Revenue Operations and Product organizations to ensure alignment between formal learning initiatives and role-specific enablement programs. Ensure consistent messaging, avoid duplicative efforts, and create integrated development journeys for customer-facing and technical roles. Establish governance models that clarify ownership while maximizing cross-functional collaboration. Learning Technology and Infrastructure Evaluate, implement, and optimize learning management systems and development platforms that enable personalized learning at scale. Leverage data analytics to measure program effectiveness, learning engagement, and business impact. Build self-service resources, microlearning content, and just-in-time learning tools that support the flow of work. Culture of Continuous Learning Champion learning as a core organizational value, creating programs that encourage curiosity, experimentation, and knowledge sharing. Launch mentorship programs, communities of practice, and internal knowledge exchanges that leverage organizational expertise. Measure and communicate learning culture indicators, celebrating development milestones and learning achievements. What Makes You a Great Fit 12+ years of progressive experience in learning and development, talent development, or organizational effectiveness roles 6+ years designing and delivering leadership development programs for mid-to-senior level leaders Proven track record building learning functions from foundation through scale in high-growth technology companies (500-2000+ employees) Experience in SaaS, cloud computing, cybersecurity, or enterprise software industries Demonstrated success partnering with C-suite executives on strategic talent initiatives Strong project management skills with the ability to drive multiple complex initiatives simultaneously Preferred Skills & Attributes Experience navigating organizations, balancing growth and profitability objectives Background in instructional design, adult learning theory, or organizational psychology Familiarity with sales enablement, technical training, or product education ecosystems Experience implementing learning management systems and learning technology platforms Certification in executive coaching, facilitation, or leadership assessment methodologies Experience with AI tools and generative learning platforms MBA or Master's degree in Organizational Development, Industrial-Organizational Psychology, or related field What Success Looks Like in the Role Within your first year, you will have cond"
   },
   {
-   "id": "gh-duolingo-8858333002",
+   "id": "gh-duolingo-8858331002",
    "title": "Proctor Quality and Learning Manager, Scaling Operations",
    "company": "Duolingo",
-   "location": "London, England; New York, New York, United States; Pittsburgh, Pennsylvania, United States",
-   "locationLabel": "London, England; New York, New York, United States; Pittsburgh, Pennsylvania, United States",
+   "location": "New York, NY; Pittsburgh, PA; New York, New York, United States; Pittsburgh, Pennsylvania, United States",
+   "locationLabel": "New York, NY; Pittsburgh, PA; New York, New York, United States; Pittsburgh, Pennsylvania, United States",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://careers.duolingo.com/jobs/8858333002?gh_jid=8858333002",
+   "url": "https://careers.duolingo.com/jobs/8858331002?gh_jid=8858331002",
    "source": "Greenhouse · duolingo",
    "sourceType": "employer",
-   "postedAt": "2026-09-30T20:36:48.000Z",
-   "firstSeen": "2026-11-30T08:36:13.787Z",
+   "postedAt": "2026-09-30T20:36:46.000Z",
+   "firstSeen": "2026-12-01T02:25:21.313Z",
    "score": 47,
    "tier": "fair",
    "reasons": [
@@ -4470,7 +4491,7 @@
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-c",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... The Duolingo English Test (DET) is a high-stakes assessment used by institutions around the world. Its integrity depends on proctors making accurate, consistent, and defensible decisions — even when sessions present ambiguous evidence or new forms of cheating. As the Proctor Quality and Learning Manager (L3) in Scaling Operations, you will own the end-to-end quality standard and learning system that keep our global proctor network aligned and effective as security threats, technology, and workflows evolve. You’ll define what “correct” looks like, run our calibration and adjudication program, and build ongoing training that measurably improves decision quality. You will partner with Psychometrics, Security, Operations, Product, and Engineering to ensure our human and AI-assisted workflows meet rigorous accuracy standards before and after deployment. This is an individual-contributor role within DET Proctoring Operations, with functional leadership over Training Specialists and adjudicators executing the program. 🧠 You will... Own the DET proctoring quality standard — maintain rubrics, decision rules, examples, and guidance that define accurate decisions across routine and difficult edge cases. Lead calibration and adjudication — operate recurring Proctor Certification Test cycles, resolve disputed decisions, identify patterns of disagreement, and ensure outcomes are consistent and auditable. Build and run an ongoing learning program — publish a forward-looking training calendar, deliver monthly interventions, and launch targeted training in response to quality signals, threats, or workflow changes. Measure effectiveness — use calibration results, audits, and performance trends to identify learning needs, evaluate training impact, and decide when to clarify standards, retrain, or update guidance. Guide specialist execution — set expectations for Training Specialists and adjudicators, assign deliverables, review outputs, and operate onboarding and certification that ramp new specialists quickly. Maintain durable sources of truth — keep calibration, adjudication, and training runbooks current so critical processes are documented and auditable. Evolve quality alongside proctoring — translate new threats and workflow changes into clear standards, training, and quality controls in partnership with Psychometrics, Security, Operations, Product, and Engineering. Represent the proctoring craft — bring frontline proctor evidence into product experiments and workflow decisions; assess whether launched changes preserve decision quality. Connect human and technology-assisted quality — establish benchmarks for AI-assisted workflows and validate automated capabilities against real sessions before deployment. ✅ You have... 5+ years in assessment development, scoring/rater quality, certification, quality assurance, or a field involving complex, consequential judgments; experience aligning reviewers to a shared standard through calibration programs. Adult-learning program experience spanning onboarding, certification, ongoing training, remediation, and effectiveness measurement (beyond one-off materials). Exceptional attention to detail and strong judgment in ambiguous cases; ability to produce clear, defensible decisions and guidance. Analytical fluency to interpret quality data, disagreement patterns, and performance trends and translate them into practical interventions. Clear written and verbal communication; ability to turn complex standards into precise, usable guidance and explain difficult calls. Cross-functional leadership without formal authority; experience directing contractors or partners toward clear accountability and outcomes. Demonstrated skill in quality standards and rubric design, building living systems with decision logs, change histories, and controls for auditability. Experience defining quality benchmarks and validation methods for human–technology workflows, including AI-assisted processes. Adaptability — comfort revising standards and programs as risks, products, and technology change. ⭐ Exceptional candidates will have... Experience in language assessment, test security, remote proctoring, trust and safety, or fraud prevention in high-integrity environments. Experience maintaining quality across large, distributed examiner/rater/reviewer/contractor populations. Familiarity with assessment concepts such as inter-rater agreement, reliability, standardization, and performance monitoring. Experience designing quality systems that span human judgment and technology-assisted workflows. Familiarity with learning-management systems, assessment platforms, quality-audit tools, or operational analytics. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: £90,630 &mdash; £122,617 GBP Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly "
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... The Duolingo English Test (DET) is a high-stakes assessment used by institutions around the world. Its integrity depends on proctors making accurate, consistent, and defensible decisions — even when sessions present ambiguous evidence or new forms of cheating. As the Proctor Quality and Learning Manager (L3) in Scaling Operations, you will own the end-to-end quality standard and learning system that keep our global proctor network aligned and effective as security threats, technology, and workflows evolve. You’ll define what “correct” looks like, run our calibration and adjudication program, and build ongoing training that measurably improves decision quality. You will partner with Psychometrics, Security, Operations, Product, and Engineering to ensure our human and AI-assisted workflows meet rigorous accuracy standards before and after deployment. This is an individual-contributor role within DET Proctoring Operations, with functional leadership over Training Specialists and adjudicators executing the program. 🧠 You will... Own the DET proctoring quality standard — maintain rubrics, decision rules, examples, and guidance that define accurate decisions across routine and difficult edge cases. Lead calibration and adjudication — operate recurring Proctor Certification Test cycles, resolve disputed decisions, identify patterns of disagreement, and ensure outcomes are consistent and auditable. Build and run an ongoing learning program — publish a forward-looking training calendar, deliver monthly interventions, and launch targeted training in response to quality signals, threats, or workflow changes. Measure effectiveness — use calibration results, audits, and performance trends to identify learning needs, evaluate training impact, and decide when to clarify standards, retrain, or update guidance. Guide specialist execution — set expectations for Training Specialists and adjudicators, assign deliverables, review outputs, and operate onboarding and certification that ramp new specialists quickly. Maintain durable sources of truth — keep calibration, adjudication, and training runbooks current so critical processes are documented and auditable. Evolve quality alongside proctoring — translate new threats and workflow changes into clear standards, training, and quality controls in partnership with Psychometrics, Security, Operations, Product, and Engineering. Represent the proctoring craft — bring frontline proctor evidence into product experiments and workflow decisions; assess whether launched changes preserve decision quality. Connect human and technology-assisted quality — establish benchmarks for AI-assisted workflows and validate automated capabilities against real sessions before deployment. ✅ You have... 5+ years in assessment development, scoring/rater quality, certification, quality assurance, or a field involving complex, consequential judgments; experience aligning reviewers to a shared standard through calibration programs. Adult-learning program experience spanning onboarding, certification, ongoing training, remediation, and effectiveness measurement (beyond one-off materials). Exceptional attention to detail and strong judgment in ambiguous cases; ability to produce clear, defensible decisions and guidance. Analytical fluency to interpret quality data, disagreement patterns, and performance trends and translate them into practical interventions. Clear written and verbal communication; ability to turn complex standards into precise, usable guidance and explain difficult calls. Cross-functional leadership without formal authority; experience directing contractors or partners toward clear accountability and outcomes. Demonstrated skill in quality standards and rubric design, building living systems with decision logs, change histories, and controls for auditability. Experience defining quality benchmarks and validation methods for human–technology workflows, including AI-assisted processes. Adaptability — comfort revising standards and programs as risks, products, and technology change. ⭐ Exceptional candidates will have... Experience in language assessment, test security, remote proctoring, trust and safety, or fraud prevention in high-integrity environments. Experience maintaining quality across large, distributed examiner/rater/reviewer/contractor populations. Familiarity with assessment concepts such as inter-rater agreement, reliability, standardization, and performance monitoring. Experience designing quality systems that span human judgment and technology-assisted workflows. Familiarity with learning-management systems, assessment platforms, quality-audit tools, or operational analytics. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $142,800 &mdash; $193,200 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly"
   },
   {
    "id": "apple-200684864",
@@ -4772,36 +4793,6 @@
    "visaEvidence": "",
    "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunit",
    "description": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. About the team The Global Executive Content and Experiences team creates experiences for executive audiences that build advocacy and trust, strengthen relationships, and generate revenue. We develop content and programs that help Stripe attract, grow, and retain our most strategic users. What you’ll do As an Executive Briefing Content Strategist on the Executive Briefing team, you’ll turn account research, business insights, and Stripe’s product capabilities into tailored content for executive briefings. Your work will help executive audiences understand how Stripe can support their business objectives and create new opportunities for growth. You’ll partner with Executive Briefing Managers and colleagues across Product Marketing, Product, Sales, Customer Success, and Stripe’s executive leadership to develop materials that educate and inspire existing and prospective users. Through compelling narratives and visual storytelling, you’ll help build trust in Stripe as a financial infrastructure partner. Responsibilities Curate account-specific research and insights, translating them into tailored presentation content across industries, business models, and geographies Partner with Stripe leaders and cross-functional teams to create and repurpose narratives and visual content that advance account relationships and build trust in Stripe Develop bespoke, executive-facing content aligned with Stripe’s brand that connects users’ business objectives with Stripe’s solutions across our global briefing centers Gather feedback from the Executive Briefings team to refine the content strategy and improve how briefings communicate Stripe’s value Regularly share findings about content effectiveness and audience response with key stakeholders Measure and improve program approaches, applying industry best practices to increase effectiveness and efficiency Identify opportunities to reuse content and scale successful initiatives across executive engagement programs Who you are We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements Bachelor’s degree in communications, marketing, journalism, business, or a related field, or at least 5 years of experience in customer-facing business-to-business sales or marketing roles in lieu of a degree 7–10 years of experience in account planning or account strategy Storytelling, presentation development, and copywriting skills, with the ability to synthesize multiple sources into thoughtful narratives tailored to specific products, solutions, industries, or audiences and translate business objectives into solution-oriented recommendations Experience working with complex technical products and collaborating with Sales, Product, and Marketing teams to produce user-centric content Problem-solving, critical-thinking, analytical, and written and verbal communication skills, with the ability to manage projects and stakeholders and deliver work within tight deadlines Preferred qualifications Experience in executive briefing or sales enablement roles Experience with visual storytelling across presentations, videos, blogs, or webpages Graphic design skills Experience managing a creative agency"
-  },
-  {
-   "id": "ab-cohere-58c1bb1d-2a19-42af-84e2-e6d276591ef6",
-   "title": "Content Strategist",
-   "company": "Cohere",
-   "location": "United States; Seattle; New York; California; Toronto",
-   "locationLabel": "Remote (United States; Seattle; New York; California; Toronto)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/cohere/58c1bb1d-2a19-42af-84e2-e6d276591ef6",
-   "source": "Ashby · cohere",
-   "sourceType": "employer",
-   "postedAt": "2026-11-12T18:55:06.676Z",
-   "firstSeen": "2026-11-26T07:16:42.050Z",
-   "score": 38,
-   "tier": "fair",
-   "reasons": [
-    "Content operations / strategy"
-   ],
-   "skills": [
-    "People management",
-    "Content strategy",
-    "Change management"
-   ],
-   "domains": [],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that",
-   "description": "WHO ARE WE?\n\nCohere is the leading security-first enterprise AI company.  We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems.\n\nWe’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that.\n\nWe obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a team of researchers, engineers, designers, and more, who are all passionate about their craft.\n\nWe are a global technology company headquartered in Toronto with key offices in London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul. Join us!\n\nRole summary:\nThe Content Strategist decides what the team makes and why. This role sets direction across all content streams by defining audiences, prioritizing based on business impact, and building the measurement framework that proves (or disproves) the work is paying off.\n\nCore responsibilities:\n\n - Define content strategy, pillars and priorities within each stream, tied to concrete business goals (pipeline generation, developer adoption, retention, brand awareness)\n\n - Build audience segmentation per stream. For example, a prospective customer, a developer evaluating the product, and an existing customer being featured in a case study all need different treatment\n\n - Own the measurement framework and reporting: SEO/traffic for blog and thought leadership, adoption/engagement for developer content, sales-assist and pipeline influence for customer stories, funnel metrics for product content\n\n - Translate strategy into concrete briefs the Managing Editor can schedule and the Content Editor/Staff Writer can execute against\n\n - Present content performance and ROI to the Head of Editorial Content and cross-functional stakeholders\n\n - Drive content calendar development and planning\n\n - Explore new content opportunities and channels\n\n - Present ROI and performance insights to leadership\n\n - Collaborate with Growth Marketing on messaging strategy\n\nQualifications\n\n - 5+ years of experience in content strategy, content marketing, or a closely related discipline\n\n - Experience with SEO, analytics tooling, and attribution modeling\n\n - Track record connecting content output to business outcomes, not just vanity metrics\n\n - B2B or technical industry experience is a strong plus given the developer content component\n\n\n\n\nFULL-TIME EMPLOYEES AT COHERE ENJOY THESE PERKS:\n\n - A weekly lunch stipend of $75/£75 or equivalent in your local currency for lunch.\n\n - Full health and dental benefits, including a separate budget for mental health.\n\n - RRSP matching, 401K, Pension Scheme.\n\n - 100% Parental Leave top-up for up to 6 months, for either parent.\n\n - Annual enrichment benefits:\n   \n   Arts & culture, fitness/wellness, quality time, and a workspace improvement credit.\n   \n   Education & learning stipend for conferences, courses, and coaching.\n\n - 6 weeks of paid vacation (30 working days!)\n\n - Budget for traveling to other offices if you are remote, plus an annual company offsite.\n\n\n\n\nHOW AND WHERE WE WORK:\n\n - Cohere is remote-friendly, but we also have offices in Toronto, London, New York City, San Francisco, Montreal, Paris, Berlin and Seoul with more opening soon.\n\n - For those in the office: a daily lunch program, plenty of snacks, and regular community and social events.\n\n - For those not near an office: a co-working benefit so you can work alongside others in your city.\n\n - Everyone receives a $500 home office stipend to set up your workspace properly.\n   \n   \n\nIf any of the above doesn’t line up exactly with your experience, we still encourage you to apply. \n\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, please submit an Accommodations Request Form https://docs.google.com/forms/d/12a6IrLdF3kI2nonKSr4tiFuz18rLQbaeYV-JM9L4o9Q/edit, and we will work together to meet your needs.\n\n\n\nWe may use AI-enabled tools to screen and assess applicants against the criteria for this position. This helps our recruiters identify potentially qualified candidates, but it doesn't limit the applications our recruiters may review or consider.\n\n\n\nBeware of Scams: Cohere will never ask for payment or third-party services (e.g., CV writing) as part of our hiring process. All legitimate roles are listed on the Cohere careers page and LinkedIn only, with all communications from Cohere employees coming from an @cohere.com or @cw.cohere email alias. If jobs are viewed on other sites then please verify these through our official careers https://cohere.com/careers page."
   },
   {
    "id": "li-4478768009",
