@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T20:57:20.951Z",
- "durationMs": 58150,
+ "generatedAt": "2026-12-05T07:59:01.782Z",
+ "durationMs": 139660,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,14 +20,14 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 117,
-  "rawMatches": 170,
+  "sourcesOk": 118,
+  "rawMatches": 172,
   "alertJobs": 47,
-  "kept": 79,
+  "kept": 81,
   "dropped": {
-   "score": 61,
+   "score": 60,
    "age": 15,
-   "dup": 15
+   "dup": 16
   }
  },
  "sources": [
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 21
+   "ms": 88
   },
   {
    "source": "Ashby · huggingface",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 19
+   "ms": 108
   },
   {
    "source": "Ashby · jasper",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 46
+   "ms": 83
   },
   {
    "source": "Ashby · pitch",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 22
+   "ms": 100
   },
   {
    "source": "Ashby · speechify",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 20
+   "ms": 103
   },
   {
    "source": "Ashby · synthflow",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 18
+   "ms": 89
   },
   {
    "source": "Ashby · together-ai",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 15
+   "ms": 113
   },
   {
    "source": "Ashby · typeface",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 87
   },
   {
    "source": "Greenhouse · ampere",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 45
+   "ms": 50
   },
   {
    "source": "Greenhouse · atlassian",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 36
   },
   {
    "source": "Greenhouse · booking",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 27
+   "ms": 38
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 27
+   "ms": 71
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 29
+   "ms": 39
   },
   {
    "source": "Greenhouse · deepmind",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 40
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 50
+   "ms": 38
   },
   {
    "source": "Greenhouse · grammarly",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 32
+   "ms": 42
   },
   {
    "source": "Greenhouse · groq",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 36
   },
   {
    "source": "Greenhouse · huggingface",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 30
+   "ms": 39
   },
   {
    "source": "Greenhouse · miro",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 41
   },
   {
    "source": "Greenhouse · mollie",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 27
+   "ms": 36
   },
   {
    "source": "Greenhouse · personio",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 38
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 52
+   "ms": 67
   },
   {
    "source": "Greenhouse · sambanova",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 70
+   "ms": 42
   },
   {
    "source": "Greenhouse · shopify",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 29
+   "ms": 42
   },
   {
    "source": "Greenhouse · sifive",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 34
+   "ms": 39
   },
   {
    "source": "Greenhouse · spotify",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 50
   },
   {
    "source": "Greenhouse · transferwise",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 36
+   "ms": 39
   },
   {
    "source": "Greenhouse · udemy",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 32
+   "ms": 40
   },
   {
    "source": "Lever · kraken",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 99
+   "ms": 93
   },
   {
    "source": "Lever · mistral",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 437
+   "ms": 68
   },
   {
    "source": "Lever · scaler",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 1281
+   "ms": 21
   },
   {
    "source": "Lever · simplilearn",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 83
+   "ms": 20
   },
   {
    "source": "Lever · unacademy",
@@ -293,7 +293,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 84
+   "ms": 94
   },
   {
    "source": "Lever · upgrad",
@@ -301,15 +301,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 177
+   "ms": 472
   },
   {
    "source": "Workday · Adobe",
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 18905
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "ms": 19291
   },
   {
    "source": "Workday · AMD",
@@ -349,7 +349,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19102
+   "ms": 18834
   },
   {
    "source": "Workday · Blackbaud",
@@ -372,8 +372,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 18921
   },
   {
    "source": "Workday · Citi",
@@ -420,8 +420,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "ms": 9320
   },
   {
    "source": "Workday · Keysight",
@@ -460,8 +460,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 19493
   },
   {
    "source": "Workday · Microchip",
@@ -492,8 +492,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 20047
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "ms": 8910
   },
   {
    "source": "Workday · NXP",
@@ -540,8 +540,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 18853
   },
   {
    "source": "Workday · Red Hat",
@@ -553,14 +553,6 @@
   },
   {
    "source": "Workday · Renesas",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
-  },
-  {
-   "source": "Workday · Salesforce",
    "ok": false,
    "scanned": 0,
    "found": 0,
@@ -628,8 +620,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+   "ms": 9167
   },
   {
    "source": "Workday · Zoom",
@@ -644,322 +636,322 @@
    "ok": true,
    "scanned": 40,
    "found": 12,
-   "ms": 65
+   "ms": 63
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
-   "scanned": 848,
+   "scanned": 847,
    "found": 9,
-   "ms": 1248
+   "ms": 1178
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 8,
-   "ms": 899
+   "ms": 737
   },
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 882,
+   "scanned": 884,
    "found": 7,
-   "ms": 368
+   "ms": 427
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 160,
    "found": 7,
-   "ms": 6170
+   "ms": 4857
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 278,
    "found": 5,
-   "ms": 3529
+   "ms": 3549
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 58,
    "found": 5,
-   "ms": 95
+   "ms": 112
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
    "scanned": 186,
    "found": 5,
-   "ms": 241
+   "ms": 273
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 361,
+   "scanned": 360,
    "found": 5,
-   "ms": 679
+   "ms": 750
   },
   {
    "source": "Lever · spotify",
    "ok": true,
    "scanned": 110,
    "found": 5,
-   "ms": 1174
+   "ms": 190
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
-   "scanned": 656,
+   "scanned": 668,
    "found": 4,
-   "ms": 1134
+   "ms": 1381
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
    "scanned": 392,
    "found": 4,
-   "ms": 660
+   "ms": 657
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 383
+   "ms": 474
+  },
+  {
+   "source": "Ashby · harvey",
+   "ok": true,
+   "scanned": 367,
+   "found": 3,
+   "ms": 164
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 47,
    "found": 3,
-   "ms": 32
+   "ms": 35
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
-   "scanned": 179,
+   "scanned": 182,
    "found": 3,
-   "ms": 177
+   "ms": 124
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 302,
    "found": 3,
-   "ms": 991
-  },
-  {
-   "source": "Ashby · harvey",
-   "ok": true,
-   "scanned": 366,
-   "found": 2,
-   "ms": 130
+   "ms": 396
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 127,
    "found": 2,
-   "ms": 158
+   "ms": 124
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
-   "scanned": 431,
+   "scanned": 432,
    "found": 2,
-   "ms": 769
+   "ms": 717
   },
   {
    "source": "Greenhouse · n26",
    "ok": true,
    "scanned": 27,
    "found": 2,
-   "ms": 70
+   "ms": 46
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 33,
    "found": 2,
-   "ms": 553
+   "ms": 797
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
    "scanned": 82,
    "found": 2,
-   "ms": 529
+   "ms": 671
+  },
+  {
+   "source": "Workday · Salesforce",
+   "ok": true,
+   "scanned": 42,
+   "found": 2,
+   "ms": 16776
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
-   "scanned": 114,
+   "scanned": 113,
    "found": 1,
-   "ms": 75
+   "ms": 147
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
-   "scanned": 91,
+   "scanned": 90,
    "found": 1,
-   "ms": 52
+   "ms": 77
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 54,
    "found": 1,
-   "ms": 65
+   "ms": 30
   },
   {
    "source": "Ashby · notion",
    "ok": true,
-   "scanned": 176,
+   "scanned": 177,
    "found": 1,
-   "ms": 129
+   "ms": 239
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 143,
    "found": 1,
-   "ms": 116
+   "ms": 108
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
    "scanned": 247,
    "found": 1,
-   "ms": 127
+   "ms": 126
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 190,
+   "scanned": 191,
    "found": 1,
-   "ms": 445
+   "ms": 395
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
-   "scanned": 156,
+   "scanned": 155,
    "found": 1,
-   "ms": 232
+   "ms": 207
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 318,
    "found": 1,
-   "ms": 357
+   "ms": 217
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
-   "scanned": 103,
+   "scanned": 102,
    "found": 1,
-   "ms": 100
+   "ms": 122
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 538,
+   "scanned": 539,
    "found": 1,
-   "ms": 1168
+   "ms": 1227
   },
   {
    "source": "Greenhouse · coursera",
    "ok": true,
-   "scanned": 32,
+   "scanned": 34,
    "found": 1,
-   "ms": 49
-  },
-  {
-   "source": "Greenhouse · figma",
-   "ok": true,
-   "scanned": 136,
-   "found": 1,
-   "ms": 332
+   "ms": 73
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
-   "scanned": 228,
+   "scanned": 231,
    "found": 1,
-   "ms": 611
+   "ms": 623
   },
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
    "scanned": 356,
    "found": 1,
-   "ms": 151
+   "ms": 218
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
    "scanned": 230,
    "found": 1,
-   "ms": 382
+   "ms": 408
   },
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
    "scanned": 85,
    "found": 1,
-   "ms": 84
+   "ms": 87
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
    "scanned": 750,
    "found": 1,
-   "ms": 874
+   "ms": 854
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 101,
+   "scanned": 102,
    "found": 1,
-   "ms": 244
+   "ms": 254
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 369,
+   "scanned": 368,
    "found": 1,
-   "ms": 388
+   "ms": 291
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 42,
    "found": 1,
-   "ms": 507
+   "ms": 146
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 17,
    "found": 1,
-   "ms": 195
+   "ms": 71
   },
   {
    "source": "Lever · zeta",
    "ok": true,
    "scanned": 37,
    "found": 1,
-   "ms": 548
+   "ms": 196
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 232,
+   "ms": 197,
    "samples": []
   },
   {
@@ -967,7 +959,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 343,
+   "ms": 227,
    "samples": []
   },
   {
@@ -975,7 +967,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 32,
+   "ms": 22,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -988,7 +980,7 @@
    "ok": true,
    "scanned": 127,
    "found": 0,
-   "ms": 69,
+   "ms": 86,
    "samples": [
     "Technical Recruiter - Japan",
     "General Application - Cognition",
@@ -1001,7 +993,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 36,
+   "ms": 15,
    "samples": []
   },
   {
@@ -1009,7 +1001,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 28,
+   "ms": 107,
    "samples": [
     "VP of Sales, AMER",
     "Machine Learning Engineering Manager ",
@@ -1022,7 +1014,7 @@
    "ok": true,
    "scanned": 95,
    "found": 0,
-   "ms": 57,
+   "ms": 68,
    "samples": [
     "Full-Stack Engineer (Backend Leaning)",
     "Forward Deployed Engineer - Software Engineer - USA",
@@ -1035,7 +1027,7 @@
    "ok": true,
    "scanned": 103,
    "found": 0,
-   "ms": 111,
+   "ms": 128,
    "samples": [
     "Web Lead",
     "Enterprise Account Executive (San Francisco Bay Area)",
@@ -1054,9 +1046,9 @@
   {
    "source": "Ashby · linear",
    "ok": true,
-   "scanned": 31,
+   "scanned": 30,
    "found": 0,
-   "ms": 24,
+   "ms": 69,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1069,7 +1061,7 @@
    "ok": true,
    "scanned": 87,
    "found": 0,
-   "ms": 90,
+   "ms": 107,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1082,7 +1074,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 24,
+   "ms": 44,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1092,7 +1084,7 @@
    "ok": true,
    "scanned": 42,
    "found": 0,
-   "ms": 53,
+   "ms": 87,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Partner Sales Manager - Technology",
@@ -1105,7 +1097,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 18,
+   "ms": 21,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1118,20 +1110,20 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 25,
+   "ms": 37,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
-    "Talent Partner",
+    "Talent Partner - U.S.",
     "AI Research Engineer"
    ]
   },
   {
    "source": "Ashby · ramp",
    "ok": true,
-   "scanned": 178,
+   "scanned": 185,
    "found": 0,
-   "ms": 141,
+   "ms": 201,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1144,7 +1136,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 43,
+   "ms": 34,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Engineering Manager, Mobile",
@@ -1157,7 +1149,7 @@
    "ok": true,
    "scanned": 39,
    "found": 0,
-   "ms": 84,
+   "ms": 75,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1170,7 +1162,7 @@
    "ok": true,
    "scanned": 203,
    "found": 0,
-   "ms": 121,
+   "ms": 95,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1183,7 +1175,7 @@
    "ok": true,
    "scanned": 33,
    "found": 0,
-   "ms": 53,
+   "ms": 149,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1196,7 +1188,7 @@
    "ok": true,
    "scanned": 83,
    "found": 0,
-   "ms": 51,
+   "ms": 100,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1209,7 +1201,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 27,
+   "ms": 111,
    "samples": [
     "Staff SecOps Security Engineer ",
     "Enterprise Account Executive",
@@ -1222,7 +1214,7 @@
    "ok": true,
    "scanned": 96,
    "found": 0,
-   "ms": 65,
+   "ms": 109,
    "samples": [
     "Technical Executive Communications, Senior Manager",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1235,7 +1227,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 17,
+   "ms": 98,
    "samples": []
   },
   {
@@ -1243,7 +1235,7 @@
    "ok": true,
    "scanned": 3,
    "found": 0,
-   "ms": 28,
+   "ms": 42,
    "samples": [
     "Global Account Manager",
     "Lead Solutions Engineer",
@@ -1255,7 +1247,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 39,
+   "ms": 76,
    "samples": [
     "Account Executive, Corporate ",
     "Business Development Representative",
@@ -1268,7 +1260,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 43,
+   "ms": 64,
    "samples": [
     "Associate, Phone Support - DACH ",
     "CRM Campaign Manager",
@@ -1281,7 +1273,7 @@
    "ok": true,
    "scanned": 262,
    "found": 0,
-   "ms": 202,
+   "ms": 157,
    "samples": [
     "Account Executive, Small Business",
     "Account Executive, Small Business",
@@ -1294,7 +1286,7 @@
    "ok": true,
    "scanned": 234,
    "found": 0,
-   "ms": 351,
+   "ms": 201,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1305,9 +1297,9 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 260,
+   "scanned": 259,
    "found": 0,
-   "ms": 407,
+   "ms": 435,
    "samples": [
     "Acceleration Programs Intern",
     "Accounting Intern",
@@ -1320,7 +1312,7 @@
    "ok": true,
    "scanned": 48,
    "found": 0,
-   "ms": 108,
+   "ms": 98,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1333,7 +1325,7 @@
    "ok": true,
    "scanned": 17,
    "found": 0,
-   "ms": 32,
+   "ms": 129,
    "samples": [
     "Analytics Engineer",
     "Business Development Representative",
@@ -1344,9 +1336,9 @@
   {
    "source": "Greenhouse · dropbox",
    "ok": true,
-   "scanned": 76,
+   "scanned": 78,
    "found": 0,
-   "ms": 216,
+   "ms": 248,
    "samples": [
     "APJ Communications Lead",
     "Application Security Engineer",
@@ -1359,7 +1351,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 39,
+   "ms": 70,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1370,9 +1362,9 @@
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 366,
+   "scanned": 364,
    "found": 0,
-   "ms": 960,
+   "ms": 939,
    "samples": [
     "Account Executive Public Sector",
     "AI Tool Admin",
@@ -1381,11 +1373,24 @@
    ]
   },
   {
+   "source": "Greenhouse · figma",
+   "ok": true,
+   "scanned": 132,
+   "found": 0,
+   "ms": 291,
+   "samples": [
+    "Account Executive, Enterprise",
+    "Account Executive, Enterprise (Bengaluru, India)",
+    "Account Executive, Enterprise (Berlin, Germany)",
+    "Account Executive, Enterprise (London, United Kingdom)"
+   ]
+  },
+  {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
    "scanned": 137,
    "found": 0,
-   "ms": 145,
+   "ms": 179,
    "samples": [
     "Analyst Relations Manager | United States | Remote",
     "Commercial Account Executive, Growth | Remote | Germany",
@@ -1396,27 +1401,27 @@
   {
    "source": "Greenhouse · gusto",
    "ok": true,
-   "scanned": 83,
+   "scanned": 84,
    "found": 0,
-   "ms": 100,
+   "ms": 137,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
     "Compensation Partner",
-    "Corporate Paralegal"
+    "Content Strategy Leader"
    ]
   },
   {
    "source": "Greenhouse · lightmatter",
    "ok": true,
-   "scanned": 81,
+   "scanned": 83,
    "found": 0,
-   "ms": 73,
+   "ms": 65,
    "samples": [
+    "Administrative Assistant ",
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
-    "Analog Engineering Intern - Summer 2027",
-    "Analog IC Design Engineer, High-Speed"
+    "Analog Engineering Intern - Summer 2027"
    ]
   },
   {
@@ -1424,7 +1429,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 52,
+   "ms": 59,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Experience Intern - Part-Time ",
@@ -1435,14 +1440,14 @@
   {
    "source": "Greenhouse · mixpanel",
    "ok": true,
-   "scanned": 39,
+   "scanned": 36,
    "found": 0,
-   "ms": 72,
+   "ms": 74,
    "samples": [
     "Business Development Associate",
     "Customer Value Architect",
     "Deal Desk Analyst (Eastern Time Zone Preferred)",
-    "Digital Adoption & Lifecycle Manager (Customer Success)"
+    "Director of Product Management"
    ]
   },
   {
@@ -1450,7 +1455,7 @@
    "ok": true,
    "scanned": 66,
    "found": 0,
-   "ms": 76,
+   "ms": 89,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1461,9 +1466,9 @@
   {
    "source": "Greenhouse · netskope",
    "ok": true,
-   "scanned": 131,
+   "scanned": 130,
    "found": 0,
-   "ms": 145,
+   "ms": 107,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1476,7 +1481,7 @@
    "ok": true,
    "scanned": 42,
    "found": 0,
-   "ms": 113,
+   "ms": 151,
    "samples": [
     "Account Executive - Commercial Sales",
     "Account Executive - Enterprise Sales",
@@ -1489,7 +1494,7 @@
    "ok": true,
    "scanned": 51,
    "found": 0,
-   "ms": 216,
+   "ms": 178,
    "samples": [
     "Account Manager - Boston",
     "Account Manager (US)",
@@ -1502,7 +1507,7 @@
    "ok": true,
    "scanned": 438,
    "found": 0,
-   "ms": 386,
+   "ms": 297,
    "samples": [
     "パートナーセールスマネージャー",
     "Account Executive, AI/HPC, Neo / Sovereign Cloud (EMEA)",
@@ -1515,20 +1520,20 @@
    "ok": true,
    "scanned": 298,
    "found": 0,
-   "ms": 347,
+   "ms": 207,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
     "Account Development Representative - DACH",
-    "Account Development Representative - France"
+    "Account Development Representative II"
    ]
   },
   {
    "source": "Greenhouse · scaleai",
    "ok": true,
-   "scanned": 161,
+   "scanned": 160,
    "found": 0,
-   "ms": 126,
+   "ms": 98,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1541,7 +1546,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 118,
+   "ms": 101,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1554,7 +1559,7 @@
    "ok": true,
    "scanned": 28,
    "found": 0,
-   "ms": 55,
+   "ms": 77,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1565,9 +1570,9 @@
   {
    "source": "Greenhouse · tenstorrent",
    "ok": true,
-   "scanned": 138,
+   "scanned": 140,
    "found": 0,
-   "ms": 108,
+   "ms": 81,
    "samples": [
     "Accounting Manager ",
     "AI Accelerator Architect",
@@ -1578,9 +1583,9 @@
   {
    "source": "Greenhouse · toast",
    "ok": true,
-   "scanned": 296,
+   "scanned": 293,
    "found": 0,
-   "ms": 243,
+   "ms": 224,
    "samples": [
     "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
     "Android Software Engineer",
@@ -1591,9 +1596,9 @@
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
-   "scanned": 95,
+   "scanned": 96,
    "found": 0,
-   "ms": 113,
+   "ms": 125,
    "samples": [
     "Accounts Receivable Specialist",
     "Applied Data Scientist Expert ",
@@ -1606,7 +1611,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 51,
+   "ms": 50,
    "samples": [
     "Developer Advocate",
     "Director, HR",
@@ -1619,7 +1624,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 333,
+   "ms": 28,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1632,7 +1637,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 374,
+   "ms": 123,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1645,7 +1650,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 364,
+   "ms": 79,
    "samples": []
   },
   {
@@ -1653,7 +1658,7 @@
    "ok": true,
    "scanned": 60,
    "found": 0,
-   "ms": 546,
+   "ms": 162,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1664,9 +1669,9 @@
   {
    "source": "Lever · paytm",
    "ok": true,
-   "scanned": 182,
+   "scanned": 184,
    "found": 0,
-   "ms": 871,
+   "ms": 188,
    "samples": [
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Bangalore",
@@ -1679,7 +1684,7 @@
    "ok": true,
    "scanned": 45,
    "found": 0,
-   "ms": 1652,
+   "ms": 4151,
    "samples": [
     "Software Engineer II - AI/ML Infrastructure CoreAI",
     "Data Analyst II",
@@ -1692,12 +1697,12 @@
    "ok": true,
    "scanned": 201,
    "found": 0,
-   "ms": 647,
+   "ms": 839,
    "samples": [
     "[SO] Translation & Requirement Management Support Associate (Japanese + English required)",
-    "Manufacturing Engineering/Operations Co-op - Spring 2027",
-    "SR FUNCTIONAL CONSULTANT – HCM – TIME MANAGEMENT - 36510 / 36775",
-    "SENIOR TECHNICAL CONSULTANT - HCM (TIME) - 36515"
+    "Calibration Engineer - Diagnosis & OBD",
+    "Manufacturing Process Engineer (VS9)",
+    "Manufacturing Engineering/Operations Co-op - Spring 2027"
    ]
   },
   {
@@ -1705,7 +1710,7 @@
    "ok": true,
    "scanned": 22,
    "found": 0,
-   "ms": 752,
+   "ms": 874,
    "samples": [
     "Executive Operations, COO",
     "Staff Software Engineer - Export",
@@ -1718,20 +1723,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 501,
+   "ms": 661,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Experian",
    "ok": true,
-   "scanned": 82,
+   "scanned": 83,
    "found": 0,
-   "ms": 532,
+   "ms": 802,
    "samples": [
+    "Decisioning Manager, Strategic Sales",
     "Product Lead -Collections",
     "Senior Product Consultant",
-    "Operations Engineer - SailPoint Identity Security Cloud (ISC)",
-    "Product Knowledge Specialist"
+    "Operations Engineer - SailPoint Identity Security Cloud (ISC)"
    ]
   },
   {
@@ -1739,7 +1744,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 508,
+   "ms": 613,
    "samples": []
   },
   {
@@ -1747,7 +1752,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 531,
+   "ms": 650,
    "samples": []
   },
   {
@@ -1755,7 +1760,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 466,
+   "ms": 619,
    "samples": []
   },
   {
@@ -1763,7 +1768,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 518,
+   "ms": 747,
    "samples": []
   },
   {
@@ -1771,7 +1776,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 450,
+   "ms": 653,
    "samples": []
   },
   {
@@ -1779,20 +1784,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 438,
+   "ms": 591,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Ubisoft2",
    "ok": true,
-   "scanned": 128,
+   "scanned": 129,
    "found": 0,
-   "ms": 505,
+   "ms": 723,
    "samples": [
+    "Coordonnateur·trice administratif·ve",
     "Data Steward Financial Planning (H/F/NB)",
     "Principal Technical Artist - Characters (Unreal)",
-    "Artiste technique Principal·e - Personnages (Unreal)",
-    "Consolideur.se (H/F/NB) - Poste basé à Carentoir (Bretagne)"
+    "Artiste technique Principal·e - Personnages (Unreal)"
    ]
   },
   {
@@ -1800,7 +1805,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 519,
+   "ms": 759,
    "samples": []
   },
   {
@@ -1808,7 +1813,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 491,
+   "ms": 679,
    "samples": []
   }
  ],
@@ -1903,7 +1908,7 @@
   },
   {
    "name": "Salesforce",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -4018,18 +4023,18 @@
    "description": ""
   },
   {
-   "id": "gh-fivetran-8214601003",
+   "id": "gh-fivetran-8214589003",
    "title": "Manager, Technical Enablement",
    "company": "Fivetran",
-   "location": "Remote, Colorado, United States, AMER; USA - New York (dbt)",
-   "locationLabel": "Remote (Colorado  United States  AMER; USA   New York  dbt)",
+   "location": "Remote, New York, United States, AMER; USA - New York (dbt)",
+   "locationLabel": "Remote (New York  United States  AMER; USA   New York  dbt)",
    "fit": "remote-restricted",
    "remote": true,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214589003",
    "source": "Greenhouse · fivetran",
    "sourceType": "employer",
-   "postedAt": "2026-11-23T23:14:03.000Z",
-   "firstSeen": "2026-12-04T20:57:20.951Z",
+   "postedAt": "2026-11-23T23:07:12.000Z",
+   "firstSeen": "2026-12-05T07:59:01.782Z",
    "score": 58,
    "tier": "good",
    "reasons": [
@@ -4195,18 +4200,18 @@
    "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... At Duolingo, we teach millions of people around the world to use a new language in real life. Come shape how they learn. As Director of Learning Design, you’ll co-lead a product area within Duolingo’s Language Learning Pillar alongside its Product Management and Engineering leads. You’ll bring the learning perspective to decisions about what we build, how we teach, and how we know it’s working. This role is based in our New York or Pittsburgh office. 🧠 You will... Lead learning strategy. Define what learners should be able to do and use learning science, language pedagogy, learner insights, and product data to translate those goals into priorities for the shared product roadmap. Build and test better ways to teach. Partner with Product, Design, Engineering, and Data to connect instruction, practice, assessment, and progression into a coherent learning experience. Define what success looks like, test ideas, and use the results to improve what we build. Make thoughtful use of AI. Guide teams in using AI to generate learning content and make learning more effective and personalized. Set quality standards and ensure AI outputs meet them. Develop learning design talent. Coach learning design managers and individual contributors to strengthen their craft, sharpen their product judgment, and turn pedagogical expertise into experiences learners enjoy. ✅ You have... Depth in language learning design: Experience designing consumer language learning products with proven impact at scale. Product sense and creative judgment. A feel for what makes a learning experience simple and motivating, and experience turning learning goals into roadmaps and leading cross-functional initiatives from concept through launch and iteration. People leadership: Experience leading multi‑disciplinary teams; experience managing managers and setting high bars for craft and delivery. Operational rigor: Proficiency in large-scale content operations, QA processes, and tooling to maintain quality across multiple languages; ideally, experience with human‑in‑the‑loop AI workflows. Outstanding communication: Clear, kind, and persuasive across audiences, including executive and cross‑functional. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences such as adaptive instruction, personalized practice, or conversational learning. Deep familiarity with Duolingo and thoughtful ideas for making it more effective and engaging. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $196,000 &mdash; $294,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
   },
   {
-   "id": "gh-intercom-8155306",
+   "id": "gh-intercom-8337122",
    "title": "Senior Customer Education Manager, Live Programs",
    "company": "Fin",
-   "location": "London, England; London, Greater London, England, United Kingdom",
-   "locationLabel": "London, England; London, Greater London, England, United Kingdom",
+   "location": "Dublin, Ireland; London, Greater London, England, United Kingdom",
+   "locationLabel": "Dublin, Ireland; London, Greater London, England, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
    "source": "Greenhouse · intercom",
    "sourceType": "employer",
-   "postedAt": "2026-10-30T16:51:30.000Z",
-   "firstSeen": "2026-12-04T20:57:20.951Z",
+   "postedAt": "2026-10-30T16:51:32.000Z",
+   "firstSeen": "2026-12-05T07:59:01.782Z",
    "score": 55,
    "tier": "fair",
    "reasons": [
@@ -4261,6 +4266,38 @@
    "visaEvidence": "",
    "snippet": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an",
    "description": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. Okta is seeking a strategic, outcomes-driven leader to serve as Director, Content Strategy & Messaging . In this role, you will architect a net-new, market-defining thought leadership engine designed to establish Okta as the undisputed authority in identity security while directly fueling our enterprise demand generation and seller go-to-market motions. Reporting within Product Marketing, you will bridge the gap between high-level market perspectives and pipeline-generating commercial execution. You will establish the intellectual property, proprietary research, and distinct viewpoints that shape market perception, partnering directly with PR and Communications to amplify those messages and orchestrating activation across Demand Generation, Brand, and Sales to convert market attention into demand. Additionally, you will guide a talented team responsible for translating Okta’s overarching corporate narrative into high-impact customer-facing assets—including executive pitch decks, global event content, and field conversation tools. What You’ll Do 1. Build & Scale a Demand-Driving Thought Leadership Engine Define and lead the overarching thought leadership strategy across Okta’s core narrative pillars, systematically staking our claim on critical conversations across identity security and AI. Direct proprietary, research-backed editorial agendas, flagship industry reports, benchmark studies, and provocative points of view (POVs) that challenge conventional industry paradigms and earn distinct market ownership. Partner closely with Corporate Communications, PR, and Brand to turn macro thought leadership moments into multi-touch integrated demand campaigns, executive roundtables, and pipeline-generating initiatives. Partner with Solution and Product Marketing teams to distill industry research and narrative viewpoints into practical meeting-starters and deal-acceleration tools for enterprise sellers. 2. Activate the Corporate Narrative Across Channels, Events & Regions Lead the team in translating the broader corporate narrative into scalable enterprise pitch decks, keynote presentations, narrative playbooks, and messaging guides that serve as the standard across Marketing and Sales. Bring narrative to life across high-profile global touchpoints—including tier-1 events (Oktane, executive summits, third-party conferences), digital and web experiences, and integrated marketing campaigns. Act as a critical bridge between Executive Leadership, Analyst Relations, and Product teams to ensure outward-facing messaging remains consistent across C-suite keynotes, analyst briefings, and customer conversations. Partner with regional marketing and sales leadership across the Americas, EMEA, and APJ to ensure narratives and thought leadership programs are effectively localized and adapted for regional market dynamics. 3. Lead, Coach, and Develop a High-Performing Team Lead and inspire a growing team of product and content marketers and foster a high-trust and agile team culture Serve as an active player-coach: invest in developing your team's narrative craft, critical thinking, strategic writing, and executive presence. What You Bring to the Role Required Qualifications & Experience Thought Leadership Strategy & Execution: 8–10+ years of progressive B2B enterprise marketing experience, with a proven track record of building and scaling research-driven thought leadership engines that demonstrably shaped market category perception and drove pipeline. Narrative Activation & Team Leadership: Proven experience leading teams in translating corporate narratives and complex technology concepts into compelling enterprise pitch decks, event keynotes, and sales enablement assets. Cross-Functional Orchestration: Exceptional ability to align and mobilize cross-functional partners—particularly PR/Comms, Demand Generation, Brand, Product Marketing, Analyst Relations, and Enterprise Sales. Commercial & Field Acumen: Strong understanding of the enterprise sales cycle, with experience turning macro perspectives into practical sales conversation tools that accelerate deals. People Management: Minimum 3–5 years of direct people leadership experience with a demonstrated dedication to coaching, mentoring, and team development. Preferred Qualifications Domain Knowledge: Familiarity with Identity and Access Management (IAM/CIAM), Cybersecurity, Zero Trust architecture, or the security implications of Enterprise AI. Portfolio of Impact: Experience spearheading flagship industry research reports, executive thought leadership platforms, or high-impact keynote and narrative programs. #LI - Hybrid REQ5173 Below is the annual base salary range for candidates located in San Francisco Bay Area. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit: https://rewards.okta.com/us . The annual base salary range for this position for candidates located in the San Francisco Bay area is between: $246,000 &mdash; $338,000 USD Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York an"
+  },
+  {
+   "id": "wd-salesforce-JR352053",
+   "title": "Technical Writer, Critical Incident Communications",
+   "company": "Salesforce",
+   "location": "India - Hyderabad",
+   "locationLabel": "Hyderabad",
+   "fit": "india",
+   "remote": false,
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Technical-Writer--Critical-Incident-Communications_JR352053",
+   "source": "Workday · Salesforce",
+   "sourceType": "employer",
+   "postedAt": "2026-11-23T00:00:00.000Z",
+   "firstSeen": "2026-12-05T07:59:01.782Z",
+   "score": 54,
+   "tier": "fair",
+   "reasons": [
+    "Technical writing"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "People management",
+    "Change management"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Program & Project Management Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of ",
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Program & Project Management Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce. The Experience The Salesforce Critical Incident Center Communications Team seeks a Technical Writer with excellent communication and analytical skills to facilitate completion and delivery of customer facing documentation related to unplanned technical incidents. The role is primarily focused on taking initial drafts of information provided by the Technology and Products division related to incidents and verifying sufficient information is available, then polishing the content and publishing the resulting documentation for customer consumption. Additionally, follow-up efforts are required to ensure preventative actions listed in the documentation are completed and updated to final versions of the content. This role is for communicators with a solid understanding of the Salesforce technology and products, a passion for customer advocacy, outstanding communication skills, a high level of organization to enable multiple projects under way simultaneously and a focus on Salesforce's key values of trust and transparency. What You'll Actually Be Doing Review initial draft of RCA documentation provided by Technology and Products and review the content for thoroughness and ease of understanding. Understand complex technical issues and concepts related to critical incidents and translate them into \"business-speak\" for customer consumption. Assess contents of RCA to determine if questions are left unanswered, details are unclear, or if the document is likely to address the customer's needs. Liaise with Technology and Product experts to clear up questions or doubts resulting from the initial draft in order to ensure customer satisfaction with final results. Polish the contents in order to create a single \"voice\" of Salesforce, resulting in RCAs having the same overall flow and style so they read as though written by the same person/team. Maintain a portfolio of RCAs for cataloging in order to create a searchable library of content that internal teams can use to find incident related information when needed. Track actions called out in RCAs and communicate with Technology and Product teams to verify actions are being completed in a timeframe outlined in the RCA. Update previously-published RCAs to show progress against noted actions. You're Our Person If... 4-8 years of experience in areas of incident management or technical writing Outstanding writing, editing, and verbal communications skills Understanding and experience in cloud infrastructure and platforms, such as AWS and GCP Ability to learn and deeply understand technical information and concepts, especially as it relates to database architecture, security, networks, and customer relationship management principles Comfortable working in a fast-paced environment, in sometimes high-pressure, or stressful situations, while successfully balancing multiple priorities Ability to synthesize technical and non-technical details from different teams and determine which information is most relevant for different audiences Excruciating attention to detail, a commitment to quality, and dogged perseverance to meet deadlines Ability to work in a self-paced environment, strictly adhering to deadlines Bachelor's degree in Communications, Marketing, or other related area Even Better If... Experience with Salesforce platforms. Trailhead Ranger status and Salesforce certifications are a plus Experience crafting customer-facing communications Project/program and change management skills Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best , and our AI agents accelerate your impact so you can do your best . Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. Accommodations If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this Accommodations Request Form . Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our Candidate Privacy Statement for more information about how we use your personal data and your rights, including with regard to use of AI tools and opt out options. Posting Statement Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that’s inclusive, and free from discrimination. Know your rights: workplace discrimination is illegal. Any employee or potential employee will be assessed on the basis of merit, competence and qualifications – without regard to race, religion, color, national origin, sex, sexual orient"
   },
   {
    "id": "ab-openai-8ad567c5-70ca-46bf-85ae-eb5bbc8a2a39",
@@ -4430,6 +4467,39 @@
    "visaEvidence": "",
    "snippet": "About the team\n\nCustomer Education helps enterprises develop the capabilities their workforce needs to use AI effectively, build and deploy AI solutions, and get more value from OpenAI’s products.\n\nAbout the role\n\nWe’re looking for a hands-on technical educator who enjoys building with AI and helping others learn to do the same. You’ll create practical education for enterprise developers building with OpenAI’s APIs a",
    "description": "About the team\n\nCustomer Education helps enterprises develop the capabilities their workforce needs to use AI effectively, build and deploy AI solutions, and get more value from OpenAI’s products.\n\nAbout the role\n\nWe’re looking for a hands-on technical educator who enjoys building with AI and helping others learn to do the same. You’ll create practical education for enterprise developers building with OpenAI’s APIs and working with Codex.\n\nYou’ll turn real customer use cases into clear lessons, working examples and hands-on labs, building on our established portfolio of bootcamps, webinars and technical content. The goal is to help builders develop skills they can apply to their own applications and development workflows.\n\nThis role combines technical development, learning design and live teaching. You’ll build and test what you teach, work directly with learners and create resources that can be reused across in-person, live virtual and self-paced learning.\n\nWorking closely with the Builder Education team, you’ll independently own defined content, lab and delivery workstreams. You’ll partner with technical experts and customer-facing teams to keep learning accurate, useful and current as products evolve.\n\nIn this role, you will:\n\n - Build practical technical education. Turn customer needs into clear learning objectives, lessons, demonstrations and exercises. Sequence concepts, practice, feedback and assessments so learners can build and apply new skills.\n\n - Create hands-on labs and learning environments. Build working examples and reliable, secure lab infrastructure. Use automation and platform integrations to make setup, access and delivery repeatable as programs grow.\n\n - Teach directly and improve through practice. Deliver in-person bootcamps and live virtual sessions, explain technical concepts clearly and help learners troubleshoot. Use their questions and feedback to improve the experience.\n\n - Own content from concept through launch. Work with technical experts to develop, test and publish content, code examples and labs. Maintain technical accuracy and update materials as products and customer needs change.\n\n - Make learning reusable. Adapt content across bootcamps, webinars and self-paced courses, and create resources that customers, internal teams and partners can use independently.\n\n - Run defined program workstreams. Manage scope, timelines and dependencies, coordinate contributors and support program operations. Build repeatable processes that keep content, environments and delivery ready for learners.\n\n - Use evidence to improve learning. Assess whether builders can apply what they learn, and work with program and analytics partners to understand how programs support product adoption and continued use.\n\nYou might thrive in this role if you:\n\n - Have hands-on technical experience in software development, cloud infrastructure or AI workflows, and have built applications, integrated APIs, used Git or other version control and worked with coding agents. You can share examples of applications, API integrations or AI workflows you personally delivered.\n\n - Can turn complex technical topics into clear learning experiences, with purposeful practice and ways to assess whether learners can apply new skills.\n\n - Have built and maintained hands-on labs or technical learning environments for external customer or developer audiences, with attention to reliability, security and ease of use.\n\n - Are an engaging teacher and clear writer who can explain technical decisions, respond to learner questions and troubleshoot live.\n\n - Stay curious about AI, explore new capabilities firsthand and test the code and workflows you teach. You use learner feedback to improve your work.\n\n - Have independently owned a technical learning program from an ambiguous brief through launch and iteration, making practical scope decisions and contributing across content, teaching and program operations.\n\n - Have experience beyond education-only settings, working with product, engineering or customer teams. Experience in a fast-paced tech environment is preferred.\n\nNice to have:\n\n - Experience with infrastructure automation tools such as Terraform and integrations that support technical labs.\n\n - Experience with learning platforms, LMS/SCORM, certification or assessment design, or learning analytics.\n\n - Relevant technical certifications or experience delivering technical training across live and self-paced formats.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. \n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potent"
+  },
+  {
+   "id": "ab-harvey-963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
+   "title": "GTM Product Enablement Manager",
+   "company": "Harvey",
+   "location": "San Francisco",
+   "locationLabel": "Remote (San Francisco)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/harvey/963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
+   "source": "Ashby · harvey",
+   "sourceType": "employer",
+   "postedAt": "2026-12-04T22:55:26.633Z",
+   "firstSeen": "2026-12-05T07:59:01.782Z",
+   "score": 52,
+   "tier": "fair",
+   "reasons": [
+    "Enablement"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "Learning & training"
+   ],
+   "domains": [
+    "ai",
+    "learning"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scali",
+   "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nHarvey ships faster than most GTM teams can absorb, and the product surface is widening. The GTM Product Enablement Manager owns how those products reach the people who sell, implement and support them, turning each release into something an AE can position, an LE can demo, a CSM can drive adoption of and an SA can answer technical questions about. You sit on the GTM Enablement team alongside a second Product Enablement Manager. You are based in San Francisco with Product, Product Marketing and Product Operations, and you stay on a launch after day one so the field does not relearn it from scratch.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own enablement for new product lines from early access through GA and beyond, delivered to LEs, SAs, CSMs and AEs at the depth each needs\n\n - Run pre-launch readiness checks against the launch tiers set with Product Operations, so you know before a release ships whether the field can sell and support it\n\n - Build the product training GTM use to drive adoption after the sale, and run the biweekly product sessions for your audiences inside the value methodology the field is trained on\n\n - Keep systems and product onboarding current for your products, and track adoption of the features you enable\n\n\n\n\nWHAT YOU HAVE\n\n - 4 to 7 years in product enablement, technical enablement, product marketing or solutions engineering at a B2B software company whose product changed at least monthly\n\n - Experience running product enablement specifically: readiness for a stream of releases, not a single launch\n\n - You learn technical products quickly and technical concepts to a lawyer and sales concepts to an engineer in the same week\n\n - You write well and fast, and you measure whether training changed behavior\n\n - You use AI tools (Claude, agents) as a core part of how you work\n\n - Bonus: Command of the Message or another value methodology certification; launched a new vertical or SKU; enabled technical buyers and post-sale teams; enabled a global audience; legal or legal tech background\n\n\n\n\nCOMPENSATION\n\n$180,000 - $190,000 USD\n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-TM1\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
   },
   {
    "id": "gh-duolingo-8929982002",
@@ -4621,6 +4691,40 @@
    "visaEvidence": "",
    "snippet": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-c",
    "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... The Duolingo English Test (DET) is a high-stakes assessment used by institutions around the world. Its integrity depends on proctors making accurate, consistent, and defensible decisions — even when sessions present ambiguous evidence or new forms of cheating. As the Proctor Quality and Learning Manager (L3) in Scaling Operations, you will own the end-to-end quality standard and learning system that keep our global proctor network aligned and effective as security threats, technology, and workflows evolve. You’ll define what “correct” looks like, run our calibration and adjudication program, and build ongoing training that measurably improves decision quality. You will partner with Psychometrics, Security, Operations, Product, and Engineering to ensure our human and AI-assisted workflows meet rigorous accuracy standards before and after deployment. This is an individual-contributor role within DET Proctoring Operations, with functional leadership over Training Specialists and adjudicators executing the program. 🧠 You will... Own the DET proctoring quality standard — maintain rubrics, decision rules, examples, and guidance that define accurate decisions across routine and difficult edge cases. Lead calibration and adjudication — operate recurring Proctor Certification Test cycles, resolve disputed decisions, identify patterns of disagreement, and ensure outcomes are consistent and auditable. Build and run an ongoing learning program — publish a forward-looking training calendar, deliver monthly interventions, and launch targeted training in response to quality signals, threats, or workflow changes. Measure effectiveness — use calibration results, audits, and performance trends to identify learning needs, evaluate training impact, and decide when to clarify standards, retrain, or update guidance. Guide specialist execution — set expectations for Training Specialists and adjudicators, assign deliverables, review outputs, and operate onboarding and certification that ramp new specialists quickly. Maintain durable sources of truth — keep calibration, adjudication, and training runbooks current so critical processes are documented and auditable. Evolve quality alongside proctoring — translate new threats and workflow changes into clear standards, training, and quality controls in partnership with Psychometrics, Security, Operations, Product, and Engineering. Represent the proctoring craft — bring frontline proctor evidence into product experiments and workflow decisions; assess whether launched changes preserve decision quality. Connect human and technology-assisted quality — establish benchmarks for AI-assisted workflows and validate automated capabilities against real sessions before deployment. ✅ You have... 5+ years in assessment development, scoring/rater quality, certification, quality assurance, or a field involving complex, consequential judgments; experience aligning reviewers to a shared standard through calibration programs. Adult-learning program experience spanning onboarding, certification, ongoing training, remediation, and effectiveness measurement (beyond one-off materials). Exceptional attention to detail and strong judgment in ambiguous cases; ability to produce clear, defensible decisions and guidance. Analytical fluency to interpret quality data, disagreement patterns, and performance trends and translate them into practical interventions. Clear written and verbal communication; ability to turn complex standards into precise, usable guidance and explain difficult calls. Cross-functional leadership without formal authority; experience directing contractors or partners toward clear accountability and outcomes. Demonstrated skill in quality standards and rubric design, building living systems with decision logs, change histories, and controls for auditability. Experience defining quality benchmarks and validation methods for human–technology workflows, including AI-assisted processes. Adaptability — comfort revising standards and programs as risks, products, and technology change. ⭐ Exceptional candidates will have... Experience in language assessment, test security, remote proctoring, trust and safety, or fraud prevention in high-integrity environments. Experience maintaining quality across large, distributed examiner/rater/reviewer/contractor populations. Familiarity with assessment concepts such as inter-rater agreement, reliability, standardization, and performance monitoring. Experience designing quality systems that span human judgment and technology-assisted workflows. Familiarity with learning-management systems, assessment platforms, quality-audit tools, or operational analytics. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: £90,630 &mdash; £122,617 GBP Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly "
+  },
+  {
+   "id": "wd-salesforce-JR368573",
+   "title": "Principal Security Content Strategist",
+   "company": "Salesforce",
+   "location": "Virginia - Mclean; Washington - Bellevue; California - San Francisco",
+   "locationLabel": "Virginia - Mclean; Washington - Bellevue; California - San Francisco",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Principal-Security-Content-Strategist_JR368573",
+   "source": "Workday · Salesforce",
+   "sourceType": "employer",
+   "postedAt": "2026-12-04T00:00:00.000Z",
+   "firstSeen": "2026-12-05T07:59:01.782Z",
+   "score": 46,
+   "tier": "fair",
+   "reasons": [
+    "Content operations / strategy"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "People management",
+    "Governance / standards",
+    "Automation",
+    "Change management"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Enterprise Technology & Infrastructure Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The",
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Enterprise Technology & Infrastructure Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce. What You'll Be Doing & Why It Matters Salesforce’s Office of the CISO is where security and trust become a story that customers, regulators, and the broader security community can act on. As a member on the Strategic Advocacy & Global Engagement team, you will turn threat intelligence into finished, credible content and own the program that makes Salesforce a trusted voice on the security topics that matter most: AI and agentic security, supply chain risk, vulnerability management, and the evolving threat landscape. You’ll sit between the people who see threats (Threat Intelligence, Detection & Response, Product Security, Vulnerability Management) and the people who need to understand them (CISOs, security practitioners, executives, policymakers, and the field). This is an individual contributor role. You will own the editorial voice, the content pipeline, and the quality bar, and you will lead through expertise and influence across a matrixed organization rather than through direct reports. Core Responsibilities & Scope Translate threat intelligence into content that drives action Convert raw and finished intelligence from internal threat intel, incident response, and product security teams into deliverables for multiple audiences: executive briefs, threat advisories, customer-facing guidance, blogs, briefing decks, whitepapers, and conference material. Design and run a rapid-response content program for emerging threats, critical vulnerabilities, and major industry incidents, with defined prioritization criteria, SLAs, review paths, and escalation procedures. Work with analysts to ensure content is accurate, uses clear analytic language and confidence levels, and protects sensitive sources, methods, and customer data. Execute a content roadmap spanning AI security (including agentic AI risk), supply chain security, vulnerability management, cloud and identity security, and other priority themes. Set editorial standards, voice, and review processes for security content produced by or on behalf of the team, and keep a consistent, high-quality body of work visible to external audiences. Partner with the CISO’s office, Customer Success, Public Policy, Communications, Legal, and Product Marketing to align security messaging across channels. Equip executives, field teams, and security leaders with briefing material, talking points, and speaking content for customer briefings, industry events, and cross-industry working groups. Coordinate contributors across Security, Comms, and Product (including SMEs, editors, and external agencies or freelancers where used) to deliver on time and to standard. Apply AI tools and automation responsibly to accelerate research, drafting, and distribution while maintaining human review and accuracy. Minimum Requirements 5+ years of experience in cybersecurity, threat intelligence, security research, security communications, or a closely related field, ideally within a global enterprise or cloud/SaaS environment. Demonstrated experience turning technical security or threat intelligence into clear, finished content for both technical and executive audiences, with a portfolio of public or customer-facing work. Working knowledge of the threat intelligence lifecycle, adversary tradecraft, and frameworks such as MITRE ATT&CK. Solid understanding of current security topics: AI/ML security risks, software supply chain, vulnerability management, and cloud security. Excellent written, verbal, and presentation skills, and the judgment to know what to publish, what to hold, and how to say it. Proven ability to lead programs and influence senior stakeholders without formal authority across a matrixed, global organization (Legal, Comms, Product, Engineering, Security). Strong project and program management skills, with the ability to manage multiple concurrent deliverables under tight deadlines. Preferred Qualifications You’ve built or run a rapid-response or editorial program with defined SLAs and measurable outcomes. You’ve worked in a threat intelligence, incident response, or security research team and know how analysts work. You have a track record of public speaking, authored research, or published security thought leadership. You’ve worked in an Office of the CISO, Customer Trust, or customer-facing security function. Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best , and our AI agents accelerate your impact so you can do your best . Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. Accommodations If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this Accommodations Request Form . Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans w"
   },
   {
    "id": "apple-200684864",
@@ -4854,32 +4958,6 @@
    "sourceType": "alert",
    "postedAt": "2026-11-24T00:00:00.000Z",
    "firstSeen": "2026-11-26T07:39:24.859Z",
-   "score": 40,
-   "tier": "fair",
-   "reasons": [
-    "Technical writing"
-   ],
-   "skills": [],
-   "domains": [],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "",
-   "description": ""
-  },
-  {
-   "id": "li-4493620574",
-   "title": "Technical Writer, Critical Incident Communications",
-   "company": "Salesforce",
-   "location": "Hyderabad, India",
-   "locationLabel": "Hyderabad",
-   "fit": "india",
-   "remote": false,
-   "url": "https://www.linkedin.com/jobs/view/4493620574/",
-   "source": "LinkedIn job alert",
-   "sourceType": "alert",
-   "postedAt": "2026-11-24T00:00:00.000Z",
-   "firstSeen": "2026-11-28T07:57:56.841Z",
    "score": 40,
    "tier": "fair",
    "reasons": [
