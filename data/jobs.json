@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T02:13:15.843Z",
- "durationMs": 57473,
+ "generatedAt": "2026-12-08T18:41:57.206Z",
+ "durationMs": 83514,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,10 +20,10 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 116,
-  "rawMatches": 171,
+  "sourcesOk": 117,
+  "rawMatches": 173,
   "alertJobs": 47,
-  "kept": 82,
+  "kept": 84,
   "dropped": {
    "score": 58,
    "age": 15,
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 56
+   "ms": 30
   },
   {
    "source": "Ashby · huggingface",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 16
+   "ms": 30
   },
   {
    "source": "Ashby · jasper",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 16
+   "ms": 12
   },
   {
    "source": "Ashby · pitch",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 18
+   "ms": 13
   },
   {
    "source": "Ashby · speechify",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 27
+   "ms": 12
   },
   {
    "source": "Ashby · synthflow",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 54
+   "ms": 46
   },
   {
    "source": "Ashby · together-ai",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 36
+   "ms": 28
   },
   {
    "source": "Ashby · typeface",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 19
+   "ms": 11
   },
   {
    "source": "Greenhouse · ampere",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 36
+   "ms": 25
   },
   {
    "source": "Greenhouse · atlassian",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 33
+   "ms": 27
   },
   {
    "source": "Greenhouse · booking",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 27
+   "ms": 41
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 29
+   "ms": 21
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 31
+   "ms": 24
   },
   {
    "source": "Greenhouse · deepmind",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 123
+   "ms": 28
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 48
+   "ms": 25
   },
   {
    "source": "Greenhouse · grammarly",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 27
+   "ms": 26
   },
   {
    "source": "Greenhouse · groq",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 32
   },
   {
    "source": "Greenhouse · huggingface",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 29
+   "ms": 77
   },
   {
    "source": "Greenhouse · mollie",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 22
   },
   {
    "source": "Greenhouse · personio",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 28
+   "ms": 33
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 35
+   "ms": 34
   },
   {
    "source": "Greenhouse · shopify",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 25
+   "ms": 38
   },
   {
    "source": "Greenhouse · sifive",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 26
+   "ms": 27
   },
   {
    "source": "Greenhouse · spotify",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 41
+   "ms": 32
   },
   {
    "source": "Greenhouse · transferwise",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 30
+   "ms": 26
   },
   {
    "source": "Greenhouse · udemy",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 32
+   "ms": 37
   },
   {
    "source": "Lever · kraken",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 87
+   "ms": 89
   },
   {
    "source": "Lever · mistral",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 121
+   "ms": 84
   },
   {
    "source": "Lever · scaler",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 97
+   "ms": 1284
   },
   {
    "source": "Lever · simplilearn",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 103
+   "ms": 662
   },
   {
    "source": "Lever · unacademy",
@@ -293,7 +293,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 96
+   "ms": 89
   },
   {
    "source": "Lever · upgrad",
@@ -301,15 +301,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 96
-  },
-  {
-   "source": "Microsoft",
-   "ok": false,
-   "scanned": 18,
-   "found": 0,
-   "error": "HTTP 429",
-   "ms": 23601
+   "ms": 87
   },
   {
    "source": "Workday · Adobe",
@@ -317,7 +309,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19617
+   "ms": 18949
   },
   {
    "source": "Workday · AMD",
@@ -357,7 +349,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19264
+   "ms": 20083
   },
   {
    "source": "Workday · Blackbaud",
@@ -498,10 +490,10 @@
   {
    "source": "Workday · NVIDIA",
    "ok": false,
-   "scanned": 0,
+   "scanned": 20,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 18507
+   "ms": 44368
   },
   {
    "source": "Workday · NXP",
@@ -650,317 +642,324 @@
   {
    "source": "Greenhouse · datacamp",
    "ok": true,
-   "scanned": 42,
+   "scanned": 43,
    "found": 14,
-   "ms": 80
+   "ms": 125
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
-   "scanned": 838,
+   "scanned": 825,
    "found": 9,
-   "ms": 905
+   "ms": 1589
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
-   "found": 7,
-   "ms": 816
+   "found": 8,
+   "ms": 803
   },
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 886,
+   "scanned": 881,
    "found": 7,
-   "ms": 389
+   "ms": 312
   },
   {
    "source": "Amazon",
    "ok": true,
-   "scanned": 283,
+   "scanned": 281,
    "found": 6,
-   "ms": 3517
+   "ms": 4671
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 160,
    "found": 6,
-   "ms": 5041
+   "ms": 6017
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 62,
    "found": 5,
-   "ms": 59
+   "ms": 83
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
-   "scanned": 179,
+   "scanned": 180,
    "found": 5,
-   "ms": 153
+   "ms": 229
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 351,
+   "scanned": 345,
    "found": 5,
-   "ms": 611
+   "ms": 889
   },
   {
    "source": "Lever · spotify",
    "ok": true,
-   "scanned": 108,
+   "scanned": 104,
    "found": 5,
-   "ms": 715
+   "ms": 6370
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
    "scanned": 357,
    "found": 4,
-   "ms": 95
+   "ms": 132
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
-   "scanned": 682,
+   "scanned": 672,
    "found": 4,
-   "ms": 1077
+   "ms": 1922
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
-   "scanned": 390,
+   "scanned": 395,
    "found": 4,
-   "ms": 370
+   "ms": 845
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 401
+   "ms": 400
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 47,
    "found": 3,
-   "ms": 31
+   "ms": 29
   },
   {
    "source": "Lever · palantir",
    "ok": true,
-   "scanned": 302,
+   "scanned": 305,
    "found": 3,
-   "ms": 839
+   "ms": 9855
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
-   "scanned": 130,
+   "scanned": 132,
    "found": 2,
-   "ms": 152
+   "ms": 205
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
-   "scanned": 433,
+   "scanned": 434,
    "found": 2,
-   "ms": 646
+   "ms": 1002
   },
   {
    "source": "Greenhouse · n26",
    "ok": true,
-   "scanned": 26,
+   "scanned": 28,
    "found": 2,
-   "ms": 40
+   "ms": 53
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
-   "scanned": 178,
+   "scanned": 176,
    "found": 2,
-   "ms": 103
+   "ms": 154
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 33,
    "found": 2,
-   "ms": 621
+   "ms": 533
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
    "scanned": 77,
    "found": 2,
-   "ms": 566
+   "ms": 516
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
-   "scanned": 111,
+   "scanned": 110,
    "found": 1,
-   "ms": 47
+   "ms": 51
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
-   "scanned": 90,
+   "scanned": 91,
    "found": 1,
-   "ms": 53
+   "ms": 45
+  },
+  {
+   "source": "Ashby · elevenlabs",
+   "ok": true,
+   "scanned": 91,
+   "found": 1,
+   "ms": 51
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 63,
    "found": 1,
-   "ms": 29
+   "ms": 30
   },
   {
    "source": "Ashby · notion",
    "ok": true,
-   "scanned": 173,
+   "scanned": 174,
    "found": 1,
-   "ms": 98
+   "ms": 96
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 145,
    "found": 1,
-   "ms": 52
+   "ms": 48
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
-   "scanned": 244,
+   "scanned": 237,
    "found": 1,
-   "ms": 99
+   "ms": 139
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 192,
+   "scanned": 189,
    "found": 1,
-   "ms": 261
+   "ms": 565
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
-   "scanned": 155,
+   "scanned": 156,
    "found": 1,
-   "ms": 117
+   "ms": 188
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 319,
    "found": 1,
-   "ms": 189
+   "ms": 254
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
-   "scanned": 104,
+   "scanned": 102,
    "found": 1,
-   "ms": 85
+   "ms": 155
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 539,
+   "scanned": 541,
    "found": 1,
-   "ms": 971
+   "ms": 1777
   },
   {
    "source": "Greenhouse · coursera",
    "ok": true,
-   "scanned": 34,
+   "scanned": 36,
    "found": 1,
-   "ms": 57
+   "ms": 88
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
-   "scanned": 230,
+   "scanned": 229,
    "found": 1,
-   "ms": 564
+   "ms": 807
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
-   "scanned": 229,
+   "scanned": 230,
    "found": 1,
-   "ms": 276
+   "ms": 565
   },
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
-   "scanned": 84,
+   "scanned": 81,
    "found": 1,
-   "ms": 70
+   "ms": 82
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 741,
+   "scanned": 737,
    "found": 1,
-   "ms": 729
+   "ms": 1106
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 105,
+   "scanned": 98,
    "found": 1,
-   "ms": 154
+   "ms": 268
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 364,
+   "scanned": 359,
    "found": 1,
-   "ms": 230
+   "ms": 1827
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 41,
    "found": 1,
-   "ms": 596
+   "ms": 575
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
-   "scanned": 17,
+   "scanned": 16,
    "found": 1,
-   "ms": 394
+   "ms": 110
   },
   {
    "source": "Lever · zeta",
    "ok": true,
    "scanned": 37,
    "found": 1,
-   "ms": 587
+   "ms": 1457
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 1,
-   "ms": 823
+   "ms": 979
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 258,
+   "ms": 225,
    "samples": []
   },
   {
@@ -968,7 +967,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 374,
+   "ms": 234,
    "samples": []
   },
   {
@@ -976,7 +975,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 26,
+   "ms": 23,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -989,7 +988,7 @@
    "ok": true,
    "scanned": 126,
    "found": 0,
-   "ms": 56,
+   "ms": 58,
    "samples": [
     "Technical Recruiter - Japan",
     "General Application - Cognition",
@@ -1002,7 +1001,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 17,
+   "ms": 21,
    "samples": []
   },
   {
@@ -1010,7 +1009,7 @@
    "ok": true,
    "scanned": 8,
    "found": 0,
-   "ms": 21,
+   "ms": 16,
    "samples": [
     "Machine Learning Engineering Manager ",
     "Software Engineer | Identity and Access Management | Full-Stack",
@@ -1019,24 +1018,11 @@
    ]
   },
   {
-   "source": "Ashby · elevenlabs",
-   "ok": true,
-   "scanned": 91,
-   "found": 0,
-   "ms": 42,
-   "samples": [
-    "Full-Stack Engineer (Backend Leaning)",
-    "Forward Deployed Engineer - Software Engineer - USA",
-    "Full-Stack Engineer",
-    "Research Engineer"
-   ]
-  },
-  {
    "source": "Ashby · langchain",
    "ok": true,
    "scanned": 104,
    "found": 0,
-   "ms": 47,
+   "ms": 45,
    "samples": [
     "Web Lead",
     "Enterprise Account Executive (San Francisco Bay Area)",
@@ -1049,7 +1035,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 18,
+   "ms": 13,
    "samples": []
   },
   {
@@ -1068,9 +1054,9 @@
   {
    "source": "Ashby · n8n",
    "ok": true,
-   "scanned": 85,
+   "scanned": 83,
    "found": 0,
-   "ms": 53,
+   "ms": 52,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1083,7 +1069,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 25,
+   "ms": 12,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1093,7 +1079,7 @@
    "ok": true,
    "scanned": 42,
    "found": 0,
-   "ms": 63,
+   "ms": 34,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Partner Sales Manager - Technology",
@@ -1106,7 +1092,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 22,
+   "ms": 17,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1119,7 +1105,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 28,
+   "ms": 35,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
@@ -1130,9 +1116,9 @@
   {
    "source": "Ashby · ramp",
    "ok": true,
-   "scanned": 185,
+   "scanned": 184,
    "found": 0,
-   "ms": 105,
+   "ms": 141,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1145,7 +1131,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 31,
+   "ms": 22,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Engineering Manager, Mobile",
@@ -1158,7 +1144,7 @@
    "ok": true,
    "scanned": 39,
    "found": 0,
-   "ms": 33,
+   "ms": 26,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1171,7 +1157,7 @@
    "ok": true,
    "scanned": 199,
    "found": 0,
-   "ms": 123,
+   "ms": 93,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1184,7 +1170,7 @@
    "ok": true,
    "scanned": 34,
    "found": 0,
-   "ms": 32,
+   "ms": 22,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1197,7 +1183,7 @@
    "ok": true,
    "scanned": 81,
    "found": 0,
-   "ms": 57,
+   "ms": 35,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1210,7 +1196,7 @@
    "ok": true,
    "scanned": 22,
    "found": 0,
-   "ms": 22,
+   "ms": 20,
    "samples": [
     "Staff SecOps Security Engineer ",
     "Enterprise Account Executive",
@@ -1223,7 +1209,7 @@
    "ok": true,
    "scanned": 98,
    "found": 0,
-   "ms": 34,
+   "ms": 69,
    "samples": [
     "Technical Executive Communications, Senior Manager",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1236,7 +1222,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 16,
+   "ms": 13,
    "samples": []
   },
   {
@@ -1244,7 +1230,7 @@
    "ok": true,
    "scanned": 3,
    "found": 0,
-   "ms": 99,
+   "ms": 64,
    "samples": [
     "Global Account Manager",
     "Lead Solutions Engineer",
@@ -1256,7 +1242,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 41,
+   "ms": 85,
    "samples": [
     "Account Executive, Corporate ",
     "Business Development Representative",
@@ -1269,7 +1255,7 @@
    "ok": true,
    "scanned": 25,
    "found": 0,
-   "ms": 63,
+   "ms": 45,
    "samples": [
     "Associate, Phone Support - DACH ",
     "CRM Campaign Manager",
@@ -1280,9 +1266,9 @@
   {
    "source": "Greenhouse · brex",
    "ok": true,
-   "scanned": 263,
+   "scanned": 261,
    "found": 0,
-   "ms": 127,
+   "ms": 195,
    "samples": [
     "Accounting Partnerships Manager",
     "Accounting Partnerships Manager",
@@ -1293,9 +1279,9 @@
   {
    "source": "Greenhouse · celonis",
    "ok": true,
-   "scanned": 236,
+   "scanned": 241,
    "found": 0,
-   "ms": 159,
+   "ms": 215,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1306,9 +1292,9 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 253,
+   "scanned": 256,
    "found": 0,
-   "ms": 303,
+   "ms": 553,
    "samples": [
     "Acceleration Programs Intern",
     "Accounting Intern",
@@ -1321,7 +1307,7 @@
    "ok": true,
    "scanned": 48,
    "found": 0,
-   "ms": 64,
+   "ms": 77,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1332,9 +1318,9 @@
   {
    "source": "Greenhouse · dataiku",
    "ok": true,
-   "scanned": 20,
+   "scanned": 22,
    "found": 0,
-   "ms": 35,
+   "ms": 55,
    "samples": [
     "Analytics Engineer",
     "Business Development Representative",
@@ -1347,7 +1333,7 @@
    "ok": true,
    "scanned": 83,
    "found": 0,
-   "ms": 181,
+   "ms": 365,
    "samples": [
     "Account Executive",
     "APJ Communications Lead",
@@ -1360,7 +1346,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 39,
+   "ms": 33,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1371,9 +1357,9 @@
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 372,
+   "scanned": 364,
    "found": 0,
-   "ms": 798,
+   "ms": 1278,
    "samples": [
     "Account Executive Public Sector",
     "AI Tool Admin",
@@ -1384,22 +1370,22 @@
   {
    "source": "Greenhouse · figma",
    "ok": true,
-   "scanned": 137,
+   "scanned": 139,
    "found": 0,
-   "ms": 262,
+   "ms": 409,
    "samples": [
+    "Account Executive, Emerging Enterprise",
     "Account Executive, Enterprise",
     "Account Executive, Enterprise (Bengaluru, India)",
-    "Account Executive, Enterprise (Berlin, Germany)",
-    "Account Executive, Enterprise (London, United Kingdom)"
+    "Account Executive, Enterprise (Berlin, Germany)"
    ]
   },
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 134,
+   "scanned": 119,
    "found": 0,
-   "ms": 119,
+   "ms": 249,
    "samples": [
     "Analyst Relations Manager | United States | Remote",
     "Commercial Account Executive, Growth | Remote | Germany",
@@ -1412,20 +1398,20 @@
    "ok": true,
    "scanned": 83,
    "found": 0,
-   "ms": 601,
+   "ms": 136,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
     "Compensation Partner",
-    "Content Strategy Leader"
+    "Corporate Paralegal"
    ]
   },
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 349,
+   "scanned": 351,
    "found": 0,
-   "ms": 134,
+   "ms": 169,
    "samples": [
     "Accounts Payable Specialist",
     "AI Video Creative (All Genders) ",
@@ -1438,7 +1424,7 @@
    "ok": true,
    "scanned": 83,
    "found": 0,
-   "ms": 62,
+   "ms": 89,
    "samples": [
     "Administrative Assistant ",
     "Analog Engineering Intern - Summer 2027",
@@ -1451,7 +1437,7 @@
    "ok": true,
    "scanned": 20,
    "found": 0,
-   "ms": 39,
+   "ms": 43,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Experience Intern - Part-Time ",
@@ -1462,14 +1448,14 @@
   {
    "source": "Greenhouse · mixpanel",
    "ok": true,
-   "scanned": 34,
+   "scanned": 37,
    "found": 0,
-   "ms": 46,
+   "ms": 63,
    "samples": [
     "Business Development Associate",
+    "Customer Engineer",
     "Customer Value Architect",
-    "Deal Desk Analyst (Eastern Time Zone Preferred)",
-    "Director of Product Management"
+    "Deal Desk Analyst (Eastern Time Zone Preferred)"
    ]
   },
   {
@@ -1477,7 +1463,7 @@
    "ok": true,
    "scanned": 65,
    "found": 0,
-   "ms": 80,
+   "ms": 108,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1488,9 +1474,9 @@
   {
    "source": "Greenhouse · netskope",
    "ok": true,
-   "scanned": 132,
+   "scanned": 130,
    "found": 0,
-   "ms": 115,
+   "ms": 151,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1503,9 +1489,9 @@
    "ok": true,
    "scanned": 40,
    "found": 0,
-   "ms": 114,
+   "ms": 143,
    "samples": [
-    "Account Executive - Commercial Sales",
+    "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales (Japan)"
@@ -1516,7 +1502,7 @@
    "ok": true,
    "scanned": 51,
    "found": 0,
-   "ms": 151,
+   "ms": 219,
    "samples": [
     "Account Manager - Boston",
     "Account Manager (US)",
@@ -1527,9 +1513,9 @@
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
-   "scanned": 441,
+   "scanned": 446,
    "found": 0,
-   "ms": 235,
+   "ms": 384,
    "samples": [
     "パートナーセールスマネージャー",
     "Account Executive, AI/HPC, Neo / Sovereign Cloud (EMEA)",
@@ -1540,22 +1526,22 @@
   {
    "source": "Greenhouse · samsara",
    "ok": true,
-   "scanned": 311,
+   "scanned": 308,
    "found": 0,
-   "ms": 239,
+   "ms": 408,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
-    "Account Development Representative - DACH",
-    "Account Development Representative II"
+    "Account Development Representative II",
+    "Account Development Representative II - Atlanta"
    ]
   },
   {
    "source": "Greenhouse · scaleai",
    "ok": true,
-   "scanned": 159,
+   "scanned": 160,
    "found": 0,
-   "ms": 133,
+   "ms": 190,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1568,7 +1554,7 @@
    "ok": true,
    "scanned": 79,
    "found": 0,
-   "ms": 76,
+   "ms": 117,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1581,20 +1567,20 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 46,
+   "ms": 43,
    "samples": [
     "Account Executive",
-    "Account Executive III",
     "Consultant II",
-    "Enterprise Account Executive III"
+    "Enterprise Account Executive III",
+    "Frontend Software Engineer II "
    ]
   },
   {
    "source": "Greenhouse · tenstorrent",
    "ok": true,
-   "scanned": 144,
+   "scanned": 142,
    "found": 0,
-   "ms": 71,
+   "ms": 134,
    "samples": [
     "Accounting Manager ",
     "AI Accelerator Architect",
@@ -1605,9 +1591,9 @@
   {
    "source": "Greenhouse · toast",
    "ok": true,
-   "scanned": 274,
+   "scanned": 273,
    "found": 0,
-   "ms": 148,
+   "ms": 274,
    "samples": [
     "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
     "Android Software Engineer",
@@ -1618,9 +1604,9 @@
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
-   "scanned": 96,
+   "scanned": 91,
    "found": 0,
-   "ms": 65,
+   "ms": 79,
    "samples": [
     "Applied Data Scientist Expert ",
     "Applied Security Researcher",
@@ -1633,7 +1619,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 41,
+   "ms": 58,
    "samples": [
     "Developer Advocate",
     "Director, HR",
@@ -1646,7 +1632,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 1117,
+   "ms": 97,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1657,9 +1643,9 @@
   {
    "source": "Lever · cred",
    "ok": true,
-   "scanned": 11,
+   "scanned": 10,
    "found": 0,
-   "ms": 1216,
+   "ms": 393,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1672,15 +1658,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 391,
+   "ms": 8029,
    "samples": []
   },
   {
    "source": "Lever · meesho",
    "ok": true,
-   "scanned": 60,
+   "scanned": 61,
    "found": 0,
-   "ms": 624,
+   "ms": 618,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1691,9 +1677,9 @@
   {
    "source": "Lever · paytm",
    "ok": true,
-   "scanned": 187,
+   "scanned": 189,
    "found": 0,
-   "ms": 1160,
+   "ms": 391,
    "samples": [
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Bangalore",
@@ -1702,11 +1688,24 @@
    ]
   },
   {
+   "source": "Microsoft",
+   "ok": true,
+   "scanned": 45,
+   "found": 0,
+   "ms": 21551,
+   "samples": [
+    "Software Engineer",
+    "Software Engineering",
+    "Senior Software Engineer - C# + Azure",
+    "Software Engineer II"
+   ]
+  },
+  {
    "source": "SmartRecruiters · Canva",
    "ok": true,
    "scanned": 22,
    "found": 0,
-   "ms": 1113,
+   "ms": 741,
    "samples": [
     "Executive Operations, COO",
     "Staff Software Engineer - Export",
@@ -1719,7 +1718,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 530,
+   "ms": 467,
    "samples": []
   },
   {
@@ -1727,7 +1726,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 581,
+   "ms": 543,
    "samples": [
     "Senior Product Manager",
     "Senior Program Manager, Client Operations",
@@ -1740,7 +1739,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 447,
+   "ms": 443,
    "samples": []
   },
   {
@@ -1748,7 +1747,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 450,
+   "ms": 456,
    "samples": []
   },
   {
@@ -1756,7 +1755,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 465,
+   "ms": 440,
    "samples": []
   },
   {
@@ -1764,7 +1763,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 556,
+   "ms": 497,
    "samples": []
   },
   {
@@ -1772,7 +1771,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 461,
+   "ms": 478,
    "samples": []
   },
   {
@@ -1786,14 +1785,14 @@
   {
    "source": "SmartRecruiters · Ubisoft2",
    "ok": true,
-   "scanned": 124,
+   "scanned": 126,
    "found": 0,
-   "ms": 565,
+   "ms": 536,
    "samples": [
+    "Voice Designer - Far Cry",
+    "Concepteur·trice de voix - Far Cry",
     "Data Steward Financial Planning (H/F/NB)",
-    "Principal Technical Artist - Characters (Unreal)",
-    "Artiste technique Principal·e - Personnages (Unreal)",
-    "Consolideur.se (H/F/NB) - Poste basé à Carentoir (Bretagne)"
+    "Principal Technical Artist - Characters (Unreal)"
    ]
   },
   {
@@ -1801,7 +1800,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 529,
+   "ms": 499,
    "samples": []
   },
   {
@@ -1809,7 +1808,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 544,
+   "ms": 441,
    "samples": []
   }
  ],
@@ -3483,18 +3482,18 @@
    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Principal, Product Learning & Development About the job This position is needed to bring our AI first PDLC vision to life and build the capability our product organization needs to deliver it. Reporting to the Director of Product Strategy & Operations, this role owns how our PMs get better at their craft, and how they learn to do that craft with AI. You'll build the competency model and curriculum that define \"how we do product here,\" then go beyond curriculum by designing and shipping the internal tooling (prompt libraries, agents, PRD generators) that makes a PM measurably faster and sharper. You'll bring our AI first PDLC vision to life, partnering with product and engineering leaders to find where AI genuinely changes the work, and coaching the org through the change. Responsibilities We are looking for a leader who brings product, learning, and hands on AI expertise to help: Design and deliver the PM Academy, covering onboarding and ongoing curriculum across PRD writing, discovery, prioritization, roadmapping, and stakeholder influence, each taught with AI in the workflow. Design and help build and facilitate adoption of \"PM in a box\": ship internal AI tooling such as prompt libraries, agents, and PRD and research generators, as products with users, feedback loops, and adoption targets. Bring the AI first PDLC vision to life and execute against it, partnering with Product leaders to map current workflows and identify the AI and automation opportunities worth pursuing. Run cohort programs for new PMs and newly promoted PM managers, and design tailored programming for different parts of the organization rather than one generic track. Curate the internal playbooks, templates, and documentation that carry \"how we do product here,\" and keep them current as practice changes. Facilitate workshops, office hours, and 1:1 coaching for PMs and PM leaders, building the credibility to coach senior people. Drive AI adoption across the PM org through a champion network that surfaces use cases from inside each team. Measure impact against baselines captured before rollout. Qualifications Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! *Required: Bachelor’s degree in Business, Computer Science, a related field or equivalent practical experience. 8+ years of experience across product management, consulting, program management, L&D or enablement Experience leading programs or product operations for B2B SaaS, PaaS or equivalent Outstanding written and verbal communication that drives executional impact at scale, distilling complex detail into an executive narrative, and explaining technical concepts to audiences without technical backgrounds. Strong facilitation, and the ability to build trust and exchange ideas across organizational boundaries in service of a broader goal. Excellent problem solving and organizational skills. Ability to thrive in a fast paced, evolving, ambiguous environment, with a default to action in order to adapt quickly to changing priorities and requirements. Desired: Master’s in computer science or engineering or business administration Hands on experience building AI agents, automated workflows, and internal tooling. Experience leading change management in B2B SaaS Location This role will be remote and based in the USA. Travel We prioritize connection and opportunities to build relationships with our customers and each other. For this role, approximately 5-10% travel is anticipated to help you connect in-person in a meaningful way. What We Offer Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location. Compensation *Please note the salary range information provided applies only to candidates residing in California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont, Washington D.C., and Washington State due to local requirements. Compensation for candidates in other locations will be discussed during the hiring process. Please note that hiring for this role is not restricted to the locations listed above. The estimated pay ranges for this role are as follows: Based in Colorado, Hawaii, Illinois, Maryland (outside of the DC area), Massachusetts, Minnesota, or Vermont: : $192,560 - $ 240,700 Based in New York (outside of the New York City area), New Jersey (outside of the New York City area), Washington State (outside of the Seattle area), Washington D.C., Washington D.C. area, Maryland, or California (outside of the San Francisco Bay area): $203,920 - $254,900 Based in California (within the Sa"
   },
   {
-   "id": "gh-n26-8417496",
+   "id": "gh-n26-8442200",
    "title": "Conversational Banking : Conversation Designer",
    "company": "N26",
-   "location": "Berlin; Barcelona, Barcelona, Spain",
-   "locationLabel": "Berlin; Barcelona, Barcelona, Spain · visa sponsorship",
+   "location": "Barcelona; Barcelona, Barcelona, Spain",
+   "locationLabel": "Barcelona; Barcelona, Barcelona, Spain · visa sponsorship",
    "fit": "global-visa",
    "remote": false,
-   "url": "https://n26.com/en-eu/careers/positions/8417496?gh_jid=8417496",
+   "url": "https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200",
    "source": "Greenhouse · n26",
    "sourceType": "employer",
-   "postedAt": "2026-12-03T15:22:44.000Z",
-   "firstSeen": "2026-12-08T02:13:15.843Z",
+   "postedAt": "2026-12-03T15:22:46.000Z",
+   "firstSeen": "2026-12-08T18:41:57.206Z",
    "score": 70,
    "tier": "good",
    "reasons": [
@@ -3512,8 +3511,8 @@
    "pinned": false,
    "visa": "yes",
    "visaEvidence": "s of diverse nationalities, experiences, and backgrounds. A relocation package with visa support for those who need it. Who we are N26 has",
-   "snippet": "About the opportunity Please note: This role is based exclusively in our Barcelona office, and we are only able to consider candidates located in or willing to relocate to Barcelona. Conversational Banking is how N26 lets customers get things done by saying what they need, instead of hunting for the right menu. The aim is banking that fits around life: one intelligence across every channel, and a human when it matter",
-   "description": "About the opportunity Please note: This role is based exclusively in our Barcelona office, and we are only able to consider candidates located in or willing to relocate to Barcelona. Conversational Banking is how N26 lets customers get things done by saying what they need, instead of hunting for the right menu. The aim is banking that fits around life: one intelligence across every channel, and a human when it matters. We build that intelligence in house, and it is moving from answering questions to acting on them. Picture a customer who reports a lost card by voice note and has it sorted in the same chat. Or one who starts on the web, carries on in the app and finishes on a call without repeating a word, with a person who already knows the story. That is what we are building: today mostly in the app's chat, next across web, voice, email, social, messaging apps and, in time, the AI assistants customers already use. Whether customers trust the N26 AI Assistant comes down to what it says and how it says it. A correct answer that reads like a pasted article fails. So does a friendly answer that is wrong, or a handoff that makes the customer start again. As Conversation Designer, you design those conversations and keep the knowledge behind them ready for AI. Your work reaches customers in five languages, across more than 26 million interactions a year. This is a hands on, mid level role. You own the conversation design for a defined set of customer journeys from brief to measured result, with guidance from the Senior Product Manager for Platforms and Knowledge Bases. You work daily with product managers, AI engineers, the knowledge team, Legal and Compliance, and you use AI tools such as Claude Code, scripts and prompt libraries to take the repetitive work out of writing. In this role, you will Design the conversation for your journeys. Take a defined set of high volume customer journeys, from fixing a lost card to setting up a new product, from brief to live: sample dialogues, clarifying questions, confirmations, and the wording for when the assistant cannot help. The test: the customer gets it done in the conversation, not a link to an article. Make our knowledge ready for AI. Write and restructure support content so people and the assistant can both use it, with one source of truth per topic: remove duplicates, manage market and plan variants, and keep agent only content separate from what customers see. Use clear chunks, plain language, accurate metadata and tags, and keep the shared vocabulary for your journeys up to date, including the words customers actually use. Keep it current as products and policies change. Automate the repetitive work. Run and improve the team's AI writing workflows (Claude Code, scripts and prompt libraries) to draft, refactor and check content at scale. You review what the tools produce and stay accountable for what ships. Keep one voice everywhere. Apply the assistant's persona and tone on every channel and in every language we serve, writing plainly enough to survive translation. Keep the Quick Texts and handoff briefings our human agents use consistent with what the assistant says, and prepare content packages for localization. Carry the design to new channels and inputs. As voice, email, social, messaging apps and customers' own AI assistants come onto the same intelligence, adapt the conversation to each one, and to what customers send: voice notes, photos and documents. A spoken turn, a public reply on social and an answer read by another AI each need a different design. Design for continuity and proactive help. Write the moments where a conversation is picked up later or on another channel, and the ones where N26 reaches out first, so nobody repeats themselves or wonders why we got in touch. Design the moments that build trust. Shape what the assistant says when it acts for a customer, reaches its limit or brings in a person, so the customer stays in control and always knows what happens next. Agree with Legal and Compliance which answers must use approved wording and which the assistant can phrase in its own words. Work with them on accessibility, vulnerable customers and local rules such as Spain's customer service law. Learn from real conversations. Review assistant and agent conversations, find where customers get stuck or come back, and turn that into content fixes, design changes, and test question sets. Report the effect of your work on resolution, repeat contact and satisfaction, and propose what to change next. Get launches ready. Take briefs from product managers and designers, run the review cycle with Product, Legal and subject matter experts, and make sure customers can ask the assistant about a new feature on the day it goes live. Improve how content gets made. Work with the product teams behind your journeys to agree on how content is requested, reviewed and updated, so the conversation stays consistent from start to finish. What you need to be successful Three or more years in AI conversation design, content design, UX writing or technical writing, including hands on work on a chatbot, voice or AI assistant that real customers used. A portfolio or work samples that show your thinking: sample dialogues, before and after content, and what changed for users. A solid grasp of conversation design fundamentals (persona, tone, turn taking, pacing, repair) and how to apply them to LLM generated responses, not only scripted flows. Hands on experience using LLMs such as Claude or ChatGPT for content work: writing and refining prompts, checking output critically, and using scripts or automation to remove repetitive tasks. A working understanding of retrieval augmented generation (RAG) and why structure, chunking, metadata and tagging decide whether the right answer is found. Comfort with evidence: you can read a dashboard and a set of transcripts and turn both into a clear proposal. Experience taking content through review with Legal, Compliance or"
+   "snippet": "About the opportunity Conversational Banking is how N26 lets customers get things done by saying what they need, instead of hunting for the right menu. The aim is banking that fits around life: one intelligence across every channel, and a human when it matters. We build that intelligence in house, and it is moving from answering questions to acting on them. Picture a customer who reports a lost card by voice note and",
+   "description": "About the opportunity Conversational Banking is how N26 lets customers get things done by saying what they need, instead of hunting for the right menu. The aim is banking that fits around life: one intelligence across every channel, and a human when it matters. We build that intelligence in house, and it is moving from answering questions to acting on them. Picture a customer who reports a lost card by voice note and has it sorted in the same chat. Or one who starts on the web, carries on in the app and finishes on a call without repeating a word, with a person who already knows the story. That is what we are building: today mostly in the app's chat, next across web, voice, email, social, messaging apps and, in time, the AI assistants customers already use. Whether customers trust the N26 AI Assistant comes down to what it says and how it says it. A correct answer that reads like a pasted article fails. So does a friendly answer that is wrong, or a handoff that makes the customer start again. As Conversation Designer, you design those conversations and keep the knowledge behind them ready for AI. Your work reaches customers in five languages, across more than 26 million interactions a year. This is a hands on, mid level role. You own the conversation design for a defined set of customer journeys from brief to measured result, with guidance from the Senior Product Manager for Platforms and Knowledge Bases. You work daily with product managers, AI engineers, the knowledge team, Legal and Compliance, and you use AI tools such as Claude Code, scripts and prompt libraries to take the repetitive work out of writing. In this role, you will Design the conversation for your journeys. Take a defined set of high volume customer journeys, from fixing a lost card to setting up a new product, from brief to live: sample dialogues, clarifying questions, confirmations, and the wording for when the assistant cannot help. The test: the customer gets it done in the conversation, not a link to an article. Make our knowledge ready for AI. Write and restructure support content so people and the assistant can both use it, with one source of truth per topic: remove duplicates, manage market and plan variants, and keep agent only content separate from what customers see. Use clear chunks, plain language, accurate metadata and tags, and keep the shared vocabulary for your journeys up to date, including the words customers actually use. Keep it current as products and policies change. Automate the repetitive work. Run and improve the team's AI writing workflows (Claude Code, scripts and prompt libraries) to draft, refactor and check content at scale. You review what the tools produce and stay accountable for what ships. Keep one voice everywhere. Apply the assistant's persona and tone on every channel and in every language we serve, writing plainly enough to survive translation. Keep the Quick Texts and handoff briefings our human agents use consistent with what the assistant says, and prepare content packages for localization. Carry the design to new channels and inputs. As voice, email, social, messaging apps and customers' own AI assistants come onto the same intelligence, adapt the conversation to each one, and to what customers send: voice notes, photos and documents. A spoken turn, a public reply on social and an answer read by another AI each need a different design. Design for continuity and proactive help. Write the moments where a conversation is picked up later or on another channel, and the ones where N26 reaches out first, so nobody repeats themselves or wonders why we got in touch. Design the moments that build trust. Shape what the assistant says when it acts for a customer, reaches its limit or brings in a person, so the customer stays in control and always knows what happens next. Agree with Legal and Compliance which answers must use approved wording and which the assistant can phrase in its own words. Work with them on accessibility, vulnerable customers and local rules such as Spain's customer service law. Learn from real conversations. Review assistant and agent conversations, find where customers get stuck or come back, and turn that into content fixes, design changes, and test question sets. Report the effect of your work on resolution, repeat contact and satisfaction, and propose what to change next. Get launches ready. Take briefs from product managers and designers, run the review cycle with Product, Legal and subject matter experts, and make sure customers can ask the assistant about a new feature on the day it goes live. Improve how content gets made. Work with the product teams behind your journeys to agree on how content is requested, reviewed and updated, so the conversation stays consistent from start to finish. What you need to be successful Three or more years in AI conversation design, content design, UX writing or technical writing, including hands on work on a chatbot, voice or AI assistant that real customers used. A portfolio or work samples that show your thinking: sample dialogues, before and after content, and what changed for users. A solid grasp of conversation design fundamentals (persona, tone, turn taking, pacing, repair) and how to apply them to LLM generated responses, not only scripted flows. Hands on experience using LLMs such as Claude or ChatGPT for content work: writing and refining prompts, checking output critically, and using scripts or automation to remove repetitive tasks. A working understanding of retrieval augmented generation (RAG) and why structure, chunking, metadata and tagging decide whether the right answer is found. Comfort with evidence: you can read a dashboard and a set of transcripts and turn both into a clear proposal. Experience taking content through review with Legal, Compliance or other subject matter experts, and working with a CMS and a localization process. Experience evaluating AI output using rubrics or test sets. Excellent written E"
   },
   {
    "id": "gh-datacamp-8457089",
@@ -4122,18 +4121,18 @@
    "description": ""
   },
   {
-   "id": "gh-fivetran-8214601003",
+   "id": "gh-fivetran-8214589003",
    "title": "Manager, Technical Enablement",
    "company": "Fivetran",
-   "location": "Remote, Colorado, United States, AMER; USA - New York (dbt)",
-   "locationLabel": "Remote (Colorado  United States  AMER; USA   New York  dbt)",
+   "location": "Remote, New York, United States, AMER; USA - New York (dbt)",
+   "locationLabel": "Remote (New York  United States  AMER; USA   New York  dbt)",
    "fit": "remote-restricted",
    "remote": true,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214589003",
    "source": "Greenhouse · fivetran",
    "sourceType": "employer",
-   "postedAt": "2026-11-23T23:14:03.000Z",
-   "firstSeen": "2026-12-08T02:13:15.843Z",
+   "postedAt": "2026-11-23T23:07:12.000Z",
+   "firstSeen": "2026-12-08T18:41:57.206Z",
    "score": 58,
    "tier": "good",
    "reasons": [
@@ -4299,18 +4298,18 @@
    "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... At Duolingo, we teach millions of people around the world to use a new language in real life. Come shape how they learn. As Director of Learning Design, you’ll co-lead a product area within Duolingo’s Language Learning Pillar alongside its Product Management and Engineering leads. You’ll bring the learning perspective to decisions about what we build, how we teach, and how we know it’s working. This role is based in our New York or Pittsburgh office. 🧠 You will... Lead learning strategy. Define what learners should be able to do and use learning science, language pedagogy, learner insights, and product data to translate those goals into priorities for the shared product roadmap. Build and test better ways to teach. Partner with Product, Design, Engineering, and Data to connect instruction, practice, assessment, and progression into a coherent learning experience. Define what success looks like, test ideas, and use the results to improve what we build. Make thoughtful use of AI. Guide teams in using AI to generate learning content and make learning more effective and personalized. Set quality standards and ensure AI outputs meet them. Develop learning design talent. Coach learning design managers and individual contributors to strengthen their craft, sharpen their product judgment, and turn pedagogical expertise into experiences learners enjoy. ✅ You have... Depth in language learning design: Experience designing consumer language learning products with proven impact at scale. Product sense and creative judgment. A feel for what makes a learning experience simple and motivating, and experience turning learning goals into roadmaps and leading cross-functional initiatives from concept through launch and iteration. People leadership: Experience leading multi‑disciplinary teams; experience managing managers and setting high bars for craft and delivery. Operational rigor: Proficiency in large-scale content operations, QA processes, and tooling to maintain quality across multiple languages; ideally, experience with human‑in‑the‑loop AI workflows. Outstanding communication: Clear, kind, and persuasive across audiences, including executive and cross‑functional. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences such as adaptive instruction, personalized practice, or conversational learning. Deep familiarity with Duolingo and thoughtful ideas for making it more effective and engaging. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $196,000 &mdash; $294,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
   },
   {
-   "id": "gh-intercom-8337122",
+   "id": "gh-intercom-8155306",
    "title": "Senior Customer Education Manager, Live Programs",
    "company": "Fin",
-   "location": "Dublin, Ireland; London, Greater London, England, United Kingdom",
-   "locationLabel": "Dublin, Ireland; London, Greater London, England, United Kingdom",
+   "location": "London, England; London, Greater London, England, United Kingdom",
+   "locationLabel": "London, England; London, Greater London, England, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
    "source": "Greenhouse · intercom",
    "sourceType": "employer",
-   "postedAt": "2026-10-30T16:51:32.000Z",
-   "firstSeen": "2026-12-05T07:59:01.782Z",
+   "postedAt": "2026-10-30T16:51:30.000Z",
+   "firstSeen": "2026-12-08T18:41:57.206Z",
    "score": 55,
    "tier": "fair",
    "reasons": [
@@ -4337,8 +4336,8 @@
    "id": "gh-okta-8407531",
    "title": "Director, Content Strategy & Messaging",
    "company": "Okta",
-   "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada; Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
-   "locationLabel": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada; Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
+   "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada; San Francisco, CA, United States",
+   "locationLabel": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada; San Francisco, CA, United States",
    "fit": "elsewhere",
    "remote": false,
    "url": "https://www.okta.com/company/careers/opportunity/8407531?gh_jid=8407531",
@@ -5031,6 +5030,36 @@
    "description": ""
   },
   {
+   "id": "ab-elevenlabs-84447286-6ea6-4c13-a7f2-4857baf11b48",
+   "title": "Content Operations - Audiobooks",
+   "company": "Elevenlabs",
+   "location": "United States; Spain; Brazil; United Kingdom; Canada",
+   "locationLabel": "Remote (United States; Spain; Brazil; United Kingdom; Canada)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48",
+   "source": "Ashby · elevenlabs",
+   "sourceType": "employer",
+   "postedAt": "2026-12-08T13:59:29.633Z",
+   "firstSeen": "2026-12-08T18:41:57.206Z",
+   "score": 39,
+   "tier": "fair",
+   "reasons": [
+    "Content operations / strategy"
+   ],
+   "skills": [
+    "Content operations",
+    "People management",
+    "Automation"
+   ],
+   "domains": [],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ ",
+   "description": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\n\nWe have expanded from voice into three main platforms:\n\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n\n - ElevenAPI gives developers access to our leading AI audio foundational models.\n\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\n\n\n\n\nHOW WE WORK\n\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n\n - AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n\n - Excellence everywhere: Everything we do should match the quality of our AI models.\n\n - Global team: We prioritize your talent, not your location.\n\n\n\n\nWHAT WE OFFER\n\n - Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n\n - Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n\n - Learning & development: ElevenLabs proactively supports professional development through an annual discretionary stipend.\n\n - Social travel: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n\n - Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n\n - Co-working: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\n\n\nABOUT THE ROLE \n\nProductions is the 'done for you' managed services wing of ElevenLabs made for creators and media businesses. We bring together our AI audio tools and human experts to unlock human-edited dubs, audiobooks, and more in 15+ languages directly on the ElevenLabs platform. \n\n \n\nHere are a few recent projects Productions has helped bring to life:\n\n - Dubbing for some of the world's biggest creators (DudePerfect, Lex Fridman, Andrew Huberman) and media businesses\n\n - Audiobook production for leading publishers and digital storytelling platforms \n\n - Voice creation, sound design, and other audio engineering services for ElevenLabs' largest customers\n\n - You can learn more about Productions here: https://elevenlabs.io/productions\n\n \n\n\nJOINING US IN CONTENT OPERATIONS, YOU WILL:\n\n - Own end-to-end project delivery of our Productions, from content intake to team staffing to timely project delivery\n\n - Own your own book of accounts and be the face of Productions in front of customers, scoping projects before kick off, answering adhoc queries, and growing contracts beyond their original value\n\n - Collaborate with Engineering, Operations and Language teams to improve our documentation, process and automation capabilities\n\n \n\n\nREQUIREMENTS\n\n - Project management – you’re a ruthless operator and thrive when trusted with many conflicting priorities\n\n - Commercial exposure - you have experience in a customer-facing role (e.g. CSM, account manager, Sales)\n\n - Pace - you enjoy operating in an early‑stage, high‑growth environment, including implementing new ideas and iterating quickly\n\n - Team collaboration - you’re skilled at collaborating across various functions and driving the best possible team outcome\n\n - Bonus points for:\n   \n   - Experience in Ops-heavy roles\n   \n   - Experience in the localization or audio production industry\n\n \n\n\nLOCATION\n\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in Bangalore, Dublin, London, New York, San Francisco, Tokyo, and Warsaw.\n\n#LI-Remote\n\n\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\n\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice https://elevenlabs.io/assets/pdf/candidate-privacy-notice.pdf."
+  },
+  {
    "id": "gh-stripe-8376773",
    "title": "Briefing Content Strategist",
    "company": "Stripe",
@@ -5222,6 +5251,36 @@
    "visaEvidence": "",
    "snippet": "Marcom is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all media and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring ma",
    "description": "Marcom is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all media and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing and commerce experiences. The AI Search Strategy team is part of Marcom Strategy and is dedicated to creating inspiring and personalized experiences that help customers discover Apple products, services, and software through AI search."
+  },
+  {
+   "id": "apple-200691417",
+   "title": "Head of Content Strategy, Sales Coach",
+   "company": "Apple (Sales and Business Development)",
+   "location": "Cupertino, United States of America",
+   "locationLabel": "Cupertino, United States of America",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://jobs.apple.com/en-us/details/200691417/head-of-content-strategy-sales-coach",
+   "source": "Apple · Technical Content Engineer, Claris (USA)",
+   "sourceType": "employer",
+   "postedAt": "2026-10-26T17:48:34.354Z",
+   "firstSeen": "2026-12-08T18:41:57.206Z",
+   "score": 34,
+   "tier": "fair",
+   "reasons": [
+    "Your search: Technical Content Engineer, Claris (USA)",
+    "Docs/content leadership",
+    "Sales/customer training"
+   ],
+   "skills": [
+    "Content strategy"
+   ],
+   "domains": [],
+   "pinned": true,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Imagine shaping how over 400,000 salespeople across 103 countries learn, connect, and share the Apple experience with customers every single day. Worldwide Channel Sales Programs (CSP) drives in-store sales across more than 50,000 points of sale worldwide. Together with our channel partners, we build an unmatched retail experience through store design, merchandising, demo technology, staffing, and the daily content t",
+   "description": "Imagine shaping how over 400,000 salespeople across 103 countries learn, connect, and share the Apple experience with customers every single day. Worldwide Channel Sales Programs (CSP) drives in-store sales across more than 50,000 points of sale worldwide. Together with our channel partners, we build an unmatched retail experience through store design, merchandising, demo technology, staffing, and the daily content that empowers every seller on the floor. We are looking for a Head of Content Strategy for Sales Coach, Apple's mobile engagement and learning platform for partner salespeople. Part content strategist, part creative leader, and part product owner, this role lives at the intersection of learning, culture, and mobile platform engagement. Your primary mission is driving active engagement: inspiring new sellers to open Sales Coach for the first time, and creating an experience so compelling that active users keep coming back. If you know how to build a modern content engine that feels like a feed people choose to watch rather than training they are assigned to complete, we want to talk to you."
   },
   {
    "id": "apple-200648818",
