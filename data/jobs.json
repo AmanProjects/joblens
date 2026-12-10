@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-09T11:37:26.218Z",
- "durationMs": 97493,
+ "generatedAt": "2026-12-10T03:15:29.445Z",
+ "durationMs": 58337,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,14 +20,14 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 118,
-  "rawMatches": 168,
+  "sourcesOk": 117,
+  "rawMatches": 166,
   "alertJobs": 47,
-  "kept": 82,
+  "kept": 81,
   "dropped": {
    "score": 57,
    "age": 15,
-   "dup": 14
+   "dup": 13
   }
  },
  "sources": [
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 87
   },
   {
    "source": "Ashby · huggingface",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 63
+   "ms": 81
   },
   {
    "source": "Ashby · jasper",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 106
+   "ms": 86
   },
   {
    "source": "Ashby · pitch",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 121
+   "ms": 94
   },
   {
    "source": "Ashby · speechify",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 115
+   "ms": 92
   },
   {
    "source": "Ashby · synthflow",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 41
   },
   {
    "source": "Ashby · together-ai",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 84
+   "ms": 98
   },
   {
    "source": "Ashby · typeface",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 99
+   "ms": 98
   },
   {
    "source": "Greenhouse · ampere",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 70
+   "ms": 42
   },
   {
    "source": "Greenhouse · atlassian",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 69
+   "ms": 44
   },
   {
    "source": "Greenhouse · booking",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 68
+   "ms": 39
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 68
+   "ms": 41
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 69
+   "ms": 49
   },
   {
    "source": "Greenhouse · deepmind",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 68
+   "ms": 44
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 69
+   "ms": 41
   },
   {
    "source": "Greenhouse · grammarly",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 68
+   "ms": 37
   },
   {
    "source": "Greenhouse · groq",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 75
+   "ms": 39
   },
   {
    "source": "Greenhouse · huggingface",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 121
+   "ms": 40
   },
   {
    "source": "Greenhouse · miro",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 40
   },
   {
    "source": "Greenhouse · mollie",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 76
+   "ms": 68
   },
   {
    "source": "Greenhouse · personio",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 70
+   "ms": 40
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 68
+   "ms": 80
   },
   {
    "source": "Greenhouse · sambanova",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 89
+   "ms": 43
   },
   {
    "source": "Greenhouse · shopify",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 64
+   "ms": 47
   },
   {
    "source": "Greenhouse · sifive",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 71
+   "ms": 52
   },
   {
    "source": "Greenhouse · spotify",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 47
   },
   {
    "source": "Greenhouse · transferwise",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 64
+   "ms": 40
   },
   {
    "source": "Greenhouse · udemy",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 121
+   "ms": 43
   },
   {
    "source": "Lever · kraken",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 51
+   "ms": 366
   },
   {
    "source": "Lever · mistral",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 51
+   "ms": 97
   },
   {
    "source": "Lever · scaler",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 52
+   "ms": 75
   },
   {
    "source": "Lever · simplilearn",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 261
+   "ms": 19
   },
   {
    "source": "Lever · unacademy",
@@ -293,7 +293,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 52
+   "ms": 108
   },
   {
    "source": "Lever · upgrad",
@@ -301,15 +301,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 183
+   "ms": 152
   },
   {
    "source": "Workday · Adobe",
    "ok": false,
-   "scanned": 20,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 23205
+   "ms": 19022
   },
   {
    "source": "Workday · AMD",
@@ -342,6 +342,14 @@
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
    "ms": 0
+  },
+  {
+   "source": "Workday · Autodesk",
+   "ok": false,
+   "scanned": 0,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 20080
   },
   {
    "source": "Workday · Blackbaud",
@@ -412,8 +420,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 18535
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 1
   },
   {
    "source": "Workday · Keysight",
@@ -453,7 +461,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 1
+   "ms": 0
   },
   {
    "source": "Workday · Microchip",
@@ -482,10 +490,10 @@
   {
    "source": "Workday · NVIDIA",
    "ok": false,
-   "scanned": 20,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 25680
+   "ms": 19146
   },
   {
    "source": "Workday · NXP",
@@ -636,315 +644,308 @@
    "ok": true,
    "scanned": 43,
    "found": 14,
-   "ms": 95
+   "ms": 63
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
    "scanned": 818,
    "found": 9,
-   "ms": 1246
+   "ms": 1117
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 8,
-   "ms": 1172
+   "ms": 739
   },
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 882,
+   "scanned": 877,
    "found": 7,
-   "ms": 550
+   "ms": 349
   },
   {
    "source": "Amazon",
    "ok": true,
-   "scanned": 281,
+   "scanned": 282,
    "found": 6,
-   "ms": 3904
+   "ms": 4023
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 160,
    "found": 6,
-   "ms": 5736
+   "ms": 5337
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
-   "scanned": 681,
+   "scanned": 683,
    "found": 5,
-   "ms": 1697
+   "ms": 1428
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
-   "scanned": 62,
+   "scanned": 63,
    "found": 5,
-   "ms": 125
+   "ms": 91
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
-   "scanned": 176,
+   "scanned": 179,
    "found": 5,
-   "ms": 289
+   "ms": 320
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
-   "scanned": 349,
+   "scanned": 350,
    "found": 4,
-   "ms": 192
-  },
-  {
-   "source": "Greenhouse · datadog",
-   "ok": true,
-   "scanned": 395,
-   "found": 4,
-   "ms": 932
+   "ms": 104
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 343,
+   "scanned": 347,
    "found": 4,
-   "ms": 700
+   "ms": 658
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 571
+   "ms": 334
   },
   {
    "source": "Ashby · writer",
    "ok": true,
-   "scanned": 47,
+   "scanned": 48,
    "found": 3,
-   "ms": 53
+   "ms": 32
+  },
+  {
+   "source": "Greenhouse · datadog",
+   "ok": true,
+   "scanned": 390,
+   "found": 3,
+   "ms": 508
   },
   {
    "source": "Lever · palantir",
    "ok": true,
-   "scanned": 308,
+   "scanned": 309,
    "found": 3,
-   "ms": 651
+   "ms": 373
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 134,
    "found": 2,
-   "ms": 237
-  },
-  {
-   "source": "Greenhouse · n26",
-   "ok": true,
-   "scanned": 27,
-   "found": 2,
-   "ms": 135
+   "ms": 190
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
-   "scanned": 180,
+   "scanned": 184,
    "found": 2,
-   "ms": 207
+   "ms": 183
+  },
+  {
+   "source": "Greenhouse · twilio",
+   "ok": true,
+   "scanned": 110,
+   "found": 2,
+   "ms": 255
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 2,
-   "ms": 827
+   "ms": 863
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 32,
    "found": 2,
-   "ms": 648
+   "ms": 765
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
-   "scanned": 80,
+   "scanned": 81,
    "found": 2,
-   "ms": 728
+   "ms": 658
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
-   "scanned": 109,
+   "scanned": 110,
    "found": 1,
-   "ms": 154
+   "ms": 80
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
-   "scanned": 90,
+   "scanned": 89,
    "found": 1,
-   "ms": 139
+   "ms": 73
   },
   {
    "source": "Ashby · elevenlabs",
    "ok": true,
-   "scanned": 86,
+   "scanned": 87,
    "found": 1,
-   "ms": 70
+   "ms": 108
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 63,
    "found": 1,
-   "ms": 67
+   "ms": 98
   },
   {
    "source": "Ashby · notion",
    "ok": true,
-   "scanned": 172,
+   "scanned": 171,
    "found": 1,
-   "ms": 270
+   "ms": 139
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 146,
    "found": 1,
-   "ms": 123
+   "ms": 74
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
    "scanned": 234,
    "found": 1,
-   "ms": 316
+   "ms": 124
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 186,
+   "scanned": 183,
    "found": 1,
-   "ms": 821
+   "ms": 379
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
-   "scanned": 156,
+   "scanned": 155,
    "found": 1,
-   "ms": 253
+   "ms": 274
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 319,
    "found": 1,
-   "ms": 283
+   "ms": 326
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
-   "scanned": 102,
+   "scanned": 100,
    "found": 1,
-   "ms": 136
+   "ms": 125
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
    "scanned": 545,
    "found": 1,
-   "ms": 1382
+   "ms": 1192
   },
   {
    "source": "Greenhouse · coursera",
    "ok": true,
-   "scanned": 44,
+   "scanned": 45,
    "found": 1,
-   "ms": 105
+   "ms": 76
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
-   "scanned": 144,
+   "scanned": 147,
    "found": 1,
-   "ms": 417
+   "ms": 291
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
-   "scanned": 232,
+   "scanned": 233,
    "found": 1,
-   "ms": 571
+   "ms": 548
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
-   "scanned": 235,
+   "scanned": 234,
    "found": 1,
-   "ms": 726
+   "ms": 457
   },
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
-   "scanned": 82,
+   "scanned": 79,
    "found": 1,
-   "ms": 152
+   "ms": 168
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 737,
+   "scanned": 736,
    "found": 1,
-   "ms": 866
-  },
-  {
-   "source": "Greenhouse · twilio",
-   "ok": true,
-   "scanned": 100,
-   "found": 1,
-   "ms": 300
+   "ms": 897
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 357,
+   "scanned": 358,
    "found": 1,
-   "ms": 366
+   "ms": 441
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 41,
    "found": 1,
-   "ms": 370
+   "ms": 701
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 17,
    "found": 1,
-   "ms": 207
+   "ms": 82
   },
   {
    "source": "Lever · zeta",
    "ok": true,
    "scanned": 38,
    "found": 1,
-   "ms": 347
+   "ms": 180
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 343,
+   "ms": 256,
    "samples": []
   },
   {
@@ -952,7 +953,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 380,
+   "ms": 215,
    "samples": []
   },
   {
@@ -960,7 +961,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 39,
+   "ms": 91,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -971,9 +972,9 @@
   {
    "source": "Ashby · cognition",
    "ok": true,
-   "scanned": 129,
+   "scanned": 132,
    "found": 0,
-   "ms": 60,
+   "ms": 47,
    "samples": [
     "Technical Recruiter - Japan",
     "General Application - Cognition",
@@ -986,33 +987,33 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 26,
+   "ms": 18,
    "samples": []
   },
   {
    "source": "Ashby · deepl",
    "ok": true,
-   "scanned": 8,
+   "scanned": 7,
    "found": 0,
-   "ms": 91,
+   "ms": 24,
    "samples": [
     "Machine Learning Engineering Manager ",
     "Software Engineer | Identity and Access Management | Full-Stack",
     "Staff Platform Engineer",
-    "Director, Americas Marketing"
+    "Staff Site Reliability Engineer - Sovereign Cloud"
    ]
   },
   {
    "source": "Ashby · langchain",
    "ok": true,
-   "scanned": 104,
+   "scanned": 106,
    "found": 0,
-   "ms": 94,
+   "ms": 50,
    "samples": [
     "Web Lead",
     "Enterprise Account Executive (San Francisco Bay Area)",
-    "Senior Frontend Engineer, AI Observability & Evals Platform ",
-    "Software Engineering Manager, AI Observability & Evals Platform (NY)"
+    "JavaScript Engineer (Open Source Team) ",
+    "Senior Frontend Engineer, AI Observability & Evals Platform "
    ]
   },
   {
@@ -1020,7 +1021,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 63,
+   "ms": 106,
    "samples": []
   },
   {
@@ -1028,7 +1029,7 @@
    "ok": true,
    "scanned": 31,
    "found": 0,
-   "ms": 83,
+   "ms": 36,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1041,7 +1042,7 @@
    "ok": true,
    "scanned": 81,
    "found": 0,
-   "ms": 81,
+   "ms": 43,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1054,7 +1055,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 64,
+   "ms": 74,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1062,9 +1063,9 @@
   {
    "source": "Ashby · parloa",
    "ok": true,
-   "scanned": 41,
+   "scanned": 40,
    "found": 0,
-   "ms": 79,
+   "ms": 37,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Partner Sales Manager - Technology",
@@ -1075,14 +1076,14 @@
   {
    "source": "Ashby · pinecone",
    "ok": true,
-   "scanned": 9,
+   "scanned": 10,
    "found": 0,
-   "ms": 36,
+   "ms": 26,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
     "Senior/Staff Software Engineer, Search & Retrieval Infrastructure",
-    "Enterprise Product Marketing Manager (Staff)"
+    "Senior Site Reliability Engineer"
    ]
   },
   {
@@ -1090,7 +1091,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 115,
+   "ms": 22,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
@@ -1101,9 +1102,9 @@
   {
    "source": "Ashby · ramp",
    "ok": true,
-   "scanned": 187,
+   "scanned": 188,
    "found": 0,
-   "ms": 241,
+   "ms": 85,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1114,9 +1115,9 @@
   {
    "source": "Ashby · replit",
    "ok": true,
-   "scanned": 37,
+   "scanned": 38,
    "found": 0,
-   "ms": 96,
+   "ms": 38,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Engineering Manager, Mobile",
@@ -1129,7 +1130,7 @@
    "ok": true,
    "scanned": 39,
    "found": 0,
-   "ms": 83,
+   "ms": 54,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1140,9 +1141,9 @@
   {
    "source": "Ashby · sierra",
    "ok": true,
-   "scanned": 200,
+   "scanned": 198,
    "found": 0,
-   "ms": 204,
+   "ms": 65,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1153,9 +1154,9 @@
   {
    "source": "Ashby · snyk",
    "ok": true,
-   "scanned": 34,
+   "scanned": 36,
    "found": 0,
-   "ms": 74,
+   "ms": 35,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1166,9 +1167,9 @@
   {
    "source": "Ashby · supabase",
    "ok": true,
-   "scanned": 79,
+   "scanned": 80,
    "found": 0,
-   "ms": 113,
+   "ms": 57,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1179,9 +1180,9 @@
   {
    "source": "Ashby · synthesia",
    "ok": true,
-   "scanned": 21,
+   "scanned": 19,
    "found": 0,
-   "ms": 151,
+   "ms": 22,
    "samples": [
     "Staff SecOps Security Engineer ",
     "Enterprise Account Executive",
@@ -1192,9 +1193,9 @@
   {
    "source": "Ashby · temporal",
    "ok": true,
-   "scanned": 98,
+   "scanned": 97,
    "found": 0,
-   "ms": 75,
+   "ms": 105,
    "samples": [
     "Technical Executive Communications, Senior Manager",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1207,7 +1208,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 73,
+   "ms": 14,
    "samples": []
   },
   {
@@ -1215,7 +1216,7 @@
    "ok": true,
    "scanned": 2,
    "found": 0,
-   "ms": 87,
+   "ms": 49,
    "samples": [
     "Global Account Manager",
     "Lead Solutions Engineer"
@@ -1224,14 +1225,14 @@
   {
    "source": "Greenhouse · airtable",
    "ok": true,
-   "scanned": 9,
+   "scanned": 12,
    "found": 0,
-   "ms": 86,
+   "ms": 127,
    "samples": [
+    "Account Executive, Corporate",
     "Account Executive, Corporate ",
-    "Business Development Representative",
-    "Customer Success Manager",
-    "Customer Success Manager (London)"
+    "Account Executive, Strategic",
+    "Business Development Representative"
    ]
   },
   {
@@ -1239,7 +1240,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 84,
+   "ms": 53,
    "samples": [
     "Associate, Phone Support - DACH ",
     "CRM Campaign Manager",
@@ -1250,22 +1251,22 @@
   {
    "source": "Greenhouse · brex",
    "ok": true,
-   "scanned": 264,
+   "scanned": 271,
    "found": 0,
-   "ms": 171,
+   "ms": 174,
    "samples": [
-    "Accounting Partnerships Manager",
-    "Accounting Partnerships Manager",
-    "Account Manager I",
-    "AI Engineer, Ecosystem"
+    "Account Executive, Mid Market",
+    "Account Executive, Mid Market",
+    "Account Executive, Mid Market",
+    "Account Executive, Mid Market"
    ]
   },
   {
    "source": "Greenhouse · celonis",
    "ok": true,
-   "scanned": 241,
+   "scanned": 243,
    "found": 0,
-   "ms": 279,
+   "ms": 220,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1276,9 +1277,9 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 255,
+   "scanned": 253,
    "found": 0,
-   "ms": 772,
+   "ms": 391,
    "samples": [
     "Acceleration Programs Intern",
     "Accounting Intern",
@@ -1291,7 +1292,7 @@
    "ok": true,
    "scanned": 47,
    "found": 0,
-   "ms": 114,
+   "ms": 111,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1302,9 +1303,9 @@
   {
    "source": "Greenhouse · dataiku",
    "ok": true,
-   "scanned": 23,
+   "scanned": 21,
    "found": 0,
-   "ms": 103,
+   "ms": 105,
    "samples": [
     "Analytics Engineer",
     "Business Development Representative",
@@ -1315,9 +1316,9 @@
   {
    "source": "Greenhouse · dropbox",
    "ok": true,
-   "scanned": 83,
+   "scanned": 92,
    "found": 0,
-   "ms": 264,
+   "ms": 207,
    "samples": [
     "Account Executive",
     "APJ Communications Lead",
@@ -1330,7 +1331,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 88,
+   "ms": 49,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1341,9 +1342,9 @@
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 362,
+   "scanned": 354,
    "found": 0,
-   "ms": 951,
+   "ms": 967,
    "samples": [
     "Account Executive Public Sector",
     "Analytics Engineer, HR Analytics",
@@ -1354,22 +1355,22 @@
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 125,
+   "scanned": 127,
    "found": 0,
-   "ms": 410,
+   "ms": 281,
    "samples": [
     "AI Staff Application Security Engineer | Germany | Remote",
     "AI Staff Application Security Engineer | Ireland | Remote",
     "AI Staff Application Security Engineer | Spain | Remote",
-    "AI Staff Application Security Engineer | UK | Remote"
+    "AI Staff Application Security Engineer | Sweden | Remote"
    ]
   },
   {
    "source": "Greenhouse · gusto",
    "ok": true,
-   "scanned": 81,
+   "scanned": 80,
    "found": 0,
-   "ms": 154,
+   "ms": 130,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Channel Partnerships Manager, Investor Ecosystems (VC & PE)",
@@ -1380,9 +1381,9 @@
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 347,
+   "scanned": 350,
    "found": 0,
-   "ms": 219,
+   "ms": 178,
    "samples": [
     "Accounts Payable Specialist",
     "AI Video Creative (All Genders) ",
@@ -1393,9 +1394,9 @@
   {
    "source": "Greenhouse · lightmatter",
    "ok": true,
-   "scanned": 84,
+   "scanned": 86,
    "found": 0,
-   "ms": 124,
+   "ms": 74,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1406,9 +1407,9 @@
   {
    "source": "Greenhouse · lucidsoftware",
    "ok": true,
-   "scanned": 20,
+   "scanned": 18,
    "found": 0,
-   "ms": 108,
+   "ms": 54,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Experience Intern - Part-Time ",
@@ -1419,9 +1420,9 @@
   {
    "source": "Greenhouse · mixpanel",
    "ok": true,
-   "scanned": 40,
+   "scanned": 43,
    "found": 0,
-   "ms": 131,
+   "ms": 130,
    "samples": [
     "Business Development Associate",
     "Customer Engineer",
@@ -1432,9 +1433,9 @@
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
-   "scanned": 432,
+   "scanned": 440,
    "found": 0,
-   "ms": 823,
+   "ms": 799,
    "samples": [
     "2027 - AI and People Transformation Intern, NYC",
     "2027 - Finance Intern, San Francisco",
@@ -1445,9 +1446,9 @@
   {
    "source": "Greenhouse · monzo",
    "ok": true,
-   "scanned": 64,
+   "scanned": 69,
    "found": 0,
-   "ms": 185,
+   "ms": 84,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1456,11 +1457,24 @@
    ]
   },
   {
+   "source": "Greenhouse · n26",
+   "ok": true,
+   "scanned": 27,
+   "found": 0,
+   "ms": 47,
+   "samples": [
+    "AFC Operations Team Lead (Italian Speaker)",
+    "Business Audit Manager",
+    "Complaints Project Manager - Fluent German",
+    "Complaints Project Manager - Fluent German"
+   ]
+  },
+  {
    "source": "Greenhouse · netskope",
    "ok": true,
-   "scanned": 139,
+   "scanned": 140,
    "found": 0,
-   "ms": 173,
+   "ms": 211,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1473,7 +1487,7 @@
    "ok": true,
    "scanned": 40,
    "found": 0,
-   "ms": 353,
+   "ms": 127,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
@@ -1486,7 +1500,7 @@
    "ok": true,
    "scanned": 52,
    "found": 0,
-   "ms": 210,
+   "ms": 171,
    "samples": [
     "Account Manager - Boston",
     "Account Manager (US)",
@@ -1497,9 +1511,9 @@
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
-   "scanned": 449,
+   "scanned": 457,
    "found": 0,
-   "ms": 564,
+   "ms": 536,
    "samples": [
     "パートナーセールスマネージャー",
     "Account Executive, Air Force",
@@ -1512,7 +1526,7 @@
    "ok": true,
    "scanned": 313,
    "found": 0,
-   "ms": 466,
+   "ms": 491,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
@@ -1523,9 +1537,9 @@
   {
    "source": "Greenhouse · scaleai",
    "ok": true,
-   "scanned": 160,
+   "scanned": 161,
    "found": 0,
-   "ms": 161,
+   "ms": 140,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1538,7 +1552,7 @@
    "ok": true,
    "scanned": 78,
    "found": 0,
-   "ms": 127,
+   "ms": 114,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1551,7 +1565,7 @@
    "ok": true,
    "scanned": 27,
    "found": 0,
-   "ms": 99,
+   "ms": 61,
    "samples": [
     "Account Executive",
     "Commercial Account Executive III",
@@ -1562,9 +1576,9 @@
   {
    "source": "Greenhouse · tenstorrent",
    "ok": true,
-   "scanned": 145,
+   "scanned": 144,
    "found": 0,
-   "ms": 113,
+   "ms": 80,
    "samples": [
     "Accounting Manager ",
     "AI Accelerator Architect",
@@ -1575,9 +1589,9 @@
   {
    "source": "Greenhouse · toast",
    "ok": true,
-   "scanned": 273,
+   "scanned": 275,
    "found": 0,
-   "ms": 268,
+   "ms": 233,
    "samples": [
     "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
     "Android Software Engineer",
@@ -1588,9 +1602,9 @@
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
-   "scanned": 87,
+   "scanned": 86,
    "found": 0,
-   "ms": 130,
+   "ms": 106,
    "samples": [
     "Applied Data Scientist Expert ",
     "Applied Security Researcher",
@@ -1603,7 +1617,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 90,
+   "ms": 61,
    "samples": [
     "Developer Advocate",
     "Director, HR",
@@ -1616,7 +1630,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 61,
+   "ms": 626,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1629,7 +1643,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 226,
+   "ms": 112,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1642,15 +1656,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 257,
+   "ms": 96,
    "samples": []
   },
   {
    "source": "Lever · meesho",
    "ok": true,
-   "scanned": 62,
+   "scanned": 63,
    "found": 0,
-   "ms": 368,
+   "ms": 650,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1663,7 +1677,7 @@
    "ok": true,
    "scanned": 189,
    "found": 0,
-   "ms": 1078,
+   "ms": 221,
    "samples": [
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
     "Ad Sales (KAM) -Manager/ Senior Manager - Paytm Ads - Bangalore",
@@ -1674,23 +1688,21 @@
   {
    "source": "Lever · spotify",
    "ok": true,
-   "scanned": 1,
+   "scanned": 0,
    "found": 0,
-   "ms": 247,
-   "samples": [
-    "AV Engineer - Platform"
-   ]
+   "ms": 489,
+   "samples": []
   },
   {
    "source": "Microsoft",
    "ok": true,
    "scanned": 45,
    "found": 0,
-   "ms": 9752,
+   "ms": 28499,
    "samples": [
+    "Software Engineer 2",
     "Software Engineer",
     "Software Engineering",
-    "Software Engineer II",
     "Senior Software Engineer"
    ]
   },
@@ -1699,7 +1711,7 @@
    "ok": true,
    "scanned": 23,
    "found": 0,
-   "ms": 844,
+   "ms": 891,
    "samples": [
     "Senior Security Engineer - Incident Response (Open to remote across ANZ)",
     "Executive Operations, COO",
@@ -1712,20 +1724,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 673,
+   "ms": 685,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Experian",
    "ok": true,
-   "scanned": 82,
+   "scanned": 81,
    "found": 0,
-   "ms": 727,
+   "ms": 670,
    "samples": [
     "Commercial Counsel",
     "Senior .NET Software Engineer",
     "Senior Product Manager",
-    "Senior Program Manager, Client Operations"
+    "Lead Data Engineer – Scores & Attributes"
    ]
   },
   {
@@ -1733,7 +1745,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 639,
+   "ms": 644,
    "samples": []
   },
   {
@@ -1741,7 +1753,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 559,
+   "ms": 587,
    "samples": []
   },
   {
@@ -1749,7 +1761,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 580,
+   "ms": 636,
    "samples": []
   },
   {
@@ -1757,7 +1769,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 648,
+   "ms": 705,
    "samples": []
   },
   {
@@ -1765,7 +1777,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 652,
+   "ms": 621,
    "samples": []
   },
   {
@@ -1773,20 +1785,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 586,
+   "ms": 632,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Ubisoft2",
    "ok": true,
-   "scanned": 127,
+   "scanned": 131,
    "found": 0,
-   "ms": 734,
+   "ms": 695,
    "samples": [
-    "Spécialiste Fiabilité outils et infrastructures - TGQF",
-    "Voice Designer - Far Cry",
-    "Concepteur·trice de voix - Far Cry",
-    "Data Steward Financial Planning (H/F/NB)"
+    "Cloud Security Specialist",
+    "Spécialiste sécurité infonuagique",
+    "Security Specialist",
+    "Spécialiste sécurité"
    ]
   },
   {
@@ -1794,7 +1806,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 629,
+   "ms": 718,
    "samples": []
   },
   {
@@ -1802,27 +1814,14 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 627,
+   "ms": 667,
    "samples": []
-  },
-  {
-   "source": "Workday · Autodesk",
-   "ok": true,
-   "scanned": 6,
-   "found": 0,
-   "ms": 29957,
-   "samples": [
-    "Technical Adoption Specialist, Civil 3D, French speaking",
-    "Technical Adoption Specialist, Civil 3D, French speaking",
-    "Subject Matter Expert (SME), Architecture & AI Workflows",
-    "Business Development Representative"
-   ]
   }
  ],
  "directSearch": [
   {
    "name": "Autodesk",
-   "blocked": false,
+   "blocked": true,
    "links": [
     {
      "label": "Docs & writing",
@@ -3494,39 +3493,6 @@
    "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Principal, Product Learning & Development About the job This position is needed to bring our AI first PDLC vision to life and build the capability our product organization needs to deliver it. Reporting to the Director of Product Strategy & Operations, this role owns how our PMs get better at their craft, and how they learn to do that craft with AI. You'll build the competency model and curriculum that define \"how we do product here,\" then go beyond curriculum by designing and shipping the internal tooling (prompt libraries, agents, PRD generators) that makes a PM measurably faster and sharper. You'll bring our AI first PDLC vision to life, partnering with product and engineering leaders to find where AI genuinely changes the work, and coaching the org through the change. Responsibilities We are looking for a leader who brings product, learning, and hands on AI expertise to help: Design and deliver the PM Academy, covering onboarding and ongoing curriculum across PRD writing, discovery, prioritization, roadmapping, and stakeholder influence, each taught with AI in the workflow. Design and help build and facilitate adoption of \"PM in a box\": ship internal AI tooling such as prompt libraries, agents, and PRD and research generators, as products with users, feedback loops, and adoption targets. Bring the AI first PDLC vision to life and execute against it, partnering with Product leaders to map current workflows and identify the AI and automation opportunities worth pursuing. Run cohort programs for new PMs and newly promoted PM managers, and design tailored programming for different parts of the organization rather than one generic track. Curate the internal playbooks, templates, and documentation that carry \"how we do product here,\" and keep them current as practice changes. Facilitate workshops, office hours, and 1:1 coaching for PMs and PM leaders, building the credibility to coach senior people. Drive AI adoption across the PM org through a champion network that surfaces use cases from inside each team. Measure impact against baselines captured before rollout. Qualifications Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! *Required: Bachelor’s degree in Business, Computer Science, a related field or equivalent practical experience. 8+ years of experience across product management, consulting, program management, L&D or enablement Experience leading programs or product operations for B2B SaaS, PaaS or equivalent Outstanding written and verbal communication that drives executional impact at scale, distilling complex detail into an executive narrative, and explaining technical concepts to audiences without technical backgrounds. Strong facilitation, and the ability to build trust and exchange ideas across organizational boundaries in service of a broader goal. Excellent problem solving and organizational skills. Ability to thrive in a fast paced, evolving, ambiguous environment, with a default to action in order to adapt quickly to changing priorities and requirements. Desired: Master’s in computer science or engineering or business administration Hands on experience building AI agents, automated workflows, and internal tooling. Experience leading change management in B2B SaaS Location This role will be remote and based in the USA. Travel We prioritize connection and opportunities to build relationships with our customers and each other. For this role, approximately 5-10% travel is anticipated to help you connect in-person in a meaningful way. What We Offer Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location. Compensation *Please note the salary range information provided applies only to candidates residing in California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont, Washington D.C., and Washington State due to local requirements. Compensation for candidates in other locations will be discussed during the hiring process. Please note that hiring for this role is not restricted to the locations listed above. The estimated pay ranges for this role are as follows: Based in Colorado, Hawaii, Illinois, Maryland (outside of the DC area), Massachusetts, Minnesota, or Vermont: : $192,560 - $ 240,700 Based in New York (outside of the New York City area), New Jersey (outside of the New York City area), Washington State (outside of the Seattle area), Washington D.C., Washington D.C. area, Maryland, or California (outside of the San Francisco Bay area): $203,920 - $254,900 Based in California (within the Sa"
   },
   {
-   "id": "gh-n26-8417496",
-   "title": "Conversational Banking : Conversation Designer",
-   "company": "N26",
-   "location": "Berlin; Barcelona, Barcelona, Spain",
-   "locationLabel": "Berlin; Barcelona, Barcelona, Spain · visa sponsorship",
-   "fit": "global-visa",
-   "remote": false,
-   "url": "https://n26.com/en-eu/careers/positions/8417496?gh_jid=8417496",
-   "source": "Greenhouse · n26",
-   "sourceType": "employer",
-   "postedAt": "2026-12-03T15:22:44.000Z",
-   "firstSeen": "2026-12-09T11:37:26.218Z",
-   "score": 70,
-   "tier": "good",
-   "reasons": [
-    "AI content/knowledge title",
-    "Visa sponsorship offered"
-   ],
-   "skills": [
-    "GenAI / LLM",
-    "RAG / knowledge for AI",
-    "Automation"
-   ],
-   "domains": [
-    "ai"
-   ],
-   "pinned": false,
-   "visa": "yes",
-   "visaEvidence": "s of diverse nationalities, experiences, and backgrounds. A relocation package with visa support for those who need it. Who we are N26 has",
-   "snippet": "About the opportunity Please note: This role is based exclusively in our Barcelona office, and we are only able to consider candidates located in or willing to relocate to Barcelona. Conversational Banking is how N26 lets customers get things done by saying what they need, instead of hunting for the right menu. The aim is banking that fits around life: one intelligence across every channel, and a human when it matter",
-   "description": "About the opportunity Please note: This role is based exclusively in our Barcelona office, and we are only able to consider candidates located in or willing to relocate to Barcelona. Conversational Banking is how N26 lets customers get things done by saying what they need, instead of hunting for the right menu. The aim is banking that fits around life: one intelligence across every channel, and a human when it matters. We build that intelligence in house, and it is moving from answering questions to acting on them. Picture a customer who reports a lost card by voice note and has it sorted in the same chat. Or one who starts on the web, carries on in the app and finishes on a call without repeating a word, with a person who already knows the story. That is what we are building: today mostly in the app's chat, next across web, voice, email, social, messaging apps and, in time, the AI assistants customers already use. Whether customers trust the N26 AI Assistant comes down to what it says and how it says it. A correct answer that reads like a pasted article fails. So does a friendly answer that is wrong, or a handoff that makes the customer start again. As Conversation Designer, you design those conversations and keep the knowledge behind them ready for AI. Your work reaches customers in five languages, across more than 26 million interactions a year. This is a hands on, mid level role. You own the conversation design for a defined set of customer journeys from brief to measured result, with guidance from the Senior Product Manager for Platforms and Knowledge Bases. You work daily with product managers, AI engineers, the knowledge team, Legal and Compliance, and you use AI tools such as Claude Code, scripts and prompt libraries to take the repetitive work out of writing. In this role, you will Design the conversation for your journeys. Take a defined set of high volume customer journeys, from fixing a lost card to setting up a new product, from brief to live: sample dialogues, clarifying questions, confirmations, and the wording for when the assistant cannot help. The test: the customer gets it done in the conversation, not a link to an article. Make our knowledge ready for AI. Write and restructure support content so people and the assistant can both use it, with one source of truth per topic: remove duplicates, manage market and plan variants, and keep agent only content separate from what customers see. Use clear chunks, plain language, accurate metadata and tags, and keep the shared vocabulary for your journeys up to date, including the words customers actually use. Keep it current as products and policies change. Automate the repetitive work. Run and improve the team's AI writing workflows (Claude Code, scripts and prompt libraries) to draft, refactor and check content at scale. You review what the tools produce and stay accountable for what ships. Keep one voice everywhere. Apply the assistant's persona and tone on every channel and in every language we serve, writing plainly enough to survive translation. Keep the Quick Texts and handoff briefings our human agents use consistent with what the assistant says, and prepare content packages for localization. Carry the design to new channels and inputs. As voice, email, social, messaging apps and customers' own AI assistants come onto the same intelligence, adapt the conversation to each one, and to what customers send: voice notes, photos and documents. A spoken turn, a public reply on social and an answer read by another AI each need a different design. Design for continuity and proactive help. Write the moments where a conversation is picked up later or on another channel, and the ones where N26 reaches out first, so nobody repeats themselves or wonders why we got in touch. Design the moments that build trust. Shape what the assistant says when it acts for a customer, reaches its limit or brings in a person, so the customer stays in control and always knows what happens next. Agree with Legal and Compliance which answers must use approved wording and which the assistant can phrase in its own words. Work with them on accessibility, vulnerable customers and local rules such as Spain's customer service law. Learn from real conversations. Review assistant and agent conversations, find where customers get stuck or come back, and turn that into content fixes, design changes, and test question sets. Report the effect of your work on resolution, repeat contact and satisfaction, and propose what to change next. Get launches ready. Take briefs from product managers and designers, run the review cycle with Product, Legal and subject matter experts, and make sure customers can ask the assistant about a new feature on the day it goes live. Improve how content gets made. Work with the product teams behind your journeys to agree on how content is requested, reviewed and updated, so the conversation stays consistent from start to finish. What you need to be successful Three or more years in AI conversation design, content design, UX writing or technical writing, including hands on work on a chatbot, voice or AI assistant that real customers used. A portfolio or work samples that show your thinking: sample dialogues, before and after content, and what changed for users. A solid grasp of conversation design fundamentals (persona, tone, turn taking, pacing, repair) and how to apply them to LLM generated responses, not only scripted flows. Hands on experience using LLMs such as Claude or ChatGPT for content work: writing and refining prompts, checking output critically, and using scripts or automation to remove repetitive tasks. A working understanding of retrieval augmented generation (RAG) and why structure, chunking, metadata and tagging decide whether the right answer is found. Comfort with evidence: you can read a dashboard and a set of transcripts and turn both into a clear proposal. Experience taking content through review with Legal, Compliance or"
-  },
-  {
    "id": "gh-datacamp-8457089",
    "title": "Curriculum Manager - Microsoft Power Platform & Copilot",
    "company": "DataCamp",
@@ -3634,7 +3600,7 @@
    "visa": "yes",
    "visaEvidence": "les may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visa",
    "snippet": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's sales organization is growing quickly across segments, ",
-   "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's sales organization is growing quickly across segments, industries, and geographies, and enablement needs to be reinvented to keep up. We are looking for a Head of Enablement Experience & Innovation to build the next generation of enablement with a Claude-first approach: hyper-personalized for each seller, delivered in the flow of work, and measured by what it changes. Most sales enablement still runs on courses, content libraries, and one-size-fits-all programs. You will start instead from what Claude makes possible: understanding what sellers need, designing experiences around their role, tenure, and live deals, and bringing the right guidance into the tools where they already work. This is a rare chance to define what enablement looks like when it is built on the product we sell. This is a leadership role for an innovator with deep expertise in using AI for enablement and a background in user experience design, product management, or workflow design. You have shipped experiences at scale and can show that people used them and performed better. You will start as an individual contributor, set direction, and build a team over time, staying close enough to the field to know when something is not working. Key responsibilities: Set the vision and roadmap for a Claude-first approach to enablement, deciding what to build, what to retire, and how enablement is designed and delivered Use Claude to tailor learning to each seller's role, tenure, and live deals Design workflows that bring guidance to sellers in the tools they already use, at the moment they need it Lead the learning platform, enablement tools, playbooks, and content hub, using Claude to keep knowledge accurate, current, and easy to find Run enablement like a product: lead discovery with sellers and sales leaders, work with engineering and design, and test on live deals before scaling Track adoption and the impact on ramp time, win rate, and attainment, and act on what the data shows Partner with Sales Leadership, Revenue Operations, Product, Marketing, and the wider Sales Enablement team so that programs, systems, and workflows feel like one experience Run fast experiments with new Claude capabilities, scale what works, and set clear standards for responsible AI use and data governance in enablement Minimum qualifications: Deep, hands-on expertise using AI to design and deliver enablement or learning at scale, such as personalized learning, AI coaching, or guidance in daily workflows Background in user experience design, product management, or workflow design, applied to enablement, learning, or sales tools Have led the design and launch of a product or learning experience at scale, and can show how adoption and results changed Have worked directly with senior sales leaders and frontline managers to secure sponsorship for change, including holding a position constructively when they disagreed Have tested and improved programs with sellers and sales leaders before scaling them Have defined and tracked adoption and impact measures that go beyond completion and satisfaction scores Have run programs across multiple geographies, segments, or roles Preferred qualifications: Experience building and leading a team of senior enablement professionals, and comfort delivering hands-on until you have one A clear, experience-based view of why learning programs often fail to change how sellers work Prior experience in a sales or customer-facing role Experience at an AI company or an enterprise technology company during a period of rapid sales team scaling Hands-on experience building with Claude or similar AI tools to personalize learning or improve how people find knowledge Clear written and spoken communication with executive audiences Experience selecting and running learning platforms and enablement tools The annual compensation range for this role is listed below. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $310,000 &mdash; $360,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from "
+   "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic's sales organization is growing quickly across segments, industries, and geographies, and enablement needs to be reinvented to keep up. We are looking for a Head of Enablement Experience & Innovation to build the next generation of enablement with a Claude-first approach: hyper-personalized for each seller, delivered in the flow of work, and measured by what it changes. Most sales enablement still runs on courses, content libraries, and one-size-fits-all programs. You will start instead from what Claude makes possible: understanding what sellers need, designing experiences around their role, tenure, and live deals, and bringing the right guidance into the tools where they already work. This is a rare chance to define what enablement looks like when it is built on the product we sell. This is a leadership role for an innovator with deep expertise in using AI for enablement and a background in user experience design, product management, or workflow design. You have shipped experiences at scale and can show that people used them and performed better. You will start as an individual contributor, set direction, and build a team over time, staying close enough to the field to know when something is not working. Key responsibilities: Set the vision and roadmap for a Claude-first approach to enablement, deciding what to build, what to retire, and how enablement is designed and delivered Use Claude to tailor learning to each seller's role, tenure, and live deals Design workflows that bring guidance to sellers in the tools they already use, at the moment they need it Lead the learning platform, enablement tools, playbooks, and content hub, using Claude to keep knowledge accurate, current, and easy to find Run enablement like a product: lead discovery with sellers and sales leaders, work with engineering and design, and test on live deals before scaling Track adoption and the impact on ramp time, win rate, and attainment, and act on what the data shows Partner with Sales Leadership, Revenue Operations, Product, Marketing, and the wider Sales Enablement team so that programs, systems, and workflows feel like one experience Run fast experiments with new Claude capabilities, scale what works, and set clear standards for responsible AI use and data governance in enablement Minimum qualifications: Deep, hands-on expertise using AI to design and deliver enablement or learning at scale, such as personalized learning, AI coaching, or guidance in daily workflows Background in user experience design, product management, or workflow design, applied to enablement, learning, or sales tools Have led the design and launch of a product or learning experience at scale, and can show how adoption and results changed Have worked directly with senior sales leaders and frontline managers to secure sponsorship for change, including holding a position constructively when they disagreed Have tested and improved programs with sellers and sales leaders before scaling them Have defined and tracked adoption and impact measures that go beyond completion and satisfaction scores Have run programs across multiple geographies, segments, or roles Preferred qualifications: Experience building and leading a team of senior enablement professionals, and comfort delivering hands-on until you have one A clear, experience-based view of why learning programs often fail to change how sellers work Prior experience in a sales or customer-facing role Experience at an AI company or an enterprise technology company during a period of rapid sales team scaling Hands-on experience building with Claude or similar AI tools to personalize learning or improve how people find knowledge Clear written and spoken communication with executive audiences Experience selecting and running learning platforms and enablement tools The annual compensation range for this role is listed below. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $310,000 &mdash; $365,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from "
   },
   {
    "id": "gh-datacamp-8457077",
@@ -3842,18 +3808,18 @@
    "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nAs Harvey's first Content Designer, you'll shape how people understand, interact with, and trust our product. You'll lead content design across interfaces and AI responses, defining everything from terminology and interaction patterns to how Harvey expresses itself.\n\nWorking closely with product designers, engineers, PMs, and AI researchers, you'll bring clarity and consistency to experiences across the Harvey ecosystem. You'll lay the foundations for our content practice and develop the tools and guidance that help teams put content principles into practice as they design and ship.\n\nWe're looking for someone who combines strong writing craft with systems thinking and a clear point of view on AI experiences.\n\n\n\n\nWHAT YOU'LL DO\n\n - Define Harvey's voice, tone, and content principles across interfaces and AI responses.\n\n - Lead content design of key experiences, from initial concept through polished execution.\n\n - Develop AI-assisted tools and guidance that help teams apply content standards as they build.\n\n - Champion a high design bar, helping the team make thoughtful, intentional decisions at every step.\n   \n   \n\n\nWHAT YOU HAVE\n\n - 8+ years (Staff) in content design, UX writing, or content strategy, with a portfolio that demonstrates your best work.\n\n - Ability to translate complex concepts into clear, intuitive language for expert audiences.\n\n - Deep understanding of voice, tone, and content systems, with a strong sense of writing craft.\n\n - Ability to design AI experiences and use AI-assisted tools to scale content quality.\n\n - Ability to move between content details and broader strategy, building a content practice while maintaining a high pace of execution and quality bar.\n\n - Ability to clearly articulate system decisions and tradeoffs to designers, engineers, and cross-functional partners\n\n - Strong opinions, loosely held, being comfortable challenging conventions and evolving best practices as the discipline changes\n\n - Comfort operating in ambiguous problem spaces and bringing structure where it doesn't yet exist\n\n - Excellent communication and storytelling skills to articulate content decisions and rationale.\n\n\n\n\nCOMPENSATION\n\n$195,500- 264,500 USD \n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-MV1\n\n\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
   },
   {
-   "id": "gh-databricks-8964095002",
+   "id": "gh-databricks-8963388002",
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
    "company": "Databricks",
-   "location": "Munich, Germany; London, United Kingdom",
-   "locationLabel": "Munich, Germany; London, United Kingdom",
+   "location": "London, United Kingdom",
+   "locationLabel": "London, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963388002",
    "source": "Greenhouse · databricks",
    "sourceType": "employer",
-   "postedAt": "2026-11-27T15:44:44.000Z",
-   "firstSeen": "2026-12-09T11:37:26.218Z",
+   "postedAt": "2026-11-27T11:46:51.000Z",
+   "firstSeen": "2026-12-10T03:15:29.445Z",
    "score": 65,
    "tier": "good",
    "reasons": [
@@ -4101,18 +4067,18 @@
    "description": ""
   },
   {
-   "id": "gh-fivetran-8214600003",
+   "id": "gh-fivetran-8214601003",
    "title": "Manager, Technical Enablement",
    "company": "Fivetran",
-   "location": "Remote, Texas, United States, AMER; USA - New York (dbt)",
-   "locationLabel": "Remote (Texas  United States  AMER; USA   New York  dbt)",
+   "location": "Remote, Colorado, United States, AMER; USA - New York (dbt)",
+   "locationLabel": "Remote (Colorado  United States  AMER; USA   New York  dbt)",
    "fit": "remote-restricted",
    "remote": true,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
    "source": "Greenhouse · fivetran",
    "sourceType": "employer",
-   "postedAt": "2026-11-23T23:12:59.000Z",
-   "firstSeen": "2026-12-09T11:37:26.218Z",
+   "postedAt": "2026-11-23T23:14:03.000Z",
+   "firstSeen": "2026-12-10T03:15:29.445Z",
    "score": 58,
    "tier": "good",
    "reasons": [
@@ -4137,6 +4103,40 @@
    "visaEvidence": "",
    "snippet": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing",
    "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we’re delivering the data infrastructure layer that helps organizations move, transform, and trust their data — from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt Labs pioneered analytics engineering, helping teams transform data into reliable, governed insights. Together, we support thousands of organizations as they build a trusted foundation for analytics, AI, and better business decisions. As we bring our teams and technology together, we’re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. It’s an exciting time to join us: we’re creating a company with the scale, talent, and technology to help more organizations put their data to work with greater speed, confidence, and impact. During this transition period, you may see references to both Fivetran and dbt Labs throughout our recruiting process as we integrate our teams, systems, and career sites. About the Role As Manager, Technical Enablement, you will be the founding people leader of a dedicated technical enablement function, built to support our large and growing global Sales Engineering team. Our Sales Engineers are central to how we win, and as the team scales, it needs enablement that matches the depth of the work. You will hire, lead, and develop a team of enablement professionals, and you will serve as a player-coach, contributing directly to the programs your team delivers. Working in partnership with the Director of Revenue Enablement and global Sales Engineering leadership, you will own the strategy, roadmap, and execution of advanced technical enablement. You will identify capability gaps, establish proficiency standards, and build the technical onboarding, hands-on workshops, certifications, and ongoing coaching that take our field well beyond foundational product knowledge. You will partner closely with Product and Product Marketing to turn each release into field-ready technical content, and you will measure readiness and program effectiveness so that the function earns its place as a trusted partner to the field and to leadership. Technologies You’ll Use Notion, Salesforce, Gong, Thought Industries, Claude, Sumble, Hex, Nook, Jira, Navan, Nooks, Sales Navigator, AI role play tools What You’ll Do Own the strategy, roadmap, and execution of advanced technical enablement in partnership with the Director of Revenue Enablement for the global Field Engineering team Lead and develop a team of enablement professionals while serving as a player-coach, contributing directly to the execution of team priorities. Partner with global Field Engineering leadership to identify capability gaps, establish proficiency standards, and prioritize readiness programs across regions. Build and maintain deep technical product training, hands-on workshops, certifications, and ongoing coaching that go beyond foundational seller education. Define technical onboarding curriculum, ramp milestones, and proficiency benchmarks in partnership with the existing onboarding team. Partner closely with Product and Product Marketing to translate releases and product differentiation into field-ready technical content and practical exercises. Collaborate with Sales and Revenue Enablement to connect seller-facing technical fluency with advanced solution discovery, demonstrations, evaluations, and technical sales processes. Build a structured feedback loop between field teams and Product, and measure technical readiness, training adoption, demo environment health, and program effectiveness. Lead cross-functional programs through influence, clear stakeholder alignment, and disciplined execution in a global matrix environment. Monitor completion rates, assessment results, field feedback, and ramp outcomes, and use these insights to refine programs and report progress to leadership. Skills We’re Looking For 4+ years of experience in technical pre-sales, solutions architecture, field engineering, or related technical go-to-market roles, with demonstrated leadership of complex programs or teams. Previous people management experience, including hiring, coaching, and developing team members Deep working knowledge of modern data platforms, data integration, analytics engineering, cloud data architectures, and technical evaluation practices. Experience designing enablement programs, such as and delivering advanced technical training, coaching, and developing on-demand learning modules Ability to partner credibly with Product, Product Marketing, Sales, and senior Field Engineering leaders across a global organization. Strong program management, communication, facilitation, and stakeholder influence skills; ability to drive results through a matrix operating model. Ability to define measurable readiness outcomes and use field feedback to continuously improve programs. #LI-REMOTE The compensation range displayed on this job posting reflects the minimum and maximum target for new hire compensation for the target position and level, and may include sales incentives or target bonuses depending on the role. Our compensation ranges are determined by role, level, and location. Our job titles may span more than one career level. Within the range, individual compensation is determined by additi"
+  },
+  {
+   "id": "gh-twilio-8417808",
+   "title": "Staff Content Designer",
+   "company": "Twilio",
+   "location": "Remote - US",
+   "locationLabel": "Remote (US)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8417808",
+   "source": "Greenhouse · twilio",
+   "sourceType": "employer",
+   "postedAt": "2026-12-09T13:33:27.000Z",
+   "firstSeen": "2026-12-10T03:15:29.445Z",
+   "score": 57,
+   "tier": "fair",
+   "reasons": [
+    "Staff/principal/lead writer"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "People management",
+    "Content strategy",
+    "API / SDK docs",
+    "Change management"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team w",
+   "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Staff Content Designer. About the job This position is needed to drive strategic content initiatives across a broad product area. You’ll join our team to drive cohesive experiences across multiple product teams. You’ll step into our most complex technical areas to create connected, coherent journeys and ensure a consistent content experience across the Twilio platform, whether users are building with APIs or our UI. You aren’t just polishing strings; you’re identifying strategic content opportunities to elevate the customer journey, then designing and building solutions in partnership with product design, product management, and engineering. You’re designing from the API layer up, ensuring that foundational backend concepts and data models translate logically into intuitive workflows. Responsibilities In this role, you’ll: Identify, prioritize, and drive strategic content opportunities across your product areas to deliver measurable business impact. Shape mental models, flows, and information architecture in partnership with product design, product management, product marketing, and other stakeholders. Lead and collaborate on highly complex cross-functional projects to ensure a cohesive content experience across the platform. Guide discussions to navigate complex challenges and resolve dependencies. Conduct research and use existing data to guide decisions and continuously improve content performance. Raise the bar for content design by contributing to teamwide systems, critiques, and craft evolution to ensure quality and scale impact. Qualifications Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! *Required: 8+ years of experience in content design or UX writing for technical software products, with a portfolio demonstrating both high-level systems thinking and detailed content design craft. Proven track record of partnering with design, research, product, and engineering leaders to drive a cohesive experience across a broad product area or multiple product teams. Expertise in scoping, planning, and executing highly complex projects independently while proactively identifying and managing cross-functional dependencies. Demonstrated ability to prioritize high-impact initiatives and create clarity in ambiguous, fast-evolving environments. Advanced proficiency in conducting research and using customer insights and business data to drive strategic design direction, fill knowledge gaps, and advocate for content-led solutions. Strong systems-thinking skills, with experience evolving content design systems and frameworks to scale impact across an organization. Demonstrated influence in shaping product direction from the earliest design stages, as well as building consensus among senior stakeholders and leadership. Experience designing for developers, with a practical understanding of how they use APIs and technical tools to build. Experience developing, using, and maintaining AI tools that help teams create and manage content more efficiently. Experience coaching partners, like product designers, PMs, and engineers, on how to apply content design principles to their own work. Desired: Hands-on experience designing for AI features, including intelligent assistants and generative components. An understanding of API-first product development and how underlying API structures dictate UI terminology, navigation, and the overall developer experience. Experience designing content for technical product workflows, including AI-assisted development. Location This role will be remote, but is not eligible to be hired in California (within the San Francisco Bay area), New York (within the New York City area), New Jersey (within the New York City area), or Washington State (within the Seattle area): Travel We prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings. What We Offer Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location. Compensation *Please note the salary range information provided applies only to candidates residing in California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont, Washington D.C., and Washington State due to local requirements. Compensation for candidates in other locations will be discussed during the hiring process. Please note that hiring for this role is not restricted to the locations listed above. The estimated pay ranges for this ro"
   },
   {
    "id": "ab-openai-8f8e9acf-37e7-4085-9ab4-f794c186331a",
@@ -4278,18 +4278,18 @@
    "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... At Duolingo, we teach millions of people around the world to use a new language in real life. Come shape how they learn. As Director of Learning Design, you’ll co-lead a product area within Duolingo’s Language Learning Pillar alongside its Product Management and Engineering leads. You’ll bring the learning perspective to decisions about what we build, how we teach, and how we know it’s working. This role is based in our New York or Pittsburgh office. 🧠 You will... Lead learning strategy. Define what learners should be able to do and use learning science, language pedagogy, learner insights, and product data to translate those goals into priorities for the shared product roadmap. Build and test better ways to teach. Partner with Product, Design, Engineering, and Data to connect instruction, practice, assessment, and progression into a coherent learning experience. Define what success looks like, test ideas, and use the results to improve what we build. Make thoughtful use of AI. Guide teams in using AI to generate learning content and make learning more effective and personalized. Set quality standards and ensure AI outputs meet them. Develop learning design talent. Coach learning design managers and individual contributors to strengthen their craft, sharpen their product judgment, and turn pedagogical expertise into experiences learners enjoy. ✅ You have... Depth in language learning design: Experience designing consumer language learning products with proven impact at scale. Product sense and creative judgment. A feel for what makes a learning experience simple and motivating, and experience turning learning goals into roadmaps and leading cross-functional initiatives from concept through launch and iteration. People leadership: Experience leading multi‑disciplinary teams; experience managing managers and setting high bars for craft and delivery. Operational rigor: Proficiency in large-scale content operations, QA processes, and tooling to maintain quality across multiple languages; ideally, experience with human‑in‑the‑loop AI workflows. Outstanding communication: Clear, kind, and persuasive across audiences, including executive and cross‑functional. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences such as adaptive instruction, personalized practice, or conversational learning. Deep familiarity with Duolingo and thoughtful ideas for making it more effective and engaging. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $196,000 &mdash; $294,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
   },
   {
-   "id": "gh-intercom-8337122",
+   "id": "gh-intercom-8155306",
    "title": "Senior Customer Education Manager, Live Programs",
    "company": "Fin",
-   "location": "Dublin, Ireland; London, Greater London, England, United Kingdom",
-   "locationLabel": "Dublin, Ireland; London, Greater London, England, United Kingdom",
+   "location": "London, England; London, Greater London, England, United Kingdom",
+   "locationLabel": "London, England; London, Greater London, England, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
    "source": "Greenhouse · intercom",
    "sourceType": "employer",
-   "postedAt": "2026-10-30T16:51:32.000Z",
-   "firstSeen": "2026-12-09T11:37:26.218Z",
+   "postedAt": "2026-10-30T16:51:30.000Z",
+   "firstSeen": "2026-12-10T03:15:29.445Z",
    "score": 55,
    "tier": "fair",
    "reasons": [
@@ -4377,40 +4377,6 @@
    "visaEvidence": "",
    "snippet": "About the Team\n\nOpenAI’s mission is to build safe artificial general intelligence that benefits all of humanity. Our Go To Market team helps customers understand, adopt, and deploy AI, bringing together Sales, Solutions, Support, Marketing, and Partnerships.\n\nOur education work spans higher education, country-level partnerships, and K–12 teachers. We help institutions and students build durable AI capabilities for th",
    "description": "About the Team\n\nOpenAI’s mission is to build safe artificial general intelligence that benefits all of humanity. Our Go To Market team helps customers understand, adopt, and deploy AI, bringing together Sales, Solutions, Support, Marketing, and Partnerships.\n\nOur education work spans higher education, country-level partnerships, and K–12 teachers. We help institutions and students build durable AI capabilities for the future and explore how AI can support teaching, learning, research, and institutional operations.\n\nAbout the Role\n\nWe are seeking a Head of Global Education GTM to lead our education partnerships & sales, shape GTM strategy, and scale the team for its next stage of growth. You will set priorities across markets and customer segments, lead representatives and regional management, and stay close to complex opportunities and senior customer relationships.\n\nThis is a strategic, hands-on leadership role at the intersection of  partnerships, product, and adoption. You will help the team move customers from experimentation to responsible, sustained use of frontier AI. Seats and meaningful capability building and adoption are the primary goals, alongside disciplined management of the team’s commercial responsibilities.\n\nYou will lead technical, consultative Account Directors who own the customer journey from territory strategy and pipeline creation through use case identification, evaluation, procurement, deployment, adoption, consumption, value realization, and expansion. Your judgment will help the team connect executive ambition with credible technical and training plans as well as institutional readiness.\n\nYou are a strategic thinker who is comfortable speaking with leaders on the future of AI in education, and shaping GTM while technology and capabilities are still being built. Education experience is welcome but not required; we are looking for a strategic technology sales leader with strong learning agility, product sense, scrappiness, and mission alignment. International experience is helpful but not required.\n\nIn this role, you will:\n\n - Define and execute a global education GTM strategy across higher education, country-level partnerships, and K–12 teachers, making clear choices about segments, markets, and resource allocation.\n\n - Lead, coach, and develop Account Directors and regional management, building the hiring plan and management capacity needed to scale.\n\n - Stay hands-on with major opportunities, helping the team navigate executive alignment, decentralized stakeholders, technical evaluation, governance, procurement, and deployment.\n\n - Develop trusted relationships with institutional leaders, education systems, country-level stakeholders, and partners.\n\n - Build repeatable sales and partnership approaches that expand seats and support sustained adoption and value realization.\n\n - Establish territory planning, pipeline reviews, forecasting, and account management that connect adoption goals with subscription and consumption responsibilities.\n\n - Partner with Product, technical teams, Marketing, Strategy and Operations, and other functions to shape credible customer plans and inform product priorities.\n\n - Help institutions build faculty and educator AI capabilities, connecting access with practical use and learning.\n\n - Guide the team through product change and ambiguity, distinguishing available capabilities from dependencies that require validation.\n\nWe’re seeking someone with:\n\n - A track record of leading and developing sales teams, including hiring, coaching, performance management, and building repeatable operating practices.\n\n - Strong strategic judgment: the ability to make explicit tradeoffs, prioritize opportunities, and translate a long-term vision into frontline execution.\n\n - Experience leading complex enterprise technology sales or partnerships involving executive, technical, operational, and procurement stakeholders.\n\n - Strong product sense and technical curiosity, with the ability to learn evolving AI capabilities and partner effectively with technical experts.\n\n - Evidence of building in ambiguous, rapidly changing environments with limited resources, incomplete processes, or products still evolving.\n\n - A customer-centered approach that extends through deployment, adoption, usage, and expansion.\n\n - Clear communication and cross-functional influence across senior leaders, specialists, and frontline teams.\n\n - A mission-driven interest in expanding access to AI and helping educators and institutions build durable capability.\n\nYou might thrive in this role if you:\n\n - Are a strategist who makes difficult choices and brings teams along with a clear rationale.\n\n - Are a builder who creates systems and teams while staying willing to do the frontline work.\n\n - Enjoy learning new technology and translating it into practical customer opportunities.\n\n - Can move between an executive conversation, a deal review, and a discussion about deployment readiness.\n\n - Measure progress through meaningful customer use and can balance mission, adoption, and commercial discipline.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. \n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statemen"
-  },
-  {
-   "id": "gh-datadog-8279173",
-   "title": "Research Manager - Post-Training for Observability Native Models",
-   "company": "Datadog",
-   "location": "New York, New York, USA; New York, NY, United States",
-   "locationLabel": "New York, New York, USA; New York, NY, United States",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://careers.datadoghq.com/detail/8279173/?gh_jid=8279173",
-   "source": "Greenhouse · datadog",
-   "sourceType": "employer",
-   "postedAt": "2026-10-13T17:57:23.000Z",
-   "firstSeen": "2026-11-26T07:29:33.881Z",
-   "score": 54,
-   "tier": "fair",
-   "reasons": [
-    "Learning & training leadership"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "AI evaluation / quality",
-    "People management",
-    "Change management"
-   ],
-   "domains": [
-    "ai",
-    "learning"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "As a Research Manager within Datadog AI Research ( DAIR ), you will lead a team working on fundamental research in post-training and multimodal observability-native decision models while remaining deeply engaged in the technical direction of the work. You will advance post-training approaches, simulated environments, synthetic data generation, and evaluation methods for agents operating across complex real-world syst",
-   "description": "As a Research Manager within Datadog AI Research ( DAIR ), you will lead a team working on fundamental research in post-training and multimodal observability-native decision models while remaining deeply engaged in the technical direction of the work. You will advance post-training approaches, simulated environments, synthetic data generation, and evaluation methods for agents operating across complex real-world systems. You will provide technical leadership to a team of research scientists and engineers, mentor and develop highly technical talent, shape research direction, and collaborate with Datadog’s product and engineering teams to translate research advances into products. This role is designed for an exceptional researcher or technical leader who wants to maintain a strong hands-on research identity while developing and leading a high-performing team. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. What You'll Do: Lead post-training research for multimodal decision models and hybrid decision/generative systems to address ambitious research challenges in observability and security. Guide and mentor researchers and research engineers while remaining closely involved in research strategy, experimentation, model development, and technical problem-solving Design and advance post-training methods and training loops for models operating in complex environments Build simulated environments, synthetic data generation approaches, and evaluation frameworks that enable scalable model training and rigorous measurement Collaborate with cross-functional teams across Research, Product, and Engineering to translate research advances into scalable Datadog capabilities Share research findings with external audiences upon reaching significant project milestones. Who You Are: You hold a PhD in Computer Science, Machine Learning, or a related field, or have equivalent experience, with deep expertise in areas such as AI agents, decision models, post-training, or generative modeling You have demonstrated the ability to lead technically ambitious research at meaningful scale, whether in an industry research lab, startup, academic environment, or another research setting You have extensive hands-on experience designing or implementing training methods, simulated environments, synthetic data pipelines, or evaluation frameworks You have a track record of research impact through influential publications, significant model or system contributions, widely used research artifacts, or equivalent technical achievements You have operated at a senior technical level and have experience leading, mentoring, and developing teams of researchers or engineers, while remaining deeply hands-on in technical direction and execution You want to develop and support a research team while maintaining a strong technical identity, and you can communicate complex research findings effectively across technical and non-technical audiences Datadog values people from all walks of life. We know not everyone will meet all the above qualifications on day one. That’s okay. If you’re passionate about technology and want to grow your experience, we encourage you to apply. Benefits and Growth: Competitive global benefits New hire stock equity (RSUs) and employee stock purchase plan (ESPP) Opportunity to collaborate closely with colleagues across the Datadog offices in New York City and Paris Opportunity to attend and present at conferences and meetups Intra-departmental mentor and buddy program for in-house networking An inclusive company culture, ability to join our Community Guilds (Datadog employee resource groups) Benefits and Growth listed above may vary based on the country of your employment and the nature of your employment with Datadog. #LI-Hybrid Datadog offers a competitive salary and equity package, and may include variable compensation. Actual compensation is based on factors such as the candidate's skills, qualifications, and experience. In addition, Datadog offers a wide range of best in class, comprehensive and inclusive employee benefits for this role including healthcare, dental, parental planning, and mental health benefits, a 401(k) plan and match, paid time off, fitness reimbursements, and a discounted employee stock purchase plan. The reasonably estimated yearly salary for this role at Datadog is: $244,000 &mdash; $305,000 USD About Datadog: Datadog is the leading observability and security platform for the AI era, providing businesses with unified visibility across the technology stack to manage complexity at scale. It brings applications, infrastructure, data, models, and security into one place, using AI to detect and resolve issues before they impact customers. Trusted globally by Fortune 500 companies and high-growth AI leaders, Datadog enables businesses to move faster with clarity and confidence. Learn more about #DatadogLife on Instagram , LinkedIn, and Datadog Learning Center. Equal Opportunity at Datadog: Datadog is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and other characteristics protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. Here are our Candidate Legal Notices for your reference. Datadog endeavors to make our Careers Page accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process, please complete this form . This form is for accommodation requests only and cannot be used to inquire about the status of applications. Privacy and AI Guidelines: Any information you "
   },
   {
    "id": "lv-hevodata-3f239b8e-6773-456a-8da2-d992b927c65c",
