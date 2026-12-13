@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T09:44:42.970Z",
- "durationMs": 120798,
+ "generatedAt": "2026-12-13T04:40:33.199Z",
+ "durationMs": 308713,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,12 +20,12 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 121,
-  "rawMatches": 176,
+  "sourcesOk": 127,
+  "rawMatches": 181,
   "alertJobs": 47,
-  "kept": 88,
+  "kept": 90,
   "dropped": {
-   "score": 58,
+   "score": 61,
    "age": 15,
    "dup": 15
   }
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 78
+   "ms": 28
   },
   {
    "source": "Ashby · jasper",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 27
   },
   {
    "source": "Ashby · pitch",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 12
+   "ms": 130
   },
   {
    "source": "Ashby · together-ai",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 139
+   "ms": 88
   },
   {
    "source": "Ashby · typeface",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 84
+   "ms": 30
   },
   {
    "source": "Greenhouse · ampere",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 52
+   "ms": 70
   },
   {
    "source": "Greenhouse · atlassian",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 53
+   "ms": 78
   },
   {
    "source": "Greenhouse · booking",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 50
+   "ms": 68
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 70
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 49
+   "ms": 65
   },
   {
    "source": "Greenhouse · deepmind",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 52
+   "ms": 75
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 48
+   "ms": 71
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 54
+   "ms": 67
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 53
+   "ms": 67
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 53
+   "ms": 92
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 126
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 56
+   "ms": 68
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 55
+   "ms": 67
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 52
+   "ms": 68
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 67
+   "ms": 81
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 76
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 52
+   "ms": 76
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 79
+   "ms": 66
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 54
+   "ms": 65
   },
   {
    "source": "Greenhouse · udemy",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 54
+   "ms": 73
   },
   {
    "source": "Lever · kraken",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 58
+   "ms": 50
   },
   {
    "source": "Lever · mistral",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 3144
+   "ms": 82
   },
   {
    "source": "Lever · scaler",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 57
+   "ms": 200
   },
   {
    "source": "Lever · simplilearn",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 81
+   "ms": 49
   },
   {
    "source": "Lever · unacademy",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 85
+   "ms": 48
   },
   {
    "source": "Lever · upgrad",
@@ -293,7 +293,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 57
   },
   {
    "source": "Workday · AMD",
@@ -308,8 +308,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 18425
   },
   {
    "source": "Workday · Applied Materials",
@@ -332,8 +332,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "ms": 827
+   "error": "HTTP 429",
+   "ms": 19588
   },
   {
    "source": "Workday · Blackbaud",
@@ -342,22 +342,6 @@
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
    "ms": 0
-  },
-  {
-   "source": "Workday · Broadcom",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
-  },
-  {
-   "source": "Workday · Cadence",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "HTTP 429",
-   "ms": 19477
   },
   {
    "source": "Workday · Citi",
@@ -380,8 +364,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 422",
+   "ms": 175
   },
   {
    "source": "Workday · GlobalFoundries",
@@ -390,22 +374,6 @@
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
    "ms": 0
-  },
-  {
-   "source": "Workday · HP",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
-  },
-  {
-   "source": "Workday · Intel",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-   "ms": 458
   },
   {
    "source": "Workday · Keysight",
@@ -440,14 +408,6 @@
    "ms": 0
   },
   {
-   "source": "Workday · Mastercard",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "HTTP 429",
-   "ms": 18363
-  },
-  {
    "source": "Workday · Microchip",
    "ok": false,
    "scanned": 0,
@@ -458,10 +418,10 @@
   {
    "source": "Workday · Micron",
    "ok": false,
-   "scanned": 0,
+   "scanned": 20,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 29208
   },
   {
    "source": "Workday · Morgan Stanley",
@@ -476,8 +436,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 20614
   },
   {
    "source": "Workday · onsemi",
@@ -517,7 +477,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 422",
-   "ms": 3335
+   "ms": 211
   },
   {
    "source": "Workday · Red Hat",
@@ -592,14 +552,6 @@
    "ms": 0
   },
   {
-   "source": "Workday · Workday",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "HTTP 429",
-   "ms": 19359
-  },
-  {
    "source": "Workday · Zoom",
    "ok": false,
    "scanned": 0,
@@ -612,343 +564,364 @@
    "ok": true,
    "scanned": 46,
    "found": 14,
-   "ms": 74
+   "ms": 96
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
    "scanned": 802,
    "found": 9,
-   "ms": 1140
+   "ms": 1333
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 8,
-   "ms": 973
+   "ms": 1201
   },
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 905,
+   "scanned": 904,
    "found": 8,
-   "ms": 345
+   "ms": 618
   },
   {
    "source": "Workday · NVIDIA",
    "ok": true,
    "scanned": 60,
    "found": 6,
-   "ms": 33455
+   "ms": 50951
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 284,
    "found": 5,
-   "ms": 4624
+   "ms": 5225
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
    "scanned": 718,
    "found": 5,
-   "ms": 1455
+   "ms": 1711
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 62,
    "found": 5,
-   "ms": 94
+   "ms": 170
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
    "scanned": 176,
    "found": 5,
-   "ms": 441
+   "ms": 250
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 344,
+   "scanned": 343,
    "found": 5,
-   "ms": 769
+   "ms": 902
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 157,
    "found": 5,
-   "ms": 4698
+   "ms": 5510
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
    "scanned": 337,
    "found": 4,
-   "ms": 120
+   "ms": 137
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 499
+   "ms": 486
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 49,
    "found": 3,
-   "ms": 24
+   "ms": 71
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 309,
    "found": 3,
-   "ms": 593
+   "ms": 490
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
    "scanned": 239,
    "found": 2,
-   "ms": 149
+   "ms": 190
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
    "scanned": 405,
    "found": 2,
-   "ms": 589
+   "ms": 647
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 142,
    "found": 2,
-   "ms": 170
+   "ms": 226
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
    "scanned": 188,
    "found": 2,
-   "ms": 147
+   "ms": 185
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 347,
+   "scanned": 348,
    "found": 2,
-   "ms": 355
+   "ms": 359
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 2,
-   "ms": 703
+   "ms": 809
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 34,
    "found": 2,
-   "ms": 604
+   "ms": 629
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
    "scanned": 83,
    "found": 2,
-   "ms": 572
+   "ms": 655
+  },
+  {
+   "source": "Workday · Adobe",
+   "ok": true,
+   "scanned": 60,
+   "found": 2,
+   "ms": 58157
+  },
+  {
+   "source": "Workday · HP",
+   "ok": true,
+   "scanned": 40,
+   "found": 2,
+   "ms": 21421
   },
   {
    "source": "Ashby · cognition",
    "ok": true,
    "scanned": 147,
    "found": 1,
-   "ms": 49
+   "ms": 113
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
-   "scanned": 114,
+   "scanned": 117,
    "found": 1,
-   "ms": 72
+   "ms": 174
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
    "scanned": 88,
    "found": 1,
-   "ms": 29
+   "ms": 99
   },
   {
    "source": "Ashby · elevenlabs",
    "ok": true,
    "scanned": 84,
    "found": 1,
-   "ms": 42
+   "ms": 93
   },
   {
    "source": "Ashby · helsing",
    "ok": true,
    "scanned": 164,
    "found": 1,
-   "ms": 111
+   "ms": 226
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 63,
    "found": 1,
-   "ms": 34
+   "ms": 51
   },
   {
    "source": "Ashby · notion",
    "ok": true,
    "scanned": 172,
    "found": 1,
-   "ms": 165
+   "ms": 250
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 146,
    "found": 1,
-   "ms": 68
+   "ms": 109
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
    "scanned": 179,
    "found": 1,
-   "ms": 253
+   "ms": 468
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
    "scanned": 150,
    "found": 1,
-   "ms": 258
+   "ms": 218
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 320,
    "found": 1,
-   "ms": 289
+   "ms": 272
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
    "scanned": 100,
    "found": 1,
-   "ms": 106
+   "ms": 168
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 553,
+   "scanned": 551,
    "found": 1,
-   "ms": 1240
+   "ms": 1517
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
    "scanned": 347,
    "found": 1,
-   "ms": 998
+   "ms": 1163
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
    "scanned": 147,
    "found": 1,
-   "ms": 246
+   "ms": 396
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
    "scanned": 229,
    "found": 1,
-   "ms": 675
+   "ms": 766
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
    "scanned": 454,
    "found": 1,
-   "ms": 255
+   "ms": 397
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
    "scanned": 230,
    "found": 1,
-   "ms": 384
+   "ms": 496
   },
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
-   "scanned": 76,
+   "scanned": 75,
    "found": 1,
-   "ms": 113
+   "ms": 109
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 734,
+   "scanned": 732,
    "found": 1,
-   "ms": 886
+   "ms": 1093
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 109,
+   "scanned": 111,
    "found": 1,
-   "ms": 268
+   "ms": 281
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 41,
    "found": 1,
-   "ms": 386
+   "ms": 355
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 17,
    "found": 1,
-   "ms": 308
+   "ms": 382
   },
   {
    "source": "Lever · zeta",
    "ok": true,
    "scanned": 33,
    "found": 1,
-   "ms": 401
+   "ms": 349
+  },
+  {
+   "source": "Workday · Broadcom",
+   "ok": true,
+   "scanned": 33,
+   "found": 1,
+   "ms": 16705
   },
   {
    "source": "Workday · Salesforce",
    "ok": true,
    "scanned": 42,
    "found": 1,
-   "ms": 14018
+   "ms": 13928
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 236,
+   "ms": 764,
    "samples": []
   },
   {
@@ -956,7 +929,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 304,
+   "ms": 388,
    "samples": []
   },
   {
@@ -964,7 +937,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 25,
+   "ms": 81,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -977,7 +950,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 18,
+   "ms": 109,
    "samples": []
   },
   {
@@ -985,7 +958,7 @@
    "ok": true,
    "scanned": 7,
    "found": 0,
-   "ms": 16,
+   "ms": 34,
    "samples": [
     "Machine Learning Engineering Manager ",
     "Software Engineer | Identity and Access Management | Full-Stack",
@@ -998,7 +971,7 @@
    "ok": true,
    "scanned": 105,
    "found": 0,
-   "ms": 44,
+   "ms": 122,
    "samples": [
     "Web Lead",
     "Enterprise Account Executive (San Francisco Bay Area)",
@@ -1011,7 +984,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 13,
+   "ms": 100,
    "samples": []
   },
   {
@@ -1019,7 +992,7 @@
    "ok": true,
    "scanned": 30,
    "found": 0,
-   "ms": 45,
+   "ms": 100,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1032,7 +1005,7 @@
    "ok": true,
    "scanned": 84,
    "found": 0,
-   "ms": 50,
+   "ms": 154,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1045,7 +1018,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 17,
+   "ms": 28,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1055,7 +1028,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 58,
+   "ms": 130,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Senior IS&T Governance Partner",
@@ -1068,7 +1041,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 20,
+   "ms": 33,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1081,7 +1054,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 34,
+   "ms": 82,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
@@ -1094,7 +1067,7 @@
    "ok": true,
    "scanned": 185,
    "found": 0,
-   "ms": 107,
+   "ms": 220,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1107,7 +1080,7 @@
    "ok": true,
    "scanned": 36,
    "found": 0,
-   "ms": 58,
+   "ms": 144,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Cloud Security Architect",
@@ -1120,7 +1093,7 @@
    "ok": true,
    "scanned": 39,
    "found": 0,
-   "ms": 34,
+   "ms": 55,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1133,7 +1106,7 @@
    "ok": true,
    "scanned": 201,
    "found": 0,
-   "ms": 68,
+   "ms": 230,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1146,7 +1119,7 @@
    "ok": true,
    "scanned": 36,
    "found": 0,
-   "ms": 24,
+   "ms": 59,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1159,7 +1132,7 @@
    "ok": true,
    "scanned": 80,
    "found": 0,
-   "ms": 68,
+   "ms": 182,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1172,7 +1145,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 77,
+   "ms": 42,
    "samples": [
     "Staff SecOps Security Engineer ",
     "Enterprise Account Executive",
@@ -1185,7 +1158,7 @@
    "ok": true,
    "scanned": 102,
    "found": 0,
-   "ms": 36,
+   "ms": 73,
    "samples": [
     "Technical Executive Communications, Director",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1198,7 +1171,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 14,
+   "ms": 119,
    "samples": []
   },
   {
@@ -1206,7 +1179,7 @@
    "ok": true,
    "scanned": 2,
    "found": 0,
-   "ms": 57,
+   "ms": 93,
    "samples": [
     "Global Account Manager",
     "Lead Solutions Engineer"
@@ -1217,7 +1190,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 119,
+   "ms": 104,
    "samples": [
     "Account Executive, Corporate",
     "Account Executive, Corporate ",
@@ -1230,7 +1203,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 73,
+   "ms": 101,
    "samples": [
     "Associate, Business Analyst",
     "Associate, Phone Support - DACH ",
@@ -1243,7 +1216,7 @@
    "ok": true,
    "scanned": 285,
    "found": 0,
-   "ms": 198,
+   "ms": 187,
    "samples": [
     "Account Executive, Mid Market",
     "Account Executive, Mid Market",
@@ -1256,7 +1229,7 @@
    "ok": true,
    "scanned": 249,
    "found": 0,
-   "ms": 276,
+   "ms": 280,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1267,9 +1240,9 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 243,
+   "scanned": 245,
    "found": 0,
-   "ms": 434,
+   "ms": 517,
    "samples": [
     "Acceleration Programs Intern",
     "Accounting Intern",
@@ -1282,7 +1255,7 @@
    "ok": true,
    "scanned": 47,
    "found": 0,
-   "ms": 130,
+   "ms": 173,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1295,7 +1268,7 @@
    "ok": true,
    "scanned": 44,
    "found": 0,
-   "ms": 93,
+   "ms": 101,
    "samples": [
     "Account Development Representative",
     "Account Development Representative (Thai Speaker)",
@@ -1308,7 +1281,7 @@
    "ok": true,
    "scanned": 31,
    "found": 0,
-   "ms": 126,
+   "ms": 84,
    "samples": [
     "Analytics Engineer",
     "Associate GenAI Engineer",
@@ -1321,7 +1294,7 @@
    "ok": true,
    "scanned": 91,
    "found": 0,
-   "ms": 192,
+   "ms": 217,
    "samples": [
     "Account Executive",
     "APJ Communications Lead",
@@ -1334,7 +1307,7 @@
    "ok": true,
    "scanned": 18,
    "found": 0,
-   "ms": 72,
+   "ms": 105,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1345,9 +1318,9 @@
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 123,
+   "scanned": 118,
    "found": 0,
-   "ms": 238,
+   "ms": 198,
    "samples": [
     "AI Staff Application Security Engineer | Germany | Remote",
     "AI Staff Application Security Engineer | Ireland | Remote",
@@ -1360,7 +1333,7 @@
    "ok": true,
    "scanned": 85,
    "found": 0,
-   "ms": 193,
+   "ms": 139,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Benefits Account Executive I, Broker Sales",
@@ -1373,7 +1346,7 @@
    "ok": true,
    "scanned": 356,
    "found": 0,
-   "ms": 190,
+   "ms": 217,
    "samples": [
     "AM II, Production",
     "Area Manager",
@@ -1384,9 +1357,9 @@
   {
    "source": "Greenhouse · lightmatter",
    "ok": true,
-   "scanned": 85,
+   "scanned": 86,
    "found": 0,
-   "ms": 84,
+   "ms": 117,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1399,7 +1372,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 94,
+   "ms": 96,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Director, Strategy",
@@ -1412,7 +1385,7 @@
    "ok": true,
    "scanned": 43,
    "found": 0,
-   "ms": 96,
+   "ms": 160,
    "samples": [
     "Business Development Associate",
     "Customer Engineer",
@@ -1425,7 +1398,7 @@
    "ok": true,
    "scanned": 450,
    "found": 0,
-   "ms": 936,
+   "ms": 1018,
    "samples": [
     "2027 - AI and People Transformation Intern, NYC",
     "2027 - Finance Intern, San Francisco",
@@ -1436,9 +1409,9 @@
   {
    "source": "Greenhouse · monzo",
    "ok": true,
-   "scanned": 66,
+   "scanned": 65,
    "found": 0,
-   "ms": 87,
+   "ms": 118,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1451,7 +1424,7 @@
    "ok": true,
    "scanned": 27,
    "found": 0,
-   "ms": 66,
+   "ms": 99,
    "samples": [
     "AFC Operations Team Lead (Italian Speaker)",
     "Business Audit Manager",
@@ -1464,7 +1437,7 @@
    "ok": true,
    "scanned": 137,
    "found": 0,
-   "ms": 115,
+   "ms": 207,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1477,7 +1450,7 @@
    "ok": true,
    "scanned": 42,
    "found": 0,
-   "ms": 124,
+   "ms": 152,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
@@ -1490,7 +1463,7 @@
    "ok": true,
    "scanned": 52,
    "found": 0,
-   "ms": 181,
+   "ms": 243,
    "samples": [
     "Account Manager - Boston",
     "Account Manager (US)",
@@ -1501,14 +1474,14 @@
   {
    "source": "Greenhouse · samsara",
    "ok": true,
-   "scanned": 314,
+   "scanned": 315,
    "found": 0,
-   "ms": 299,
+   "ms": 339,
    "samples": [
     "Account Development Representative - Canada",
+    "Account Development Representative - Canada",
     "Account Development Representative - DACH",
-    "Account Development Representative II",
-    "Account Development Representative II - Atlanta"
+    "Account Development Representative II"
    ]
   },
   {
@@ -1516,7 +1489,7 @@
    "ok": true,
    "scanned": 162,
    "found": 0,
-   "ms": 195,
+   "ms": 350,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1529,7 +1502,7 @@
    "ok": true,
    "scanned": 78,
    "found": 0,
-   "ms": 157,
+   "ms": 146,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1542,7 +1515,7 @@
    "ok": true,
    "scanned": 25,
    "found": 0,
-   "ms": 67,
+   "ms": 125,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1555,7 +1528,7 @@
    "ok": true,
    "scanned": 140,
    "found": 0,
-   "ms": 85,
+   "ms": 170,
    "samples": [
     "Accounting Lead - Cost ",
     "Accounting Manager ",
@@ -1568,7 +1541,7 @@
    "ok": true,
    "scanned": 268,
    "found": 0,
-   "ms": 204,
+   "ms": 280,
    "samples": [
     "Albuquerque, NM Strategic Cuisines Account Executive - Spanish",
     "Android Software Engineer",
@@ -1581,7 +1554,7 @@
    "ok": true,
    "scanned": 86,
    "found": 0,
-   "ms": 137,
+   "ms": 145,
    "samples": [
     "Applied Data Scientist Expert ",
     "Applied Security Researcher",
@@ -1592,9 +1565,9 @@
   {
    "source": "Greenhouse · yugabyte",
    "ok": true,
-   "scanned": 19,
+   "scanned": 18,
    "found": 0,
-   "ms": 71,
+   "ms": 123,
    "samples": [
     "Developer Advocate",
     "Director, HR",
@@ -1607,7 +1580,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 80,
+   "ms": 59,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1620,7 +1593,7 @@
    "ok": true,
    "scanned": 6,
    "found": 0,
-   "ms": 1930,
+   "ms": 224,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1633,7 +1606,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 288,
+   "ms": 229,
    "samples": []
   },
   {
@@ -1641,7 +1614,7 @@
    "ok": true,
    "scanned": 62,
    "found": 0,
-   "ms": 413,
+   "ms": 352,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1654,7 +1627,7 @@
    "ok": true,
    "scanned": 190,
    "found": 0,
-   "ms": 476,
+   "ms": 449,
    "samples": [
     "Account Director - Agentic AI Enterprise Sales",
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
@@ -1667,7 +1640,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 3724,
+   "ms": 208,
    "samples": []
   },
   {
@@ -1675,7 +1648,7 @@
    "ok": true,
    "scanned": 46,
    "found": 0,
-   "ms": 4148,
+   "ms": 1155,
    "samples": [
     "Technical Support Engineering",
     "Software Engineer",
@@ -1688,7 +1661,7 @@
    "ok": true,
    "scanned": 25,
    "found": 0,
-   "ms": 779,
+   "ms": 853,
    "samples": [
     "Senior Security Engineer - Incident Response (Open to remote across ANZ)",
     "Executive Operations, COO",
@@ -1701,7 +1674,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 485,
+   "ms": 637,
    "samples": []
   },
   {
@@ -1709,7 +1682,7 @@
    "ok": true,
    "scanned": 83,
    "found": 0,
-   "ms": 532,
+   "ms": 702,
    "samples": [
     "Performance Media Executive - App",
     "Product Manager",
@@ -1722,7 +1695,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 471,
+   "ms": 534,
    "samples": []
   },
   {
@@ -1730,7 +1703,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 483,
+   "ms": 573,
    "samples": []
   },
   {
@@ -1738,7 +1711,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 468,
+   "ms": 566,
    "samples": []
   },
   {
@@ -1746,7 +1719,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 603,
+   "ms": 599,
    "samples": []
   },
   {
@@ -1754,7 +1727,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 514,
+   "ms": 578,
    "samples": []
   },
   {
@@ -1762,7 +1735,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 479,
+   "ms": 573,
    "samples": []
   },
   {
@@ -1770,7 +1743,7 @@
    "ok": true,
    "scanned": 133,
    "found": 0,
-   "ms": 579,
+   "ms": 652,
    "samples": [
     "Spécialiste sécurité",
     "Security Specialist",
@@ -1783,7 +1756,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 581,
+   "ms": 688,
    "samples": []
   },
   {
@@ -1791,20 +1764,59 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 524,
+   "ms": 608,
    "samples": []
   },
   {
-   "source": "Workday · Adobe",
+   "source": "Workday · Cadence",
+   "ok": true,
+   "scanned": 60,
+   "found": 0,
+   "ms": 13875,
+   "samples": [
+    "Internship: Integration of License Management and Associated Metrics into Securyzr Server",
+    "Lead Design Engineer",
+    "IT -Staff Systems Engineer - VM",
+    "Mixed- Signal Systems and Verification Engineer"
+   ]
+  },
+  {
+   "source": "Workday · Intel",
+   "ok": true,
+   "scanned": 60,
+   "found": 0,
+   "ms": 14994,
+   "samples": [
+    "AI Developer Relations - Docs and Learning Experience",
+    "Silicon Design - Flows and Methodology Intern",
+    "Robotics Solution Manager",
+    "Defect Review Technician (Contract)"
+   ]
+  },
+  {
+   "source": "Workday · Mastercard",
    "ok": true,
    "scanned": 40,
    "found": 0,
-   "ms": 11407,
+   "ms": 14728,
    "samples": [
-    "Adobe Customer Value and Experience Account Executive - Public Sector",
-    "Manager, Firefly FDE",
-    "Sr. Technical Account Manager",
-    "Enterprise Architect"
+    "Consultant, Client Deployment",
+    "Product Innovation Manager: Product Strategist / Facilitator",
+    "Senior Managing Consultant – Acquiring Subject Matter Expert, Advisors & Client Services, Data & Services ",
+    "Senior Managing Consultant/ Director, Advisors & Consulting Services, Marketing Services"
+   ]
+  },
+  {
+   "source": "Workday · Workday",
+   "ok": true,
+   "scanned": 60,
+   "found": 0,
+   "ms": 15623,
+   "samples": [
+    "Software Development  Engineer (US Federal)",
+    "Principal Distributed Systems Engineer",
+    "Senior Developer Experience (DevEx) Engineer – AI Platform",
+    "Senior Software Development Engineer - Distributed Systems"
    ]
   }
  ],
@@ -1877,7 +1889,7 @@
   },
   {
    "name": "Intel",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -1943,7 +1955,7 @@
   },
   {
    "name": "Workday",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -1965,7 +1977,7 @@
   },
   {
    "name": "Mastercard",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -1987,7 +1999,7 @@
   },
   {
    "name": "Cadence",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -2031,7 +2043,7 @@
   },
   {
    "name": "HP",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -2053,7 +2065,7 @@
   },
   {
    "name": "Broadcom",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -4198,6 +4210,39 @@
    "description": ""
   },
   {
+   "id": "wd-hp-3171089",
+   "title": "PC Technical Trainer",
+   "company": "HP",
+   "location": "Bengaluru, Karnataka, India",
+   "locationLabel": "Bengaluru",
+   "fit": "india",
+   "remote": false,
+   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/PC-Technical-Trainer_3171089-1",
+   "source": "Workday · HP",
+   "sourceType": "employer",
+   "postedAt": "2026-12-01T00:00:00.000Z",
+   "firstSeen": "2026-12-13T04:40:33.199Z",
+   "score": 58,
+   "tier": "good",
+   "reasons": [
+    "Learning content"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "Semiconductor / EDA"
+   ],
+   "domains": [
+    "ai",
+    "learning",
+    "semi"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "PC Technical Trainer Description - Job Summary We are looking for an experienced PC Technical Trainer to develop and deliver technical training for HP CCCB support teams. The role requires strong knowledge of PC hardware/software troubleshooting, HP Commercial and Consumer PCs, and combined with effective training, coaching, and facilitation skills. The trainer will support new-hire training, NPI readiness, upskillin",
+   "description": "PC Technical Trainer Description - Job Summary We are looking for an experienced PC Technical Trainer to develop and deliver technical training for HP CCCB support teams. The role requires strong knowledge of PC hardware/software troubleshooting, HP Commercial and Consumer PCs, and combined with effective training, coaching, and facilitation skills. The trainer will support new-hire training, NPI readiness, upskilling, refresher training, technical assessments, and continuous capability development . Responsibilities Deliver technical training on PC hardware, software, operating systems, BIOS/firmware, drivers, diagnostics, networking basics, and structured troubleshooting . Train teams on HP Commercial and Consumer notebooks/desktops and AI PCs products and solutions . Support New Product Introduction (NPI) training and ensure teams are ready to support new technologies and products. Conduct Training Needs Analysis (TNA), technical assessments, hands-on exercises, troubleshooting simulations, and knowledge checks . Develop and maintain technical training materials, troubleshooting guides, assessments, and reference content. Provide coaching and refresher training based on technical competency and knowledge gaps. Partner with Operations, Quality, SMEs, and other stakeholders to improve technical capability and customer support outcomes. Track training effectiveness and recommend improvement actions. Continuously upgrade technical knowledge as HP PC and ACS technologies evolve. Be flexible to work across different shifts based on business and training requirements. Education & Experience Recommended Bachelor's degree/diploma in Computer Science, IT, Electronics, Computer Engineering , or a related technical discipline. 3–5 years of relevant experience in PC technical support, technical training, or a similar technical role. Strong hands-on troubleshooting experience with desktops, notebooks, hardware, software, and operating systems . Knowledge of HP Commercial/Consumer PCs is strongly preferred. Experience as a Technical Trainer, Technical SME, or Technical Support Engineer is preferred. Train-the-Trainer (TTT) or relevant technical certifications are an advantage. Knowledge & Skills Strong knowledge of PC hardware architecture and troubleshooting . Strong understanding of Windows OS, drivers, BIOS/UEFI, firmware, storage, memory, processors, graphics, connectivity, and peripherals . Knowledge of the HP Commercial and Consumer PC portfolio , including notebooks and desktops. Knowledge of ACS products and solutions , including areas such as Z by HP/workstations, high-performance computing technologies, AI-enabled PCs, GPU/NPU concepts, and advanced computer solutions . Internal ACS learning content includes areas such as Z by HP, HP AI Studio, and HP + NVIDIA AI-powered solutions . Strong technical troubleshooting, root-cause analysis, problem-solving, and case-analysis skills . Ability to simplify complex technical concepts and explain them effectively to different learner groups. Strong classroom/virtual facilitation, presentation, coaching, and feedback skills . Ability to create technical assessments, labs, simulations, and scenario-based learning. Cross-Org Skills Effective Communication Results Orientation Learning Agility Digital Fluency Customer Centricity Job - Services Schedule - Full time Shift - No shift premium (India) Travel - Relocation - Equal Opportunity Employer (EEO) - HP, Inc. provides equal employment opportunity to all employees and prospective employees, without regard to race, color, religion, sex, national origin, ancestry, citizenship, sexual orientation, age, disability, or status as a protected veteran, marital status, familial status, physical or mental disability, medical condition, pregnancy, genetic predisposition or carrier status, uniformed service status, political affiliation or any other characteristic protected by applicable national, federal, state, and local law(s). Please be assured that you will not be subject to any adverse treatment if you choose to disclose the information requested. This information is provided voluntarily. The information obtained will be kept in strict confidence. For more information, review HP’s EEO Policy or read about your rights as an applicant under the law here: “ Know Your Rights: Workplace Discrimination is Illegal \""
+  },
+  {
    "id": "gh-fivetran-8214589003",
    "title": "Manager, Technical Enablement",
    "company": "Fivetran",
@@ -4865,6 +4910,36 @@
    "visaEvidence": "",
    "snippet": "FEQ427R548 The Impact You Will Have The pace of Data and AI is outrunning how most teams enable their field. Databricks ships at the edge of innovation, new products, frontier AI, deeper alliances, faster than any seller can absorb. The problem? Innovation the field can't explain simply doesn't drive adoption. In this role, you'll build the strategy, plan, process, and engine that turn our fast-moving products and GT",
    "description": "FEQ427R548 The Impact You Will Have The pace of Data and AI is outrunning how most teams enable their field. Databricks ships at the edge of innovation, new products, frontier AI, deeper alliances, faster than any seller can absorb. The problem? Innovation the field can't explain simply doesn't drive adoption. In this role, you'll build the strategy, plan, process, and engine that turn our fast-moving products and GTM alliances into enablement that drives revenue, making the complex simple. At Databricks, we're all builders. On the Global Sales Enablement team, partnering across Product, Marketing, GTM, Alliances, and the field, you'll put our newest products and partnerships into sellers' hands while they're still an edge over the competition. This is an individual-contributor role, you lead through cross-functional influence and what you build. What You'll Do Own the strategy, plan, process, and enablement engine, from onboarding through competitive readiness, over a 6 to 12 month horizon. Design the programs and sales plays that drive revenue, not just readiness: tie every motion to pipeline, consumption, and win rate, and choose the right motion for each goal. Turn our product priorities into field-ready enablement fast: positioning, demos, competitive readiness, and deal support, live within days of a launch. Enable the field to sell with and through our go-to-market partnerships and strategic alliances: co-sell plays, joint value props, and the partnership context that shapes a deal. Build and deliver at scale: AI pipelines, vibe coding, and automation for first drafts you curate for impact, plus the LMS and sales tooling to distribute, lift productivity, and track performance. Set the operating rhythm, cadence, metrics, and reviews, that others adopt, and keep a tight loop with the field and SMEs so friction and lost-deal patterns feed straight back into what you build. What Success Looks Like Within 6 to 12 months, the field is ready before every major launch or motion goes live, not a quarter after, measured by launch readiness and certification attainment across your target sales population. Your enablement moves the numbers that matter: more qualified use cases created, higher consumption, and measurable influence on deal velocity and win rate in competitive situations. Sellers actually use what you build. Adoption of your assets is high and rising, and reps reach for them in live customer conversations. Sales leaders treat you as their go-to enablement partner, and the operating rigor you instill becomes the standard beyond your own programs. Enablement stops being overhead and becomes a revenue lever the field can't sell without. What We Look For 7+ years in sales enablement, product marketing, or a GTM or alliances role for a technical data, AI, or cloud platform, with sharp instincts for what high-quality, revenue-driving enablement looks like. Deep fluency across data, AI, and the frontier-model landscape, with a gift for making complex technical concepts land for sellers. A fully hands-on, AI-native builder who personally builds and ships content, skills, apps, and processes with AI, and leads high-impact programs across motions and seller roles at scale without losing depth. Demonstrated expertise across multiple sales methodologies and the credibility to advise sales leaders on applying them. Exceptional cross-functional stakeholder management, with the EQ and exec presence to influence Directors and Senior Directors as a trusted advisor. A bias for action: you pilot fast, read the results, and iterate. Sound judgment in ambiguous, multi-priority situations, and you elevate the Culture Principles beyond your own work, helping others apply them at scale and through trade-offs. Nice to Have Value-selling methodology certification (Force Management / Command of the Message). Direct experience enabling a strategic alliance or cloud co-sell motion, and knowledge of how co-sell shapes enterprise deals. Experience at a high-growth data or AI infrastructure company during a major product launch. Experience building enablement or internal tools with AI (content pipelines, agents, AI role-plays). Pay Range Transparency Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected base salary range for non-commissionable roles or on-target earnings for commissionable roles. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipated utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . Zone 1 Pay Range $171,400 &mdash; $235,750 USD Zone 2 Pay Range $154,300 &mdash; $212,200 USD Zone 3 Pay Range $145,800 &mdash; $200,400 USD Zone 4 Pay Range $137,100 &mdash; $188,550 USD About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . Our Commitment to Diversity and Inclusion At Databricks, "
+  },
+  {
+   "id": "wd-adobe-R169730",
+   "title": "AI Studio - Content Operations Lead (GenStudio & Firefly)",
+   "company": "Adobe",
+   "location": "2 Locations",
+   "locationLabel": "2 Locations",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/AI-Studio---Content-Operations-Lead--GenStudio---Firefly-_R169730-1",
+   "source": "Workday · Adobe",
+   "sourceType": "employer",
+   "postedAt": "2026-11-13T04:36:19.478Z",
+   "firstSeen": "2026-12-13T04:40:33.199Z",
+   "score": 47,
+   "tier": "fair",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "Content operations"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "",
+   "description": ""
   },
   {
    "id": "gh-duolingo-8858333002",
