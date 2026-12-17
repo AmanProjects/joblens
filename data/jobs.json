@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T13:19:38.491Z",
- "durationMs": 57256,
+ "generatedAt": "2026-12-17T22:12:18.809Z",
+ "durationMs": 58314,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,12 +20,12 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 118,
-  "rawMatches": 166,
+  "sourcesOk": 117,
+  "rawMatches": 163,
   "alertJobs": 47,
   "kept": 87,
   "dropped": {
-   "score": 56,
+   "score": 53,
    "age": 10,
    "dup": 13
   }
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 13
+   "ms": 17
   },
   {
    "source": "Ashby · jasper",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 14
+   "ms": 106
   },
   {
    "source": "Ashby · pitch",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 14
+   "ms": 96
   },
   {
    "source": "Ashby · speechify",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 97
+   "ms": 93
   },
   {
    "source": "Ashby · synthflow",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 80
+   "ms": 86
   },
   {
    "source": "Ashby · together-ai",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 85
+   "ms": 137
   },
   {
    "source": "Ashby · typeface",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 104
+   "ms": 89
   },
   {
    "source": "Greenhouse · ampere",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 44
   },
   {
    "source": "Greenhouse · atlassian",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 41
   },
   {
    "source": "Greenhouse · booking",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 49
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 53
+   "ms": 48
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 68
+   "ms": 41
   },
   {
    "source": "Greenhouse · deepmind",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 40
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 36
+   "ms": 41
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 43
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 47
+   "ms": 43
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 78
+   "ms": 109
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 38
+   "ms": 39
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 43
+   "ms": 47
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 36
+   "ms": 40
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 33
+   "ms": 44
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 38
+   "ms": 100
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 37
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 42
+   "ms": 39
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 38
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 38
+   "ms": 44
   },
   {
    "source": "Greenhouse · udemy",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 41
+   "ms": 59
   },
   {
    "source": "Lever · kraken",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 68
+   "ms": 678
   },
   {
    "source": "Lever · mistral",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 41
+   "ms": 18
   },
   {
    "source": "Lever · scaler",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 18
   },
   {
    "source": "Lever · simplilearn",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 259
+   "ms": 419
   },
   {
    "source": "Lever · unacademy",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 860
+   "ms": 21
   },
   {
    "source": "Lever · upgrad",
@@ -293,7 +293,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 1081
+   "ms": 145
+  },
+  {
+   "source": "Microsoft",
+   "ok": false,
+   "scanned": 10,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 20529
   },
   {
    "source": "Workday · Adobe",
@@ -301,7 +309,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 18227
+   "ms": 19791
   },
   {
    "source": "Workday · AMD",
@@ -341,7 +349,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19517
+   "ms": 19845
   },
   {
    "source": "Workday · Blackbaud",
@@ -349,7 +357,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "ms": 1
   },
   {
    "source": "Workday · Broadcom",
@@ -485,7 +493,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19321
+   "ms": 17912
   },
   {
    "source": "Workday · NXP",
@@ -641,338 +649,338 @@
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 896,
+   "scanned": 883,
    "found": 9,
-   "ms": 225
+   "ms": 274
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 8,
-   "ms": 802
+   "ms": 685
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
-   "scanned": 775,
+   "scanned": 765,
    "found": 8,
-   "ms": 750
+   "ms": 1085
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
-   "scanned": 333,
+   "scanned": 318,
    "found": 6,
-   "ms": 77
+   "ms": 95
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
-   "scanned": 719,
+   "scanned": 721,
    "found": 6,
-   "ms": 966
+   "ms": 1715
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 290,
    "found": 5,
-   "ms": 3081
-  },
-  {
-   "source": "Greenhouse · duolingo",
-   "ok": true,
-   "scanned": 60,
-   "found": 5,
-   "ms": 71
+   "ms": 6254
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
-   "scanned": 172,
+   "scanned": 174,
    "found": 5,
-   "ms": 148
+   "ms": 180
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 336,
-   "found": 4,
-   "ms": 409
+   "scanned": 339,
+   "found": 5,
+   "ms": 745
   },
   {
-   "source": "Oracle",
+   "source": "Greenhouse · duolingo",
    "ok": true,
-   "scanned": 157,
+   "scanned": 61,
    "found": 4,
-   "ms": 5168
+   "ms": 77
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 360
+   "ms": 328
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 50,
    "found": 3,
-   "ms": 24
+   "ms": 34
   },
   {
    "source": "Lever · palantir",
    "ok": true,
-   "scanned": 313,
+   "scanned": 314,
    "found": 3,
-   "ms": 247
+   "ms": 784
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
-   "scanned": 403,
+   "scanned": 404,
    "found": 2,
-   "ms": 312
+   "ms": 990
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
-   "scanned": 153,
+   "scanned": 155,
    "found": 2,
-   "ms": 138
-  },
-  {
-   "source": "Greenhouse · robinhood",
-   "ok": true,
-   "scanned": 212,
-   "found": 2,
-   "ms": 176
+   "ms": 250
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 343,
+   "scanned": 347,
    "found": 2,
-   "ms": 209
+   "ms": 236
+  },
+  {
+   "source": "Oracle",
+   "ok": true,
+   "scanned": 157,
+   "found": 2,
+   "ms": 4918
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 32,
    "found": 2,
-   "ms": 1051
+   "ms": 762
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
-   "scanned": 73,
+   "scanned": 71,
    "found": 2,
-   "ms": 1109
+   "ms": 725
   },
   {
    "source": "Ashby · cognition",
    "ok": true,
-   "scanned": 176,
+   "scanned": 175,
    "found": 1,
-   "ms": 54
+   "ms": 46
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
-   "scanned": 127,
+   "scanned": 128,
    "found": 1,
-   "ms": 39
+   "ms": 126
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
-   "scanned": 90,
+   "scanned": 89,
    "found": 1,
-   "ms": 59
+   "ms": 34
   },
   {
    "source": "Ashby · elevenlabs",
    "ok": true,
-   "scanned": 90,
+   "scanned": 91,
    "found": 1,
-   "ms": 37
+   "ms": 39
   },
   {
    "source": "Ashby · helsing",
    "ok": true,
-   "scanned": 156,
+   "scanned": 153,
    "found": 1,
-   "ms": 208
+   "ms": 88
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 65,
    "found": 1,
-   "ms": 24
+   "ms": 35
   },
   {
    "source": "Ashby · notion",
    "ok": true,
    "scanned": 171,
    "found": 1,
-   "ms": 57
+   "ms": 97
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 146,
    "found": 1,
-   "ms": 50
+   "ms": 69
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
-   "scanned": 228,
+   "scanned": 219,
    "found": 1,
-   "ms": 183
+   "ms": 104
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 177,
+   "scanned": 179,
    "found": 1,
-   "ms": 163
+   "ms": 142
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
-   "scanned": 150,
+   "scanned": 154,
    "found": 1,
-   "ms": 141
+   "ms": 134
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 320,
    "found": 1,
-   "ms": 158
+   "ms": 205
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
    "scanned": 96,
    "found": 1,
-   "ms": 73
+   "ms": 92
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 555,
+   "scanned": 553,
    "found": 1,
-   "ms": 904
+   "ms": 1148
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 309,
+   "scanned": 311,
    "found": 1,
-   "ms": 608
+   "ms": 880
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
-   "scanned": 155,
+   "scanned": 157,
    "found": 1,
-   "ms": 154
+   "ms": 318
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
-   "scanned": 239,
+   "scanned": 237,
    "found": 1,
-   "ms": 355
+   "ms": 690
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
-   "scanned": 468,
+   "scanned": 470,
    "found": 1,
-   "ms": 256
+   "ms": 302
+  },
+  {
+   "source": "Greenhouse · robinhood",
+   "ok": true,
+   "scanned": 213,
+   "found": 1,
+   "ms": 152
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
-   "scanned": 236,
+   "scanned": 231,
    "found": 1,
-   "ms": 222
+   "ms": 301
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 739,
+   "scanned": 743,
    "found": 1,
-   "ms": 577
+   "ms": 949
   },
   {
    "source": "Greenhouse · toast",
    "ok": true,
-   "scanned": 302,
+   "scanned": 303,
    "found": 1,
-   "ms": 166
+   "ms": 329
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 105,
+   "scanned": 108,
    "found": 1,
-   "ms": 134
+   "ms": 165
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
-   "scanned": 84,
+   "scanned": 86,
    "found": 1,
-   "ms": 106
+   "ms": 100
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 41,
    "found": 1,
-   "ms": 171
+   "ms": 147
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 18,
    "found": 1,
-   "ms": 607
+   "ms": 9813
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 1,
-   "ms": 891
+   "ms": 837
   },
   {
    "source": "SmartRecruiters · Canva",
    "ok": true,
    "scanned": 25,
    "found": 1,
-   "ms": 899
+   "ms": 869
   },
   {
    "source": "SmartRecruiters · Experian",
    "ok": true,
    "scanned": 81,
    "found": 1,
-   "ms": 683
+   "ms": 1040
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 168,
+   "ms": 209,
    "samples": []
   },
   {
@@ -980,7 +988,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 241,
+   "ms": 263,
    "samples": []
   },
   {
@@ -988,7 +996,7 @@
    "ok": true,
    "scanned": 25,
    "found": 0,
-   "ms": 25,
+   "ms": 29,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -1001,7 +1009,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 12,
+   "ms": 15,
    "samples": []
   },
   {
@@ -1020,9 +1028,9 @@
   {
    "source": "Ashby · langchain",
    "ok": true,
-   "scanned": 107,
+   "scanned": 102,
    "found": 0,
-   "ms": 31,
+   "ms": 50,
    "samples": [
     "Web Lead",
     "Software Engineering Manager, Enterprise Readiness & Identity",
@@ -1035,7 +1043,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 14,
+   "ms": 99,
    "samples": []
   },
   {
@@ -1043,7 +1051,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 23,
+   "ms": 78,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1056,7 +1064,7 @@
    "ok": true,
    "scanned": 76,
    "found": 0,
-   "ms": 41,
+   "ms": 42,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1077,9 +1085,9 @@
   {
    "source": "Ashby · parloa",
    "ok": true,
-   "scanned": 35,
+   "scanned": 34,
    "found": 0,
-   "ms": 27,
+   "ms": 21,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Senior IS&T Governance Partner",
@@ -1092,7 +1100,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 15,
+   "ms": 18,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1103,9 +1111,9 @@
   {
    "source": "Ashby · posthog",
    "ok": true,
-   "scanned": 10,
+   "scanned": 8,
    "found": 0,
-   "ms": 35,
+   "ms": 19,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
@@ -1116,9 +1124,9 @@
   {
    "source": "Ashby · ramp",
    "ok": true,
-   "scanned": 185,
+   "scanned": 183,
    "found": 0,
-   "ms": 87,
+   "ms": 68,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1129,9 +1137,9 @@
   {
    "source": "Ashby · replit",
    "ok": true,
-   "scanned": 34,
+   "scanned": 33,
    "found": 0,
-   "ms": 28,
+   "ms": 82,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Senior/Product Marketing Manager",
@@ -1144,7 +1152,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 41,
+   "ms": 40,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1155,9 +1163,9 @@
   {
    "source": "Ashby · sierra",
    "ok": true,
-   "scanned": 198,
+   "scanned": 197,
    "found": 0,
-   "ms": 58,
+   "ms": 71,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1170,7 +1178,7 @@
    "ok": true,
    "scanned": 35,
    "found": 0,
-   "ms": 22,
+   "ms": 25,
    "samples": [
     "Senior AI Systems Engineer",
     "Account Director - TX",
@@ -1183,7 +1191,7 @@
    "ok": true,
    "scanned": 81,
    "found": 0,
-   "ms": 27,
+   "ms": 115,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1194,22 +1202,22 @@
   {
    "source": "Ashby · synthesia",
    "ok": true,
-   "scanned": 15,
+   "scanned": 12,
    "found": 0,
-   "ms": 19,
+   "ms": 24,
    "samples": [
     "Senior Performance Copywriter, Web",
     "Staff SecOps Security Engineer ",
-    "Enterprise Account Executive",
-    "Strategic Account Executive"
+    "SEO Manager",
+    "Product Designer, Enterprise (Staff/Principal-level) "
    ]
   },
   {
    "source": "Ashby · temporal",
    "ok": true,
-   "scanned": 101,
+   "scanned": 102,
    "found": 0,
-   "ms": 35,
+   "ms": 50,
    "samples": [
     "Technical Executive Communications, Director",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1222,7 +1230,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 85,
+   "ms": 17,
    "samples": []
   },
   {
@@ -1230,7 +1238,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 68,
+   "ms": 60,
    "samples": [
     "Global Account Manager",
     "Key Account Manager",
@@ -1243,7 +1251,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 82,
+   "ms": 77,
    "samples": [
     "Account Executive, Corporate",
     "Account Executive, Strategic",
@@ -1256,7 +1264,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 48,
+   "ms": 82,
    "samples": [
     "Associate, Phone Support - DACH ",
     "Associate, Project Management",
@@ -1269,7 +1277,7 @@
    "ok": true,
    "scanned": 274,
    "found": 0,
-   "ms": 130,
+   "ms": 146,
    "samples": [
     "Account Executive, Mid Market",
     "Account Executive, Mid Market",
@@ -1282,7 +1290,7 @@
    "ok": true,
    "scanned": 253,
    "found": 0,
-   "ms": 172,
+   "ms": 180,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1293,9 +1301,9 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 225,
+   "scanned": 224,
    "found": 0,
-   "ms": 199,
+   "ms": 276,
    "samples": [
     "Accounting Intern",
     "Analyst II, Treasury Operations",
@@ -1306,9 +1314,9 @@
   {
    "source": "Greenhouse · contentful",
    "ok": true,
-   "scanned": 45,
+   "scanned": 44,
    "found": 0,
-   "ms": 55,
+   "ms": 69,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1319,22 +1327,17 @@
   {
    "source": "Greenhouse · coursera",
    "ok": true,
-   "scanned": 9,
+   "scanned": 0,
    "found": 0,
-   "ms": 47,
-   "samples": [
-    "Account Development Representative",
-    "Account Director, Coursera for Governments",
-    "Account Director, Government ",
-    "Account Director, Public Sector LATAM"
-   ]
+   "ms": 40,
+   "samples": []
   },
   {
    "source": "Greenhouse · dataiku",
    "ok": true,
    "scanned": 34,
    "found": 0,
-   "ms": 54,
+   "ms": 116,
    "samples": [
     "Analytics Engineer",
     "Associate GenAI Engineer",
@@ -1345,11 +1348,11 @@
   {
    "source": "Greenhouse · dropbox",
    "ok": true,
-   "scanned": 83,
+   "scanned": 82,
    "found": 0,
-   "ms": 150,
+   "ms": 172,
    "samples": [
-    "Account Executive",
+    "Account Executive, Growth",
     "APJ Communications Lead",
     "Application Security Engineer",
     "Application Security Engineer"
@@ -1360,7 +1363,7 @@
    "ok": true,
    "scanned": 17,
    "found": 0,
-   "ms": 44,
+   "ms": 53,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1371,9 +1374,9 @@
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 119,
+   "scanned": 121,
    "found": 0,
-   "ms": 104,
+   "ms": 157,
    "samples": [
     "Account Director, Majors - Key Customers | West Coast | Remote",
     "AI Staff Application Security Engineer | Germany | Remote",
@@ -1384,9 +1387,9 @@
   {
    "source": "Greenhouse · gusto",
    "ok": true,
-   "scanned": 89,
+   "scanned": 81,
    "found": 0,
-   "ms": 90,
+   "ms": 88,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Benefits Account Executive I, Broker Sales",
@@ -1397,9 +1400,9 @@
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 340,
+   "scanned": 345,
    "found": 0,
-   "ms": 175,
+   "ms": 147,
    "samples": [
     " Accounts Payable Specialist",
     "Analytics and AI Automation Lead",
@@ -1410,9 +1413,9 @@
   {
    "source": "Greenhouse · lightmatter",
    "ok": true,
-   "scanned": 85,
+   "scanned": 84,
    "found": 0,
-   "ms": 67,
+   "ms": 157,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1425,7 +1428,7 @@
    "ok": true,
    "scanned": 17,
    "found": 0,
-   "ms": 70,
+   "ms": 64,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Director, Strategy",
@@ -1438,7 +1441,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 59,
+   "ms": 57,
    "samples": [
     "Business Development Associate",
     "Customer Engineer",
@@ -1449,14 +1452,14 @@
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
-   "scanned": 450,
+   "scanned": 449,
    "found": 0,
-   "ms": 492,
+   "ms": 818,
    "samples": [
     "2027 - AI and People Transformation Intern, NYC",
     "2027 - Finance Intern, San Francisco",
-    "2027 - Summer Software Engineer Intern, Dublin",
-    "2027 - Tax Intern, New York City"
+    "2027 - Legal Intern, Dublin",
+    "2027 - Summer Software Engineer Intern, Dublin"
    ]
   },
   {
@@ -1464,7 +1467,7 @@
    "ok": true,
    "scanned": 63,
    "found": 0,
-   "ms": 154,
+   "ms": 116,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1477,7 +1480,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 47,
+   "ms": 56,
    "samples": [
     "AFC Analyst ",
     "AFC Operations Team Lead (Italian Speaker)",
@@ -1488,9 +1491,9 @@
   {
    "source": "Greenhouse · netskope",
    "ok": true,
-   "scanned": 137,
+   "scanned": 135,
    "found": 0,
-   "ms": 110,
+   "ms": 118,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1501,48 +1504,48 @@
   {
    "source": "Greenhouse · newrelic",
    "ok": true,
-   "scanned": 40,
+   "scanned": 42,
    "found": 0,
-   "ms": 119,
+   "ms": 91,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
-    "Account Executive - Enterprise Sales",
-    "Account Executive - Enterprise Sales (Japan)"
+    "Account Executive - Enterprise Sales (Japan)",
+    "Account Manager - Renewals (West)"
    ]
   },
   {
    "source": "Greenhouse · pagerduty",
    "ok": true,
-   "scanned": 52,
+   "scanned": 44,
    "found": 0,
-   "ms": 164,
+   "ms": 143,
    "samples": [
-    "Account Manager - Boston",
     "Account Manager (US)",
     "AI/Data Product Manager ",
-    "Business Development Representative - ATL"
+    "Business Development Representative - ATL",
+    "Business Development Representative - SF"
    ]
   },
   {
    "source": "Greenhouse · samsara",
    "ok": true,
-   "scanned": 302,
+   "scanned": 306,
    "found": 0,
-   "ms": 213,
+   "ms": 255,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
-    "Account Development Representative - DACH",
-    "Account Development Representative - DACH"
+    "Account Development Representative II",
+    "Account Development Representative II - Atlanta"
    ]
   },
   {
    "source": "Greenhouse · scaleai",
    "ok": true,
-   "scanned": 161,
+   "scanned": 155,
    "found": 0,
-   "ms": 106,
+   "ms": 105,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1555,7 +1558,7 @@
    "ok": true,
    "scanned": 71,
    "found": 0,
-   "ms": 77,
+   "ms": 96,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1568,7 +1571,7 @@
    "ok": true,
    "scanned": 78,
    "found": 0,
-   "ms": 76,
+   "ms": 87,
    "samples": [
     "AI ML Ops- Senior Engineer I",
     "AI ML Ops Software Engineer (Bangalore Hybrid)",
@@ -1579,9 +1582,9 @@
   {
    "source": "Greenhouse · sumologic",
    "ok": true,
-   "scanned": 27,
+   "scanned": 28,
    "found": 0,
-   "ms": 48,
+   "ms": 50,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1592,9 +1595,9 @@
   {
    "source": "Greenhouse · tenstorrent",
    "ok": true,
-   "scanned": 143,
+   "scanned": 144,
    "found": 0,
-   "ms": 80,
+   "ms": 87,
    "samples": [
     "Accounting Lead - Cost ",
     "Accounting Manager ",
@@ -1607,7 +1610,7 @@
    "ok": true,
    "scanned": 20,
    "found": 0,
-   "ms": 54,
+   "ms": 50,
    "samples": [
     "Developer Community Manager",
     "Director, HR",
@@ -1620,7 +1623,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 4028,
+   "ms": 26,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1633,7 +1636,7 @@
    "ok": true,
    "scanned": 13,
    "found": 0,
-   "ms": 119,
+   "ms": 2633,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1646,7 +1649,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 971,
+   "ms": 385,
    "samples": []
   },
   {
@@ -1654,7 +1657,7 @@
    "ok": true,
    "scanned": 63,
    "found": 0,
-   "ms": 1067,
+   "ms": 676,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1667,7 +1670,7 @@
    "ok": true,
    "scanned": 186,
    "found": 0,
-   "ms": 3445,
+   "ms": 183,
    "samples": [
     "Account Director - Agentic AI Enterprise Sales",
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
@@ -1680,7 +1683,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 380,
+   "ms": 156,
    "samples": []
   },
   {
@@ -1688,7 +1691,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 4190,
+   "ms": 179,
    "samples": [
     "Analyst II - SIEM/SecOps",
     "Associate / Sr. Associate- People Experience",
@@ -1697,24 +1700,11 @@
    ]
   },
   {
-   "source": "Microsoft",
-   "ok": true,
-   "scanned": 46,
-   "found": 0,
-   "ms": 3996,
-   "samples": [
-    "Software Engineer",
-    "Software Engineer II",
-    "Principal Software Engineer",
-    "Principal Software Engineer"
-   ]
-  },
-  {
    "source": "SmartRecruiters · Equinix",
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 575,
+   "ms": 758,
    "samples": []
   },
   {
@@ -1722,7 +1712,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 789,
+   "ms": 636,
    "samples": []
   },
   {
@@ -1730,7 +1720,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 596,
+   "ms": 572,
    "samples": []
   },
   {
@@ -1738,7 +1728,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 826,
+   "ms": 641,
    "samples": []
   },
   {
@@ -1746,7 +1736,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 830,
+   "ms": 666,
    "samples": []
   },
   {
@@ -1754,7 +1744,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 880,
+   "ms": 657,
    "samples": []
   },
   {
@@ -1762,7 +1752,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 870,
+   "ms": 868,
    "samples": []
   },
   {
@@ -1770,12 +1760,12 @@
    "ok": true,
    "scanned": 133,
    "found": 0,
-   "ms": 692,
+   "ms": 722,
    "samples": [
+    "Communications & Creator Strategy Manager (M/F/NB) ",
     "Junior Communications & Creator Strategy Coordinator (M/W/NB) - 6 months fixed term contract (CDD) ",
     "Security Specialist - Applications & Platforms",
-    "Spécialiste sécurité - Application & Plateforme",
-    "Team Lead security - Solutions & Integration"
+    "Spécialiste sécurité - Application & Plateforme"
    ]
   },
   {
@@ -1783,7 +1773,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 797,
+   "ms": 672,
    "samples": []
   },
   {
@@ -1791,7 +1781,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 664,
+   "ms": 763,
    "samples": []
   }
  ],
@@ -2722,6 +2712,43 @@
   }
  ],
  "jobs": [
+  {
+   "id": "amz-10632461",
+   "title": "LXD Manager, OEX Training, OEX Training - TSI/RCS",
+   "company": "Amazon",
+   "location": "Hyderabad, Telangana, IND",
+   "locationLabel": "Hyderabad",
+   "fit": "india",
+   "remote": false,
+   "url": "https://www.amazon.jobs/en/jobs/10632461/lxd-manager-oex-training-oex-training-tsi-rcs",
+   "source": "Amazon",
+   "sourceType": "employer",
+   "postedAt": "2026-12-17T00:00:00.000Z",
+   "firstSeen": "2026-12-17T22:12:18.809Z",
+   "score": 100,
+   "tier": "excellent",
+   "reasons": [
+    "Learning & training leadership"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "AI evaluation / quality",
+    "People management",
+    "Learning & training",
+    "Governance / standards",
+    "Automation",
+    "Change management"
+   ],
+   "domains": [
+    "ai",
+    "learning"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Operations Enablement and Excellence Training (OEXT) is a global organization supporting Operations teams in their training needs across Buyer Risk Prevention (BRP), Trust and Store Integrity (TSI), and Trustworthy Shopping Experience (TSE) - as well as partnering on mandatory training requirements managed by Risk and Compliance Solutions (RCS). We are looking for a strong manager to lead part of our team to develop ",
+   "description": "Operations Enablement and Excellence Training (OEXT) is a global organization supporting Operations teams in their training needs across Buyer Risk Prevention (BRP), Trust and Store Integrity (TSI), and Trustworthy Shopping Experience (TSE) - as well as partnering on mandatory training requirements managed by Risk and Compliance Solutions (RCS). We are looking for a strong manager to lead part of our team to develop global training content to drive investigator performance. The successful candidate will manage a team of learning experience designers. This includes regular meetings with direct reports, the global team, and business stakeholders. It also includes resource planning and allocation, delivering programmatic goals, and managing the team’s performance. The candidate will also be expected to drive content- related programs from conception to delivery, working in collaboration with global stakeholders. This role requires an individual with excellent instructional design, people management, and project management skills. The candidate must be a self-starter, with strong attention to detail, capable of diving deep, and able to work in a fast-paced and dynamic environment. Great interpersonal skills, strong verbal and written communication, time management, and the ability to deal with ambiguity are required. Demonstrated affinity for technology and a background in training, instructional design, technical writing, editing, and information design would be a plus. A passion for communicating effectively is essential to the role. Key job responsibilities - Direct and develop a cross-functional team, establishing performance standards, coaching for growth, and building organizational capability to deliver scalable learning solutions that meet evolving compliance requirements. - Use and promote tech advances including AI to drive efficiency and improve team deliverables - Lead strategic training teams ensuring regulatory compliance through comprehensive training programs that directly support business risk mitigation and operational excellence. - Define and execute multi-year training strategies and roadmaps aligned with Director and VP-level business objectives, translating regulatory requirements and business priorities into actionable learning initiatives that drive measurable improvements in investigator performance and compliance outcomes. - Balance competing priorities, make data-driven trade-offs between time, quality, and resources, and ensure training delivery meets service level agreements while maintaining the highest quality standards for regulatory training content. - Architect and oversee the development of specialized compliance training covering Anti-Money Laundering, Counter Financing of Terrorism, Safeguarding, Complaints, Risk Management, and Business Continuity Planning, ensuring content meets regulatory standards and supports business risk management objectives. - Drive organizational efficiency through automation and innovation, implementing automated QuickSight dashboards and AI-powered chatbots that enhance audit readiness, streamline talent management processes, and enable data-driven decision-making across the training organization. - Establish and scale performance evaluation frameworks and quality assurance processes. Lead capacity planning and resource allocation strategies. - Facilitate cross-organizational collaboration by connecting stakeholders across multiple business units, empowering teams to innovate learning solutions using instructional design standards and emerging AI technologies, and driving adoption of scalable, sustainable learning practices. - Support enterprise-level compliance initiatives by partnering with internal and external auditors, providing strategic insights on training effectiveness, and continuously enhance processes. - Contribute to OEXT's global community - Experience defining program requirements and using data and metrics to determine improvements - Experience working cross functionally with tech and non-tech teams - Experience delivering cross functional projects - 1+ years of experience managing or leading instructional designers - Knowledge of instructional design models and frameworks - Experience with Learning Management Systems - Experience implementing repeatable processes and driving automation or standardization - Knowledge of Microsoft Excel (macros, pivots, lookups) at an advanced level - Experience in creating process improvements with automation and analysis, or experience delivering results for large, cross-functional initiatives/projects - Bachelor's degree or equivalent, or experience in instructional design with a software technology company - Experience designing and developing training materials in all modalities including ILT, e-learning and video - UX design - Experience authoring proposals and reports Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
+  },
   {
    "id": "gh-datacamp-8401855",
    "title": "Curriculum Manager - Cyber Security",
@@ -3825,18 +3852,18 @@
    "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nAs Harvey's first Content Designer, you'll shape how people understand, interact with, and trust our product. You'll lead content design across interfaces and AI responses, defining everything from terminology and interaction patterns to how Harvey expresses itself.\n\nWorking closely with product designers, engineers, PMs, and AI researchers, you'll bring clarity and consistency to experiences across the Harvey ecosystem. You'll lay the foundations for our content practice and develop the tools and guidance that help teams put content principles into practice as they design and ship.\n\nWe're looking for someone who combines strong writing craft with systems thinking and a clear point of view on AI experiences.\n\n\n\n\nWHAT YOU'LL DO\n\n - Define Harvey's voice, tone, and content principles across interfaces and AI responses.\n\n - Lead content design of key experiences, from initial concept through polished execution.\n\n - Develop AI-assisted tools and guidance that help teams apply content standards as they build.\n\n - Champion a high design bar, helping the team make thoughtful, intentional decisions at every step.\n   \n   \n\n\nWHAT YOU HAVE\n\n - 8+ years (Staff) in content design, UX writing, or content strategy, with a portfolio that demonstrates your best work.\n\n - Ability to translate complex concepts into clear, intuitive language for expert audiences.\n\n - Deep understanding of voice, tone, and content systems, with a strong sense of writing craft.\n\n - Ability to design AI experiences and use AI-assisted tools to scale content quality.\n\n - Ability to move between content details and broader strategy, building a content practice while maintaining a high pace of execution and quality bar.\n\n - Ability to clearly articulate system decisions and tradeoffs to designers, engineers, and cross-functional partners\n\n - Strong opinions, loosely held, being comfortable challenging conventions and evolving best practices as the discipline changes\n\n - Comfort operating in ambiguous problem spaces and bringing structure where it doesn't yet exist\n\n - Excellent communication and storytelling skills to articulate content decisions and rationale.\n\n\n\n\nCOMPENSATION\n\n$195,500- 264,500 USD \n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-MV1\n\n\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
   },
   {
-   "id": "gh-databricks-8964086002",
+   "id": "gh-databricks-8964095002",
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
    "company": "Databricks",
-   "location": "Paris, France; London, United Kingdom",
-   "locationLabel": "Paris, France; London, United Kingdom",
+   "location": "Munich, Germany; London, United Kingdom",
+   "locationLabel": "Munich, Germany; London, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002",
    "source": "Greenhouse · databricks",
    "sourceType": "employer",
-   "postedAt": "2026-11-27T15:41:17.000Z",
-   "firstSeen": "2026-12-17T13:19:38.491Z",
+   "postedAt": "2026-11-27T15:44:44.000Z",
+   "firstSeen": "2026-12-17T22:12:18.809Z",
    "score": 65,
    "tier": "good",
    "reasons": [
@@ -3890,7 +3917,7 @@
   },
   {
    "id": "gh-toast-8406832",
-   "title": "Manager, Training Delivery",
+   "title": "Senior Manager, Training Delivery",
    "company": "Toast",
    "location": "Remote; Remote - USA",
    "locationLabel": "Remote (; Remote   USA)",
@@ -3957,39 +3984,6 @@
    "visaEvidence": "",
    "snippet": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scali",
    "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nWe're hiring a learning experience designer who builds the agentic workflows that generate and localize multimedia courses, training plans, interactive resources and assessments and that enable our Education team’s work to scale. Harvey reaches more customers, enters new markets, and adds product surfaces every quarter, and our learning content has to reach all of them at the same pace. You'll design and produce automated workflows that uphold the best practices of learning theory and visual design, and personalize their output to meet our customers’ needs.\n\nYour experience in learning design and in applied, scalable practice means that you'll work from our learning architecture and standards and industry best practices rather than a detailed brief. Given a persona, a feature, and a desired work-related outcome, you'll scope the course, build it, measure it, and improve it with minimal direction. You identify and pick up new tools quickly and start on the next problem without waiting to be asked.\n\n\n\n\n\n\n\nWHAT YOU'LL DO\n\n\n\n\nDESIGN AND BUILD LEARNING\n\n - Design and produce Harvey Academy courses, short videos, and in-product walkthroughs for associates, partners, in-house counsel, and administrators.\n\n - Write measurable learning objectives and build assessments that ask learners to complete real tasks in Harvey and test their real-world skills.\n\n - Apply evidence-based learning design (e.g., multimedia principles, worked examples, and retrieval practice) and visual design principles (hierarchy, typography, layout, and the Harvey brand system) to every asset.\n\n - Produce video and audio that’s on brand and as needed: scripts, storyboards, screen capture, voiceover, editing, and captions.\n\n - Meet localization and accessibility standards in every asset you publish.\n\n\nBUILD AND EVOLVE AGENTIC WORKFLOWS\n\n - Start your content design by mapping out agentic workflows where agents draft scripts, storyboards, assessment items, and make course updates from a variety of content and data sources, and you determine where and when HITL review is required to ensure quality standards are met.\n\n - Design, write and maintain the skills, templates, and evaluation sets those agents use, and revise them as the product changes and as course performance data and feedback come in. Develop content design and maintenance rubrics to ensure your agents understand and uphold our quality standard.\n\n - Measure agent output continually, find where it falls short, and fix the source.\n\n - Extend your workflows to new surfaces and markets, including updates triggered by product releases and agent-drafted translations.\n\n\nPUBLISH, MEASURE, AND IMPROVE\n\n - Publish and maintain content in our tooling and platforms, and keep each asset current as Harvey ships new features every week.\n\n - Use completion, assessment, and product usage data to decide what to fix.\n\n - Work in short, fast cycles. Pilot a small version, share results with the team, and change course if the data prompts it.\n\n\nCOLLABORATE\n\n - Partner with Product, Product Marketing, Customer Success, Support, and Legal Engineering on subject-matter review and release readiness.\n\n - Build and document your workflows for scale so other designers (within our team and others) can reuse and extend them.\n\n\n\n\n\nWHAT YOU HAVE\n\n - 6-7 years designing and producing multimedia learning and credentialing content for a technical product, and a portfolio of courses, videos, and assessments to show\n\n - Demonstrated hands-on experience in building agentic workflows that accelerate, optimize and/or scale content design and development without sacrificing quality. This might include SME, course outline, audio script, storyboard, or localization agents.\n\n - Strong visual design and production skills with tools such as Figma, Camtasia, Adobe, Parta.io http://Parta.io, Claude, Cursor, Lokalise\n\n - Command of instructional design frameworks, and the judgment to match the format to the learning problem\n\n - Experience writing course & credential content with measurable objectives, defensible items, and clear pass criteria\n\n - Technical fluency to configure tools and build simple automations\n\n - Comfort learn and experimenting with new tools quickly and the initiative to find the tools you need\n\n - Clear writing, and the ability to explain a technical workflow to a lawyer and a legal workflow to an engineer\n\n\n\n\nNICE TO HAVE\n\n - Experience teaching lawyers or other professionals, or working in legal education, a law firm, or a legal technology company.\n\n - Scripting or coding skills (e.g., Python, HTML or CSS) for interactive content or production automation\n\n - Experience with localization workflows, translation memory, or multilingual content\n\n\n\n\n\nCOMPENSATION\n\n$112,000 - $154,000 USD\n\n\n"
-  },
-  {
-   "id": "amz-10611028",
-   "title": "Instructional Designer, INFC Learning and Development",
-   "company": "Amazon",
-   "location": "Bengaluru, Karnataka, IND",
-   "locationLabel": "Bengaluru",
-   "fit": "india",
-   "remote": false,
-   "url": "https://www.amazon.jobs/en/jobs/10611028/instructional-designer-infc-learning-and-development",
-   "source": "Amazon",
-   "sourceType": "employer",
-   "postedAt": "2026-11-23T00:00:00.000Z",
-   "firstSeen": "2026-11-26T07:29:33.881Z",
-   "score": 63,
-   "tier": "good",
-   "reasons": [
-    "Learning content"
-   ],
-   "skills": [
-    "AI evaluation / quality",
-    "People management",
-    "Learning & training",
-    "Governance / standards"
-   ],
-   "domains": [
-    "learning"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Instructional designer - Job Description At Amazon, our mission is to be Earth's most customer-centric company. We're seeking an exceptional Instructional Designer to join our INFC Learning team to design, develop, and deliver innovative learning solutions that enhance strategic capabilities across the INFC organization. The ideal candidate will have proven experience in instructional design with a strong portfolio d",
-   "description": "Instructional designer - Job Description At Amazon, our mission is to be Earth's most customer-centric company. We're seeking an exceptional Instructional Designer to join our INFC Learning team to design, develop, and deliver innovative learning solutions that enhance strategic capabilities across the INFC organization. The ideal candidate will have proven experience in instructional design with a strong portfolio demonstrating expertise in visual design and multimedia content creation. You will be responsible for designing and developing innovative learning content that enhances strategic capabilities within the INFC organization. You must be skilled in creating engaging training materials including graphics, visual designs, branded materials, posters, One Point Lessons (OPLs), infographics, and video content. The role involves developing comprehensive storyboards, effective assessments, and managing learning projects of varying scales while maintaining high quality standards. Success in this role requires strategic thinking ability with a creative problem-solving approach, excellence in project management with keen attention to detail, and good communication, presentation, and interpersonal skills. Key job responsibilities As an Instructional Designer, you will partner with Operations, Business, Program, and Training Delivery teams to identify training needs, define learning objectives, and create high-impact content that drives knowledge retention and performance improvement. Adhering to the core principles of adult learning theory, you will design engaging, interactive learning experiences across multiple modalities. Conduct training needs analysis in collaboration with stakeholders to identify skill gaps and define learning objectives aligned with business goals. Design and develop instructional content using adult learning principles, including bite-size/mobile learning, One Point Lessons (OPLs), infographics, instructor-led training (ILT), blended learning, and video-based modules. Create compelling visual designs, branded materials, posters, storyboards, and multimedia content that enhance learner engagement and knowledge retention. Develop effective assessments and evaluation frameworks to measure learning outcomes and periodically assess training effectiveness. Manage end-to-end learning projects of varying scales — from scoping and story boarding through development, review, and deployment — while maintaining high quality standards and timelines. Leverage authoring tools and technologies (e.g., Articulate Storyline/Rise, Adobe Creative Suite, Camtasia, Canva) to produce professional-grade learning assets. Continuously iterate on learning content based on learner feedback, assessment data, and evolving business needs. A day in the life Bachelor's degree in Instructional Design, Education, Communications, or a related field. 2+ years of experience in instructional design, e-learning development, or content development. Proficiency in at least one e-learning authoring tool (Articulate Storyline/Rise, Adobe Captivate, or equivalent). Strong visual design skills with experience in graphic design tools (Adobe Creative Suite, Canva, or equivalent). Demonstrated ability to create storyboards, learning scripts, and multimedia content. Excellent written and verbal communication skills - Experience with written and verbal communication and presentation - Experience using Microsoft Office (Excel, Word, PowerPoint, Outlook) - Experience analyzing data and creating reports for leadership - Experience communicating complex concepts clearly and persuasively to different audiences - Experience working with customers with a passion for delivering exceptional service, or experience managing full application stacks from the OS up through custom applications and experience that includes strong analytical skills, attention to detail, and effective communication abilities - Bachelor's degree or equivalent, or 2+ years of content creation or similar experience - Knowledge of Microsoft Office products and applications (Excel, PowerPoint, Word, Visio, and MS Project) at an advanced level - Experience using strong customer service, communication, and interpersonal skills - Experience using content publishing tools to write, format, manage and publish high-quality content - Experience with instructional design, curriculum architecture, or training program development - Can use AI for legal research, contract analysis, or document review experience Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
   },
   {
    "id": "gh-gitlab-8922693002",
@@ -4187,18 +4181,18 @@
    "description": ""
   },
   {
-   "id": "gh-fivetran-8214589003",
+   "id": "gh-fivetran-8214600003",
    "title": "Manager, Technical Enablement",
    "company": "Fivetran",
-   "location": "Remote, New York, United States, AMER; USA - New York (dbt)",
-   "locationLabel": "Remote (New York  United States  AMER; USA   New York  dbt)",
+   "location": "Remote, Texas, United States, AMER; USA - New York (dbt)",
+   "locationLabel": "Remote (Texas  United States  AMER; USA   New York  dbt)",
    "fit": "remote-restricted",
    "remote": true,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214589003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
    "source": "Greenhouse · fivetran",
    "sourceType": "employer",
-   "postedAt": "2026-11-23T23:07:12.000Z",
-   "firstSeen": "2026-12-17T13:19:38.491Z",
+   "postedAt": "2026-11-23T23:12:59.000Z",
+   "firstSeen": "2026-12-17T22:12:18.809Z",
    "score": 58,
    "tier": "good",
    "reasons": [
@@ -4327,22 +4321,22 @@
    "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
-   "snippet": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-c",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... At Duolingo, we teach millions of people around the world to use a new language in real life. Come shape how they learn. As Director of Learning Design, you’ll co-lead a product area within Duolingo’s Language Learning Pillar alongside its Product Management and Engineering leads. You’ll bring the learning perspective to decisions about what we build, how we teach, and how we know it’s working. This role is based in our New York or Pittsburgh office. 🧠 You will... Lead learning strategy. Define what learners should be able to do and use learning science, language pedagogy, learner insights, and product data to translate those goals into priorities for the shared product roadmap. Build and test better ways to teach. Partner with Product, Design, Engineering, and Data to connect instruction, practice, assessment, and progression into a coherent learning experience. Define what success looks like, test ideas, and use the results to improve what we build. Make thoughtful use of AI. Guide teams in using AI to generate learning content and make learning more effective and personalized. Set quality standards and ensure AI outputs meet them. Develop learning design talent. Coach learning design managers and individual contributors to strengthen their craft, sharpen their product judgment, and turn pedagogical expertise into experiences learners enjoy. ✅ You have... Depth in language learning design: Experience designing consumer language learning products with proven impact at scale. Product sense and creative judgment. A feel for what makes a learning experience simple and motivating, and experience turning learning goals into roadmaps and leading cross-functional initiatives from concept through launch and iteration. People leadership: Experience leading multi‑disciplinary teams; experience managing managers and setting high bars for craft and delivery. Operational rigor: Proficiency in large-scale content operations, QA processes, and tooling to maintain quality across multiple languages; ideally, experience with human‑in‑the‑loop AI workflows. Outstanding communication: Clear, kind, and persuasive across audiences, including executive and cross‑functional. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences such as adaptive instruction, personalized practice, or conversational learning. Deep familiarity with Duolingo and thoughtful ideas for making it more effective and engaging. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $196,000 &mdash; $294,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
+   "snippet": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We’re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be. Yo",
+   "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We’re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be. You’ll work with curious, talented people who challenge and support one another, take real ownership and care deeply about the impact of their work. Together, we’re helping millions of people around the world build a lasting learning habit - and having fun along the way. About the role... At Duolingo, we teach millions of people around the world to use a new language in real life. Come shape how they learn. As Director of Learning Design, you’ll co-lead a product area within Duolingo’s Language Learning Pillar alongside its Product Management and Engineering leads. You’ll bring the learning perspective to decisions about what we build, how we teach, and how we know it’s working. This role is based in our New York or Pittsburgh office. 🧠 You will... Lead learning strategy. Define what learners should be able to do and use learning science, language pedagogy, learner insights, and product data to translate those goals into priorities for the shared product roadmap. Build and test better ways to teach. Partner with Product, Design, Engineering, and Data to connect instruction, practice, assessment, and progression into a coherent learning experience. Define what success looks like, test ideas, and use the results to improve what we build. Make thoughtful use of AI. Guide teams in using AI to generate learning content and make learning more effective and personalized. Set quality standards and ensure AI outputs meet them. Develop learning design talent. Coach learning design managers and individual contributors to strengthen their craft, sharpen their product judgment, and turn pedagogical expertise into experiences learners enjoy. ✅ You have... Depth in language learning design: Experience designing consumer language learning products with proven impact at scale. Product sense and creative judgment. A feel for what makes a learning experience simple and motivating, and experience turning learning goals into roadmaps and leading cross-functional initiatives from concept through launch and iteration. People leadership: Experience leading multi‑disciplinary teams; experience managing managers and setting high bars for craft and delivery. Operational rigor: Proficiency in large-scale content operations, QA processes, and tooling to maintain quality across multiple languages; ideally, experience with human‑in‑the‑loop AI workflows. Outstanding communication: Clear, kind, and persuasive across audiences, including executive and cross‑functional. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences such as adaptive instruction, personalized practice, or conversational learning. Deep familiarity with Duolingo and thoughtful ideas for making it more effective and engaging. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $196,000 &mdash; $294,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
   },
   {
-   "id": "gh-intercom-8337122",
+   "id": "gh-intercom-8155306",
    "title": "Senior Customer Education Manager, Live Programs",
    "company": "Fin",
-   "location": "Dublin, Ireland; London, Greater London, England, United Kingdom",
-   "locationLabel": "Dublin, Ireland; London, Greater London, England, United Kingdom",
+   "location": "London, England; London, Greater London, England, United Kingdom",
+   "locationLabel": "London, England; London, Greater London, England, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
    "source": "Greenhouse · intercom",
    "sourceType": "employer",
-   "postedAt": "2026-10-30T16:51:32.000Z",
-   "firstSeen": "2026-12-17T13:19:38.491Z",
+   "postedAt": "2026-10-30T16:51:30.000Z",
+   "firstSeen": "2026-12-17T22:12:18.809Z",
    "score": 55,
    "tier": "fair",
    "reasons": [
@@ -4364,6 +4358,39 @@
    "visaEvidence": "",
    "snippet": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel",
    "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI. Ready to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce. What's the opportunity? Fin's Customer Education team drives customer onboarding, adoption, and transformation at scale through on-demand and live educational experiences. Live programming has the opportunity to genuinely connect with customers in unique ways that cut through the noise to build relationships that drive adoption. As a result, we’re looking for someone who can make this program exceptional. As our Senior Customer Education Manager, Live Programs, you'll own the live training program end-to-end: designing the curriculum, building and delivering the content, running our flagship Fin Academy Live event, and supporting strategic customers alongside our Deployment Services team. This is a high-visibility role where you'll regularly present to users, admins and C-suite audiences, and shape how Fin shows up in the room. This role requires travel to support live events and customer engagements throughout the year. What will I be doing? Own the live education program end-to-end by setting the vision, roadmap, and success metrics for what we run, for whom, and to what outcome. Design and deliver engaging, live experiences including webinars, cohorts, in-person workshops, and our annual Fin Academy Live event in order to drive customer outcomes and retention. Partner with the Deployment Services team to define, create, and deliver tailored training to Enterprise customers, ensuring their teams are able to manage and scale Fin past the initial deployment. Partner with the Customer Education team to plan and maintain a holistic training curriculum that supports our customers’ and company’s objectives to provide a cohesive, end-to-end learning experience across all of Fin Academy’s offerings. Continually iterate on offerings to increase their impact on onboarding, feature adoption, and automation rate and to incorporate feedback from customers, partners, and cross-functional teams. What skills do I need? 8+ years of training experience with 3–5 years in a SaaS or tech environment; professional services and/or customer success experience required. Strong grasp of adult learning principles and best practices that underpin effective and supportive live training experiences. Proven content design skills with a track record of producing presentations and training that have clear information hierarchy, a relentless focus on driving customer action, and uses grounded examples to ensure concepts land. Able to understand and clearly communicate complex, technical concepts and the nuances of AI products. Strong executive presence with the ability to deliver compellingly to both large audiences and small groups. This includes an ability to present in high stakes situations with our largest customers and their senior management. Skilled at maintaining engagement with all audiences and adapting in the moment whether that's managing a derailed discussion, a difficult question, or an unengaged group. Superb program management skills, including stakeholder management, SME engagement, and end-to-end project management to lead large initiatives. #LI-Hybrid Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. At Fin, we want to give people what they need to do the best work of their careers. Our benefits and programs are designed to support your health and wellbeing, your family, your time away from work, and your financial future. Offerings vary by location in line with local practices and requirements. Learn more about working at Fin and the benefits we offer at fin.ai/careers . Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records. Policies Fin has a hybrid working policy. We believe that working in person helps us stay connected, collaborate easier and create a great culture while still providing flexibility to work from home. We expect employees to be in the office at least three days per week. We have a radically open and accepting culture at Fin. We avoid spending time on divisive subjects to foster a safe and cohesive work environment for everyone. As an organization, our policy is to not advocate on behalf of the company or our employees on any social or political topics out of our internal or"
+  },
+  {
+   "id": "gh-okta-8407531",
+   "title": "Director, Content Strategy & Messaging",
+   "company": "Okta",
+   "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada; San Francisco, CA, United States",
+   "locationLabel": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada; San Francisco, CA, United States",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407531",
+   "source": "Greenhouse · okta",
+   "sourceType": "employer",
+   "postedAt": "2026-11-25T16:32:18.000Z",
+   "firstSeen": "2026-12-17T22:12:18.809Z",
+   "score": 54,
+   "tier": "fair",
+   "reasons": [
+    "Docs/content leadership"
+   ],
+   "skills": [
+    "People management",
+    "Learning & training",
+    "Content strategy",
+    "Change management"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an",
+   "description": "Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence. This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk. Okta is seeking a strategic, outcomes-driven leader to serve as Director, Content Strategy & Messaging . In this role, you will architect a net-new, market-defining thought leadership engine designed to establish Okta as the undisputed authority in identity security while directly fueling our enterprise demand generation and seller go-to-market motions. Reporting within Product Marketing, you will bridge the gap between high-level market perspectives and pipeline-generating commercial execution. You will establish the intellectual property, proprietary research, and distinct viewpoints that shape market perception, partnering directly with PR and Communications to amplify those messages and orchestrating activation across Demand Generation, Brand, and Sales to convert market attention into demand. Additionally, you will guide a talented team responsible for translating Okta’s overarching corporate narrative into high-impact customer-facing assets—including executive pitch decks, global event content, and field conversation tools. What You’ll Do 1. Build & Scale a Demand-Driving Thought Leadership Engine Define and lead the overarching thought leadership strategy across Okta’s core narrative pillars, systematically staking our claim on critical conversations across identity security and AI. Direct proprietary, research-backed editorial agendas, flagship industry reports, benchmark studies, and provocative points of view (POVs) that challenge conventional industry paradigms and earn distinct market ownership. Partner closely with Corporate Communications, PR, and Brand to turn macro thought leadership moments into multi-touch integrated demand campaigns, executive roundtables, and pipeline-generating initiatives. Partner with Solution and Product Marketing teams to distill industry research and narrative viewpoints into practical meeting-starters and deal-acceleration tools for enterprise sellers. 2. Activate the Corporate Narrative Across Channels, Events & Regions Lead the team in translating the broader corporate narrative into scalable enterprise pitch decks, keynote presentations, narrative playbooks, and messaging guides that serve as the standard across Marketing and Sales. Bring narrative to life across high-profile global touchpoints—including tier-1 events (Oktane, executive summits, third-party conferences), digital and web experiences, and integrated marketing campaigns. Act as a critical bridge between Executive Leadership, Analyst Relations, and Product teams to ensure outward-facing messaging remains consistent across C-suite keynotes, analyst briefings, and customer conversations. Partner with regional marketing and sales leadership across the Americas, EMEA, and APJ to ensure narratives and thought leadership programs are effectively localized and adapted for regional market dynamics. 3. Lead, Coach, and Develop a High-Performing Team Lead and inspire a growing team of product and content marketers and foster a high-trust and agile team culture Serve as an active player-coach: invest in developing your team's narrative craft, critical thinking, strategic writing, and executive presence. What You Bring to the Role Required Qualifications & Experience Thought Leadership Strategy & Execution: 8–10+ years of progressive B2B enterprise marketing experience, with a proven track record of building and scaling research-driven thought leadership engines that demonstrably shaped market category perception and drove pipeline. Narrative Activation & Team Leadership: Proven experience leading teams in translating corporate narratives and complex technology concepts into compelling enterprise pitch decks, event keynotes, and sales enablement assets. Cross-Functional Orchestration: Exceptional ability to align and mobilize cross-functional partners—particularly PR/Comms, Demand Generation, Brand, Product Marketing, Analyst Relations, and Enterprise Sales. Commercial & Field Acumen: Strong understanding of the enterprise sales cycle, with experience turning macro perspectives into practical sales conversation tools that accelerate deals. People Management: Minimum 3–5 years of direct people leadership experience with a demonstrated dedication to coaching, mentoring, and team development. Preferred Qualifications Domain Knowledge: Familiarity with Identity and Access Management (IAM/CIAM), Cybersecurity, Zero Trust architecture, or the security implications of Enterprise AI. Portfolio of Impact: Experience spearheading flagship industry research reports, executive thought leadership platforms, or high-impact keynote and narrative programs. #LI - Hybrid REQ5173 Below is the annual base salary range for candidates located in San Francisco Bay Area. Your actual base salary will depend on factors such as your skills, qualifications, experience, and work location. In addition, Okta offers equity (where applicable), bonus, and benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies. To learn more about our Total Rewards program please visit: https://rewards.okta.com/us . The annual base salary range for this position for candidates located in the San Francisco Bay area is between: $246,000 &mdash; $338,000 USD Below is the annual base salary range for candidates located in California (excluding San Francisco Bay Area), Colorado, Illinois, New York an"
   },
   {
    "id": "ab-openai-8ad567c5-70ca-46bf-85ae-eb5bbc8a2a39",
@@ -4562,8 +4589,8 @@
    "pinned": false,
    "visa": "unknown",
    "visaEvidence": "",
-   "snippet": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-c",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... Learning is at the heart of Duolingo’s product, and AI is opening new ways to create, personalize, and evaluate learning experiences. We’re looking for a VP of Learning Design to lead our 40+ person Learning Experience (LX) organization day to day and help make every lesson more effective, motivating, and memorable for hundreds of millions of learners. Reporting to the VP of Learning Experience, you’ll help shape how Duolingo teaches, with your primary focus on building a strong organization and developing its people. You’ll lead through directors and other senior leaders, strengthen the team’s learning design and product capabilities, and ensure LX delivers strong results in partnership with Product, Design, Engineering, and Data across language, math, music, and chess. This role is based in our New York or Pittsburgh office. 🧠 You will... Help millions of people learn more effectively, identifying opportunities to improve how Duolingo teaches and guiding LX leaders to turn those opportunities into better learning experiences. Build a high-performing LX organization and leadership team, owning organizational design, hiring, leadership development, performance management, succession planning, and team health. Ensure LX delivers on its commitments, allocating resources to the highest-impact work, holding leaders accountable for results, and helping them resolve obstacles. Strengthen product capabilities across LX, helping leaders coach their teams to make sound product decisions, write clear specs and roadmaps, present effectively at Product Review, and use AI to ship small experiments independently. Represent LX in key cross-functional forums, build strong partnerships, and help its leaders influence product decisions and resolve cross-team challenges. ✅ You have... Experience leading a multidisciplinary organization through directors and other senior leaders in a fast-moving, product-led environment. A passion for people leadership, with a track record of developing strong leaders, empowering teams to take ownership, and delivering results through others. Meaningful grounding in learning design, learning science, or a related discipline, with the judgment to coach experts and connect learning principles to product decisions. Experience shaping consumer products through the teams you lead, including using AI to accelerate product development or content generation. Excellent executive communication and judgment, with the ability to make difficult tradeoffs, influence senior leaders across functions, and lead through ambiguity and change. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences or systems for generating and evaluating learning content at scale. Experience at a founder-led or rapidly scaling consumer technology company. Significant experience using Duolingo, and opinions about how to make it better. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $330,000 &mdash; $550,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
+   "snippet": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We’re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be. Yo",
+   "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We’re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be. You’ll work with curious, talented people who challenge and support one another, take real ownership and care deeply about the impact of their work. Together, we’re helping millions of people around the world build a lasting learning habit - and having fun along the way. About the role... Learning is at the heart of Duolingo’s product, and AI is opening new ways to create, personalize, and evaluate learning experiences. We’re looking for a VP of Learning Design to lead our 40+ person Learning Experience (LX) organization day to day and help make every lesson more effective, motivating, and memorable for hundreds of millions of learners. Reporting to the VP of Learning Experience, you’ll help shape how Duolingo teaches, with your primary focus on building a strong organization and developing its people. You’ll lead through directors and other senior leaders, strengthen the team’s learning design and product capabilities, and ensure LX delivers strong results in partnership with Product, Design, Engineering, and Data across language, math, music, and chess. This role is based in our New York or Pittsburgh office. 🧠 You will... Help millions of people learn more effectively, identifying opportunities to improve how Duolingo teaches and guiding LX leaders to turn those opportunities into better learning experiences. Build a high-performing LX organization and leadership team, owning organizational design, hiring, leadership development, performance management, succession planning, and team health. Ensure LX delivers on its commitments, allocating resources to the highest-impact work, holding leaders accountable for results, and helping them resolve obstacles. Strengthen product capabilities across LX, helping leaders coach their teams to make sound product decisions, write clear specs and roadmaps, present effectively at Product Review, and use AI to ship small experiments independently. Represent LX in key cross-functional forums, build strong partnerships, and help its leaders influence product decisions and resolve cross-team challenges. ✅ You have... Experience leading a multidisciplinary organization through directors and other senior leaders in a fast-moving, product-led environment. A passion for people leadership, with a track record of developing strong leaders, empowering teams to take ownership, and delivering results through others. Meaningful grounding in learning design, learning science, or a related discipline, with the judgment to coach experts and connect learning principles to product decisions. Experience shaping consumer products through the teams you lead, including using AI to accelerate product development or content generation. Excellent executive communication and judgment, with the ability to make difficult tradeoffs, influence senior leaders across functions, and lead through ambiguity and change. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences or systems for generating and evaluating learning content at scale. Experience at a founder-led or rapidly scaling consumer technology company. Significant experience using Duolingo, and opinions about how to make it better. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $330,000 &mdash; $550,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
   },
   {
    "id": "gh-purestorage-8470598",
@@ -4754,38 +4781,6 @@
    "visaEvidence": "",
    "snippet": "FEQ427R548 The Impact You Will Have The pace of Data and AI is outrunning how most teams enable their field. Databricks ships at the edge of innovation, new products, frontier AI, deeper alliances, faster than any seller can absorb. The problem? Innovation the field can't explain simply doesn't drive adoption. In this role, you'll build the strategy, plan, process, and engine that turn our fast-moving products and GT",
    "description": "FEQ427R548 The Impact You Will Have The pace of Data and AI is outrunning how most teams enable their field. Databricks ships at the edge of innovation, new products, frontier AI, deeper alliances, faster than any seller can absorb. The problem? Innovation the field can't explain simply doesn't drive adoption. In this role, you'll build the strategy, plan, process, and engine that turn our fast-moving products and GTM alliances into enablement that drives revenue, making the complex simple. At Databricks, we're all builders. On the Global Sales Enablement team, partnering across Product, Marketing, GTM, Alliances, and the field, you'll put our newest products and partnerships into sellers' hands while they're still an edge over the competition. This is an individual-contributor role, you lead through cross-functional influence and what you build. What You'll Do Own the strategy, plan, process, and enablement engine, from onboarding through competitive readiness, over a 6 to 12 month horizon. Design the programs and sales plays that drive revenue, not just readiness: tie every motion to pipeline, consumption, and win rate, and choose the right motion for each goal. Turn our product priorities into field-ready enablement fast: positioning, demos, competitive readiness, and deal support, live within days of a launch. Enable the field to sell with and through our go-to-market partnerships and strategic alliances: co-sell plays, joint value props, and the partnership context that shapes a deal. Build and deliver at scale: AI pipelines, vibe coding, and automation for first drafts you curate for impact, plus the LMS and sales tooling to distribute, lift productivity, and track performance. Set the operating rhythm, cadence, metrics, and reviews, that others adopt, and keep a tight loop with the field and SMEs so friction and lost-deal patterns feed straight back into what you build. What Success Looks Like Within 6 to 12 months, the field is ready before every major launch or motion goes live, not a quarter after, measured by launch readiness and certification attainment across your target sales population. Your enablement moves the numbers that matter: more qualified use cases created, higher consumption, and measurable influence on deal velocity and win rate in competitive situations. Sellers actually use what you build. Adoption of your assets is high and rising, and reps reach for them in live customer conversations. Sales leaders treat you as their go-to enablement partner, and the operating rigor you instill becomes the standard beyond your own programs. Enablement stops being overhead and becomes a revenue lever the field can't sell without. What We Look For 7+ years in sales enablement, product marketing, or a GTM or alliances role for a technical data, AI, or cloud platform, with sharp instincts for what high-quality, revenue-driving enablement looks like. Deep fluency across data, AI, and the frontier-model landscape, with a gift for making complex technical concepts land for sellers. A fully hands-on, AI-native builder who personally builds and ships content, skills, apps, and processes with AI, and leads high-impact programs across motions and seller roles at scale without losing depth. Demonstrated expertise across multiple sales methodologies and the credibility to advise sales leaders on applying them. Exceptional cross-functional stakeholder management, with the EQ and exec presence to influence Directors and Senior Directors as a trusted advisor. A bias for action: you pilot fast, read the results, and iterate. Sound judgment in ambiguous, multi-priority situations, and you elevate the Culture Principles beyond your own work, helping others apply them at scale and through trade-offs. Nice to Have Value-selling methodology certification (Force Management / Command of the Message). Direct experience enabling a strategic alliance or cloud co-sell motion, and knowledge of how co-sell shapes enterprise deals. Experience at a high-growth data or AI infrastructure company during a major product launch. Experience building enablement or internal tools with AI (content pipelines, agents, AI role-plays). Pay Range Transparency Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected base salary range for non-commissionable roles or on-target earnings for commissionable roles. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipated utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . Zone 1 Pay Range $171,400 &mdash; $235,750 USD Zone 2 Pay Range $154,300 &mdash; $212,200 USD Zone 3 Pay Range $145,800 &mdash; $200,400 USD Zone 4 Pay Range $137,100 &mdash; $188,550 USD About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . Our Commitment to Diversity and Inclusion At Databricks, "
-  },
-  {
-   "id": "gh-duolingo-8858333002",
-   "title": "Proctor Quality and Learning Manager, Scaling Operations",
-   "company": "Duolingo",
-   "location": "London, England; London, England, United Kingdom",
-   "locationLabel": "London, England; London, England, United Kingdom",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://careers.duolingo.com/jobs/8858333002?gh_jid=8858333002",
-   "source": "Greenhouse · duolingo",
-   "sourceType": "employer",
-   "postedAt": "2026-09-30T20:36:48.000Z",
-   "firstSeen": "2026-12-03T07:39:41.127Z",
-   "score": 47,
-   "tier": "fair",
-   "reasons": [
-    "Learning & training leadership"
-   ],
-   "skills": [
-    "GenAI / LLM",
-    "Governance / standards",
-    "Change management"
-   ],
-   "domains": [
-    "learning"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-c",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It’s a big mission, and that’s where you come in! At Duolingo, you’ll join a team that cares about educating our users, experimenting with big ideas, making fact-based decisions, and finding innovative solutions to complex problems. You’ll have limitless learning opportunities and daily collaborations with world-class minds — while doing work that’s both meaningful and fun. Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world. Read our blog to learn more. About the role... The Duolingo English Test (DET) is a high-stakes assessment used by institutions around the world. Its integrity depends on proctors making accurate, consistent, and defensible decisions — even when sessions present ambiguous evidence or new forms of cheating. As the Proctor Quality and Learning Manager (L3) in Scaling Operations, you will own the end-to-end quality standard and learning system that keep our global proctor network aligned and effective as security threats, technology, and workflows evolve. You’ll define what “correct” looks like, run our calibration and adjudication program, and build ongoing training that measurably improves decision quality. You will partner with Psychometrics, Security, Operations, Product, and Engineering to ensure our human and AI-assisted workflows meet rigorous accuracy standards before and after deployment. This is an individual-contributor role within DET Proctoring Operations, with functional leadership over Training Specialists and adjudicators executing the program. 🧠 You will... Own the DET proctoring quality standard — maintain rubrics, decision rules, examples, and guidance that define accurate decisions across routine and difficult edge cases. Lead calibration and adjudication — operate recurring Proctor Certification Test cycles, resolve disputed decisions, identify patterns of disagreement, and ensure outcomes are consistent and auditable. Build and run an ongoing learning program — publish a forward-looking training calendar, deliver monthly interventions, and launch targeted training in response to quality signals, threats, or workflow changes. Measure effectiveness — use calibration results, audits, and performance trends to identify learning needs, evaluate training impact, and decide when to clarify standards, retrain, or update guidance. Guide specialist execution — set expectations for Training Specialists and adjudicators, assign deliverables, review outputs, and operate onboarding and certification that ramp new specialists quickly. Maintain durable sources of truth — keep calibration, adjudication, and training runbooks current so critical processes are documented and auditable. Evolve quality alongside proctoring — translate new threats and workflow changes into clear standards, training, and quality controls in partnership with Psychometrics, Security, Operations, Product, and Engineering. Represent the proctoring craft — bring frontline proctor evidence into product experiments and workflow decisions; assess whether launched changes preserve decision quality. Connect human and technology-assisted quality — establish benchmarks for AI-assisted workflows and validate automated capabilities against real sessions before deployment. ✅ You have... 5+ years in assessment development, scoring/rater quality, certification, quality assurance, or a field involving complex, consequential judgments; experience aligning reviewers to a shared standard through calibration programs. Adult-learning program experience spanning onboarding, certification, ongoing training, remediation, and effectiveness measurement (beyond one-off materials). Exceptional attention to detail and strong judgment in ambiguous cases; ability to produce clear, defensible decisions and guidance. Analytical fluency to interpret quality data, disagreement patterns, and performance trends and translate them into practical interventions. Clear written and verbal communication; ability to turn complex standards into precise, usable guidance and explain difficult calls. Cross-functional leadership without formal authority; experience directing contractors or partners toward clear accountability and outcomes. Demonstrated skill in quality standards and rubric design, building living systems with decision logs, change histories, and controls for auditability. Experience defining quality benchmarks and validation methods for human–technology workflows, including AI-assisted processes. Adaptability — comfort revising standards and programs as risks, products, and technology change. ⭐ Exceptional candidates will have... Experience in language assessment, test security, remote proctoring, trust and safety, or fraud prevention in high-integrity environments. Experience maintaining quality across large, distributed examiner/rater/reviewer/contractor populations. Familiarity with assessment concepts such as inter-rater agreement, reliability, standardization, and performance monitoring. Experience designing quality systems that span human judgment and technology-assisted workflows. Familiarity with learning-management systems, assessment platforms, quality-audit tools, or operational analytics. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: £90,630 &mdash; £122,617 GBP Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly "
   },
   {
    "id": "apple-200684864",
