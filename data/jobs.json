@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T21:11:22.344Z",
- "durationMs": 71052,
+ "generatedAt": "2026-12-17T06:01:04.862Z",
+ "durationMs": 59102,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,13 +20,13 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 117,
+  "sourcesOk": 118,
   "rawMatches": 170,
   "alertJobs": 47,
   "kept": 88,
   "dropped": {
-   "score": 54,
-   "age": 15,
+   "score": 55,
+   "age": 14,
    "dup": 13
   }
  },
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 124
+   "ms": 80
   },
   {
    "source": "Ashby · jasper",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 143
+   "ms": 37
   },
   {
    "source": "Ashby · pitch",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 89
+   "ms": 31
   },
   {
    "source": "Ashby · speechify",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 104
+   "ms": 44
   },
   {
    "source": "Ashby · synthflow",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 115
+   "ms": 35
   },
   {
    "source": "Ashby · together-ai",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 105
+   "ms": 77
   },
   {
    "source": "Ashby · typeface",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 131
+   "ms": 30
   },
   {
    "source": "Greenhouse · ampere",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 71
   },
   {
    "source": "Greenhouse · atlassian",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 62
+   "ms": 82
   },
   {
    "source": "Greenhouse · booking",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 252
+   "ms": 198
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 61
+   "ms": 97
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 62
+   "ms": 124
   },
   {
    "source": "Greenhouse · deepmind",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 64
+   "ms": 130
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 102
+   "ms": 142
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 128
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 56
+   "ms": 174
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 63
+   "ms": 74
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 208
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 61
+   "ms": 99
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 63
+   "ms": 67
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 94
+   "ms": 162
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 88
+   "ms": 257
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 224
+   "ms": 87
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 198
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 58
+   "ms": 87
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 85
   },
   {
    "source": "Greenhouse · udemy",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 215
   },
   {
    "source": "Lever · kraken",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 64
+   "ms": 518
   },
   {
    "source": "Lever · mistral",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 5166
   },
   {
    "source": "Lever · scaler",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 43
+   "ms": 487
   },
   {
    "source": "Lever · simplilearn",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 661
   },
   {
    "source": "Lever · unacademy",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 101
   },
   {
    "source": "Lever · upgrad",
@@ -293,23 +293,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 49
-  },
-  {
-   "source": "Microsoft",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "HTTP 429",
-   "ms": 19340
+   "ms": 176
   },
   {
    "source": "Workday · Adobe",
    "ok": false,
-   "scanned": 20,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 31425
+   "ms": 18931
   },
   {
    "source": "Workday · AMD",
@@ -349,7 +341,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 20059
+   "ms": 19867
   },
   {
    "source": "Workday · Blackbaud",
@@ -397,7 +389,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "ms": 1
   },
   {
    "source": "Workday · GlobalFoundries",
@@ -493,7 +485,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19494
+   "ms": 20183
   },
   {
    "source": "Workday · NXP",
@@ -644,159 +636,159 @@
    "ok": true,
    "scanned": 50,
    "found": 14,
-   "ms": 88
+   "ms": 176
   },
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 905,
+   "scanned": 898,
    "found": 9,
-   "ms": 312
-  },
-  {
-   "source": "Greenhouse · databricks",
-   "ok": true,
-   "scanned": 779,
-   "found": 9,
-   "ms": 578
+   "ms": 387
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 8,
-   "ms": 1084
+   "ms": 1037
+  },
+  {
+   "source": "Greenhouse · databricks",
+   "ok": true,
+   "scanned": 773,
+   "found": 8,
+   "ms": 1236
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
-   "scanned": 338,
+   "scanned": 333,
    "found": 6,
-   "ms": 97
+   "ms": 129
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
    "scanned": 719,
    "found": 6,
-   "ms": 699
+   "ms": 1103
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 288,
    "found": 5,
-   "ms": 5830
+   "ms": 3874
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 60,
    "found": 5,
-   "ms": 87
+   "ms": 178
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
-   "scanned": 171,
+   "scanned": 174,
    "found": 5,
-   "ms": 196
+   "ms": 356
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 341,
+   "scanned": 338,
    "found": 5,
-   "ms": 371
+   "ms": 647
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 438
+   "ms": 423
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 50,
    "found": 3,
-   "ms": 112
+   "ms": 42
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 312,
    "found": 3,
-   "ms": 442
+   "ms": 1210
+  },
+  {
+   "source": "Oracle",
+   "ok": true,
+   "scanned": 157,
+   "found": 3,
+   "ms": 5882
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
    "scanned": 400,
    "found": 2,
-   "ms": 228
+   "ms": 651
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 151,
    "found": 2,
-   "ms": 165
+   "ms": 364
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
-   "scanned": 203,
+   "scanned": 212,
    "found": 2,
-   "ms": 146
+   "ms": 158
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 345,
+   "scanned": 342,
    "found": 2,
-   "ms": 255
-  },
-  {
-   "source": "Oracle",
-   "ok": true,
-   "scanned": 157,
-   "found": 2,
-   "ms": 5671
+   "ms": 373
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 32,
    "found": 2,
-   "ms": 779
+   "ms": 659
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
-   "scanned": 76,
+   "scanned": 75,
    "found": 2,
-   "ms": 1331
+   "ms": 566
   },
   {
    "source": "Ashby · cognition",
    "ok": true,
-   "scanned": 178,
+   "scanned": 176,
    "found": 1,
-   "ms": 87
+   "ms": 107
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
    "scanned": 127,
    "found": 1,
-   "ms": 103
+   "ms": 67
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
-   "scanned": 88,
+   "scanned": 90,
    "found": 1,
    "ms": 81
   },
@@ -805,182 +797,182 @@
    "ok": true,
    "scanned": 90,
    "found": 1,
-   "ms": 67
+   "ms": 56
   },
   {
    "source": "Ashby · helsing",
    "ok": true,
    "scanned": 158,
    "found": 1,
-   "ms": 180
+   "ms": 125
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 65,
    "found": 1,
-   "ms": 75
+   "ms": 49
   },
   {
    "source": "Ashby · notion",
    "ok": true,
-   "scanned": 169,
+   "scanned": 171,
    "found": 1,
-   "ms": 137
+   "ms": 102
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
-   "scanned": 145,
+   "scanned": 146,
    "found": 1,
-   "ms": 55
+   "ms": 79
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
-   "scanned": 229,
+   "scanned": 228,
    "found": 1,
-   "ms": 128
+   "ms": 276
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 175,
+   "scanned": 176,
    "found": 1,
-   "ms": 201
+   "ms": 527
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
    "scanned": 150,
    "found": 1,
-   "ms": 316
+   "ms": 313
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 320,
    "found": 1,
-   "ms": 180
+   "ms": 607
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
-   "scanned": 97,
+   "scanned": 96,
    "found": 1,
-   "ms": 112
+   "ms": 192
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 556,
+   "scanned": 557,
    "found": 1,
-   "ms": 615
+   "ms": 1301
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 315,
+   "scanned": 310,
    "found": 1,
-   "ms": 463
+   "ms": 704
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
-   "scanned": 153,
+   "scanned": 154,
    "found": 1,
-   "ms": 210
+   "ms": 284
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
    "scanned": 239,
    "found": 1,
-   "ms": 296
+   "ms": 480
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
-   "scanned": 461,
+   "scanned": 462,
    "found": 1,
-   "ms": 294
+   "ms": 613
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
    "scanned": 235,
    "found": 1,
-   "ms": 185
+   "ms": 462
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 736,
+   "scanned": 737,
    "found": 1,
-   "ms": 424
+   "ms": 965
   },
   {
    "source": "Greenhouse · toast",
    "ok": true,
-   "scanned": 311,
+   "scanned": 303,
    "found": 1,
-   "ms": 198
+   "ms": 309
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 103,
+   "scanned": 105,
    "found": 1,
-   "ms": 138
+   "ms": 517
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
    "scanned": 84,
    "found": 1,
-   "ms": 94
+   "ms": 181
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 39,
    "found": 1,
-   "ms": 266
+   "ms": 745
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 18,
    "found": 1,
-   "ms": 2486
+   "ms": 272
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 1,
-   "ms": 1061
+   "ms": 732
   },
   {
    "source": "SmartRecruiters · Canva",
    "ok": true,
    "scanned": 25,
    "found": 1,
-   "ms": 921
+   "ms": 1201
   },
   {
    "source": "SmartRecruiters · Experian",
    "ok": true,
    "scanned": 81,
    "found": 1,
-   "ms": 1300
+   "ms": 576
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 372,
+   "ms": 278,
    "samples": []
   },
   {
@@ -988,7 +980,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 367,
+   "ms": 302,
    "samples": []
   },
   {
@@ -996,7 +988,7 @@
    "ok": true,
    "scanned": 25,
    "found": 0,
-   "ms": 51,
+   "ms": 19,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -1009,7 +1001,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 24,
+   "ms": 37,
    "samples": []
   },
   {
@@ -1017,7 +1009,7 @@
    "ok": true,
    "scanned": 6,
    "found": 0,
-   "ms": 110,
+   "ms": 20,
    "samples": [
     "Machine Learning Engineering Manager ",
     "Staff Platform Engineer",
@@ -1028,9 +1020,9 @@
   {
    "source": "Ashby · langchain",
    "ok": true,
-   "scanned": 106,
+   "scanned": 107,
    "found": 0,
-   "ms": 111,
+   "ms": 76,
    "samples": [
     "Web Lead",
     "Software Engineering Manager, Enterprise Readiness & Identity",
@@ -1043,7 +1035,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 26,
+   "ms": 45,
    "samples": []
   },
   {
@@ -1051,7 +1043,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 72,
+   "ms": 179,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1064,7 +1056,7 @@
    "ok": true,
    "scanned": 76,
    "found": 0,
-   "ms": 50,
+   "ms": 67,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1077,7 +1069,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 117,
+   "ms": 38,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1087,7 +1079,7 @@
    "ok": true,
    "scanned": 34,
    "found": 0,
-   "ms": 145,
+   "ms": 62,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Senior IS&T Governance Partner",
@@ -1100,7 +1092,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 40,
+   "ms": 15,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1113,7 +1105,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 38,
+   "ms": 23,
    "samples": [
     " Technical Support Engineer",
     "Technical Customer Success Manager - EMEA",
@@ -1124,9 +1116,9 @@
   {
    "source": "Ashby · ramp",
    "ok": true,
-   "scanned": 184,
+   "scanned": 185,
    "found": 0,
-   "ms": 139,
+   "ms": 119,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1139,7 +1131,7 @@
    "ok": true,
    "scanned": 34,
    "found": 0,
-   "ms": 51,
+   "ms": 43,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Senior/Product Marketing Manager",
@@ -1152,7 +1144,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 40,
+   "ms": 62,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1165,7 +1157,7 @@
    "ok": true,
    "scanned": 199,
    "found": 0,
-   "ms": 88,
+   "ms": 123,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1176,7 +1168,7 @@
   {
    "source": "Ashby · snyk",
    "ok": true,
-   "scanned": 36,
+   "scanned": 35,
    "found": 0,
    "ms": 38,
    "samples": [
@@ -1191,7 +1183,7 @@
    "ok": true,
    "scanned": 81,
    "found": 0,
-   "ms": 71,
+   "ms": 108,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1204,7 +1196,7 @@
    "ok": true,
    "scanned": 16,
    "found": 0,
-   "ms": 30,
+   "ms": 37,
    "samples": [
     "Senior Performance Copywriter, Web",
     "Staff SecOps Security Engineer ",
@@ -1217,7 +1209,7 @@
    "ok": true,
    "scanned": 101,
    "found": 0,
-   "ms": 70,
+   "ms": 52,
    "samples": [
     "Technical Executive Communications, Director",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1230,7 +1222,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 61,
+   "ms": 158,
    "samples": []
   },
   {
@@ -1238,7 +1230,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 67,
+   "ms": 122,
    "samples": [
     "Global Account Manager",
     "Key Account Manager",
@@ -1251,7 +1243,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 85,
+   "ms": 347,
    "samples": [
     "Account Executive, Corporate",
     "Account Executive, Strategic",
@@ -1264,7 +1256,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 82,
+   "ms": 113,
    "samples": [
     "Associate, Business Analyst",
     "Associate, Phone Support - DACH ",
@@ -1275,9 +1267,9 @@
   {
    "source": "Greenhouse · brex",
    "ok": true,
-   "scanned": 272,
+   "scanned": 274,
    "found": 0,
-   "ms": 348,
+   "ms": 326,
    "samples": [
     "Account Executive, Mid Market",
     "Account Executive, Mid Market",
@@ -1290,7 +1282,7 @@
    "ok": true,
    "scanned": 248,
    "found": 0,
-   "ms": 216,
+   "ms": 239,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1301,9 +1293,9 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 223,
+   "scanned": 225,
    "found": 0,
-   "ms": 215,
+   "ms": 337,
    "samples": [
     "Accounting Intern",
     "Analyst II, Treasury Operations",
@@ -1314,9 +1306,9 @@
   {
    "source": "Greenhouse · contentful",
    "ok": true,
-   "scanned": 46,
+   "scanned": 45,
    "found": 0,
-   "ms": 101,
+   "ms": 310,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1327,9 +1319,9 @@
   {
    "source": "Greenhouse · coursera",
    "ok": true,
-   "scanned": 25,
+   "scanned": 15,
    "found": 0,
-   "ms": 95,
+   "ms": 150,
    "samples": [
     "Account Development Representative",
     "Account Development Representative (Thai Speaker)",
@@ -1340,9 +1332,9 @@
   {
    "source": "Greenhouse · dataiku",
    "ok": true,
-   "scanned": 33,
+   "scanned": 34,
    "found": 0,
-   "ms": 86,
+   "ms": 559,
    "samples": [
     "Analytics Engineer",
     "Associate GenAI Engineer",
@@ -1355,7 +1347,7 @@
    "ok": true,
    "scanned": 81,
    "found": 0,
-   "ms": 162,
+   "ms": 451,
    "samples": [
     "Account Executive",
     "APJ Communications Lead",
@@ -1368,7 +1360,7 @@
    "ok": true,
    "scanned": 16,
    "found": 0,
-   "ms": 67,
+   "ms": 165,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1379,14 +1371,14 @@
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 111,
+   "scanned": 119,
    "found": 0,
-   "ms": 112,
+   "ms": 325,
    "samples": [
+    "Account Director, Majors - Key Customers | West Coast | Remote",
     "AI Staff Application Security Engineer | Germany | Remote",
     "AI Staff Application Security Engineer | Ireland | Remote",
-    "AI Staff Application Security Engineer | Spain | Remote",
-    "AI Staff Application Security Engineer | Sweden | Remote"
+    "AI Staff Application Security Engineer | Spain | Remote"
    ]
   },
   {
@@ -1394,7 +1386,7 @@
    "ok": true,
    "scanned": 89,
    "found": 0,
-   "ms": 96,
+   "ms": 254,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Benefits Account Executive I, Broker Sales",
@@ -1405,9 +1397,9 @@
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 341,
+   "scanned": 343,
    "found": 0,
-   "ms": 182,
+   "ms": 263,
    "samples": [
     " Accounts Payable Specialist",
     "Analytics and AI Automation Lead",
@@ -1420,7 +1412,7 @@
    "ok": true,
    "scanned": 85,
    "found": 0,
-   "ms": 91,
+   "ms": 103,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1433,7 +1425,7 @@
    "ok": true,
    "scanned": 17,
    "found": 0,
-   "ms": 67,
+   "ms": 95,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Director, Strategy",
@@ -1444,9 +1436,9 @@
   {
    "source": "Greenhouse · mixpanel",
    "ok": true,
-   "scanned": 38,
+   "scanned": 37,
    "found": 0,
-   "ms": 137,
+   "ms": 140,
    "samples": [
     "Business Development Associate",
     "Customer Engineer",
@@ -1457,9 +1449,9 @@
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
-   "scanned": 450,
+   "scanned": 449,
    "found": 0,
-   "ms": 346,
+   "ms": 1086,
    "samples": [
     "2027 - AI and People Transformation Intern, NYC",
     "2027 - Finance Intern, San Francisco",
@@ -1472,7 +1464,7 @@
    "ok": true,
    "scanned": 63,
    "found": 0,
-   "ms": 109,
+   "ms": 342,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1485,7 +1477,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 71,
+   "ms": 203,
    "samples": [
     "AFC Analyst ",
     "AFC Operations Team Lead (Italian Speaker)",
@@ -1496,9 +1488,9 @@
   {
    "source": "Greenhouse · netskope",
    "ok": true,
-   "scanned": 135,
+   "scanned": 134,
    "found": 0,
-   "ms": 139,
+   "ms": 267,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1509,9 +1501,9 @@
   {
    "source": "Greenhouse · newrelic",
    "ok": true,
-   "scanned": 41,
+   "scanned": 40,
    "found": 0,
-   "ms": 106,
+   "ms": 211,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
@@ -1524,7 +1516,7 @@
    "ok": true,
    "scanned": 54,
    "found": 0,
-   "ms": 224,
+   "ms": 294,
    "samples": [
     "Account Manager - Boston",
     "Account Manager (US)",
@@ -1537,20 +1529,20 @@
    "ok": true,
    "scanned": 301,
    "found": 0,
-   "ms": 226,
+   "ms": 409,
    "samples": [
     "Account Development Representative - Canada",
+    "Account Development Representative - Canada",
     "Account Development Representative - DACH",
-    "Account Development Representative - DACH",
-    "Account Development Representative II"
+    "Account Development Representative - DACH"
    ]
   },
   {
    "source": "Greenhouse · scaleai",
    "ok": true,
-   "scanned": 164,
+   "scanned": 162,
    "found": 0,
-   "ms": 135,
+   "ms": 290,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1561,9 +1553,9 @@
   {
    "source": "Greenhouse · sigmacomputing",
    "ok": true,
-   "scanned": 70,
+   "scanned": 71,
    "found": 0,
-   "ms": 108,
+   "ms": 142,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1574,9 +1566,9 @@
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
-   "scanned": 81,
+   "scanned": 78,
    "found": 0,
-   "ms": 156,
+   "ms": 138,
    "samples": [
     "AI ML Ops- Senior Engineer I",
     "AI ML Ops Software Engineer (Bangalore Hybrid)",
@@ -1589,7 +1581,7 @@
    "ok": true,
    "scanned": 27,
    "found": 0,
-   "ms": 77,
+   "ms": 116,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1602,7 +1594,7 @@
    "ok": true,
    "scanned": 144,
    "found": 0,
-   "ms": 96,
+   "ms": 357,
    "samples": [
     "Accounting Lead - Cost ",
     "Accounting Manager ",
@@ -1615,7 +1607,7 @@
    "ok": true,
    "scanned": 20,
    "found": 0,
-   "ms": 73,
+   "ms": 459,
    "samples": [
     "Developer Community Manager",
     "Director, HR",
@@ -1628,7 +1620,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 47,
+   "ms": 998,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1641,7 +1633,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 558,
+   "ms": 359,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1654,7 +1646,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 621,
+   "ms": 355,
    "samples": []
   },
   {
@@ -1662,7 +1654,7 @@
    "ok": true,
    "scanned": 64,
    "found": 0,
-   "ms": 359,
+   "ms": 604,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1673,9 +1665,9 @@
   {
    "source": "Lever · paytm",
    "ok": true,
-   "scanned": 187,
+   "scanned": 186,
    "found": 0,
-   "ms": 6181,
+   "ms": 2319,
    "samples": [
     "Account Director - Agentic AI Enterprise Sales",
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
@@ -1688,7 +1680,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 160,
+   "ms": 396,
    "samples": []
   },
   {
@@ -1696,7 +1688,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 510,
+   "ms": 799,
    "samples": [
     "Analyst II - SIEM/SecOps",
     "DevSecOps Engineer II",
@@ -1705,11 +1697,24 @@
    ]
   },
   {
+   "source": "Microsoft",
+   "ok": true,
+   "scanned": 46,
+   "found": 0,
+   "ms": 2410,
+   "samples": [
+    "Principal Software Engineer",
+    "Principal Software Engineer",
+    "Senior Software Engineer- Backend & Agentic AI",
+    "Senior Software Engineer - Agentic AI & Backend"
+   ]
+  },
+  {
    "source": "SmartRecruiters · Equinix",
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 745,
+   "ms": 637,
    "samples": []
   },
   {
@@ -1717,7 +1722,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 828,
+   "ms": 735,
    "samples": []
   },
   {
@@ -1725,7 +1730,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 707,
+   "ms": 574,
    "samples": []
   },
   {
@@ -1733,7 +1738,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 703,
+   "ms": 459,
    "samples": []
   },
   {
@@ -1741,7 +1746,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 753,
+   "ms": 723,
    "samples": []
   },
   {
@@ -1749,7 +1754,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 944,
+   "ms": 616,
    "samples": []
   },
   {
@@ -1757,15 +1762,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 696,
+   "ms": 476,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Ubisoft2",
    "ok": true,
-   "scanned": 131,
+   "scanned": 132,
    "found": 0,
-   "ms": 776,
+   "ms": 591,
    "samples": [
     "Security Specialist - Applications & Platforms",
     "Spécialiste sécurité - Application & Plateforme",
@@ -1778,7 +1783,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 902,
+   "ms": 651,
    "samples": []
   },
   {
@@ -1786,7 +1791,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 705,
+   "ms": 582,
    "samples": []
   }
  ],
@@ -3686,6 +3691,39 @@
    "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join We're the AI & ML Enablement team in Supply Tech. Teams across Airbnb come to us when they want AI to take over a process, or to ship an AI feature they can trust. We're helping business and field teams use AI to take on high volume-low value tasks, and helping product teams understand whether an AI feature works before it reaches our users. Day to day, we move manual review processes to AI and put people where their judgment matters most. We design new workflows so AI does the work from the start. We also build the labeled datasets that show whether the AI is right, and we keep everything running as models and policies change. Our methods and projects change as the models do, and we expect the scope of this role to grow with them. The Difference You Will Make You'd work with whichever team has a problem AI could take on, whether that's a business team with a process that's slow, expensive or inconsistent, or a product team getting an AI feature ready to launch. The job looks much the same either way. You start with how the work really gets done, build an AI version of it, and test it until you trust the results. Then you graduate it and use what worked on the next problem. The mix of projects will keep changing as AI takes on more of the work, so we care more about how you work than about a fixed list of projects. This is a hands-on role. You design and build the workflow, prove it works with data, and ship it with engineering and product. A Typical Day Drive the AI workflows and features we support from design to launch, defining the quality bar and measurement plan with engineering, product and business partners. Prioritize projects by business impact, making trade-offs in partnership with your manager and the business and product leads you support. Sit with the team that owns a problem, map how the work gets done today, and work out how AI can do it and where people step in for the hard cases. Design and build AI workflows: write the prompts when needed, set up the pipeline and tooling, and monitor quality and drift once it's live. Design the evaluation framework: build test sets, define accuracy and agreement metrics, and calibrate LLM judges against human reviewers. Work with engineers on architecture and tooling decisions, and pressure-test estimates and scope. Turn unclear guidelines into criteria a reviewer can apply consistently, working with product, Legal and Policy. Work with subject matter experts to write labeling guidelines and produce human-verified labels on real data. Run labeling at scale with vendor labeling teams, and check their work against agreement metrics and your own spot checks. Work with product teams early to agree on what \"good enough to launch\" means for an AI feature, and bring the evidence and a recommendation for the go/no-go decision. Build reusable evaluation and workflow components, document what you learn, and get other teams using them so the next team gets to production faster. Keep our methods current as models, tools and policies change, and recommend what to retire when it stops working. Your Expertise 8+ years in product or program management, analytics, consulting or applied AI, with a proven record of taking technical programs from idea to production and owning results such as backlog, cycle time or launch speed among others. You're strong in SQL and in the statistics of quality: accuracy, precision and recall, sampling and reviewer agreement. You pull and analyze the data yourself instead of waiting for a report. You’ve shipped something built on AI that other people rely on, such as a workflow, an agent or an automation, and you can show the before-and-after numbers. You can tell us where it failed and what you changed. You're technically fluent enough to pressure-test an engineering estimate, understand how prompts, pipelines and evaluations fit together, and know when a workaround is the right call. You're curious about how work actually gets done, including the awkward exceptions, and you've taken a messy process and made it measurable. You state the desired result first and measure success in business outcomes, not features shipped. You have good judgment on quality. You can take messy qualitative feedback, such as reviewer comments or disagreements, and boil it down to what matters and what is worth changing. You write clearly and can work with sales, operations, PMs and engineers in the same week, getting results through people you don't manage. You're fine being the first person on a problem, and you try things yourself instead of waiting for someone to build them. Nice to have Hands-on Python and API experience, such as scripting data pulls, calling model APIs or building small automations. Experience with LLM evaluation: building test sets, calibrating LLM judges or fine-tuning models. Experience with experimentation and measurement, such as A/B tests, metric design and dashboards. Trust and safety, content moderation, customer support automation, annotation operations or other human-in-the-loop work at scale. Background in a two-sided marketplace, travel, or another operations-heavy business. Your Location: This position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list If your positi"
   },
   {
+   "id": "ab-writer-6ad84288-ed0d-4d60-b00a-9e549dd90968",
+   "title": "Senior AI adoption lead (West)",
+   "company": "Writer",
+   "location": "San Francisco, CA; Seattle, WA",
+   "locationLabel": "Remote (San Francisco  CA; Seattle  WA)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/WRITER/6ad84288-ed0d-4d60-b00a-9e549dd90968",
+   "source": "Ashby · writer",
+   "sourceType": "employer",
+   "postedAt": "2026-12-16T23:39:44.288Z",
+   "firstSeen": "2026-12-17T06:01:04.862Z",
+   "score": 66,
+   "tier": "good",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "People management",
+    "Learning & training",
+    "Governance / standards",
+    "Change management"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "🚀 About WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that u",
+   "description": "🚀 About WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that unites brand, product, and company knowledge with fiduciary-grade governance and compliance. \n\n\n\nFortune 500 companies are transforming how they go to market with WRITER, including 3 of the top 5 US banks, 2 of the 5 largest global CPG conglomerates, and 4 of the top 5 US healthcare insurers. Founded in 2020, WRITER is backed by investors including Insight Partners, ICONIQ, Radical Ventures, Premji Invest, Balderton, B Capital, Salesforce Ventures, Adobe Ventures, Accenture, Citi Ventures, IBM Ventures, WndrCo, and others. Learn more at WRITER.com http://WRITER.com.\n\n\n📐 About the role\n\nWRITER is looking for a customer success professional who will own deployment and activation success across a customer portfolio. You'll embed deeply into your customers' organizations, understand their business objectives, and build the programs, communities, and frameworks that turn AI investment into measurable outcomes. You'll partner closely with a Transformation lead to identify the right WRITER capabilities for each use case, then design and execute the strategies that drive meaningful adoption: building champion networks, running customized workshops, and advising customers on how to scale their AI programs over time.\n\n\n\nThe ideal candidate brings a builder's mindset to customer success: you're not waiting for customers to engage, you're creating the conditions for it.\n\n\n\nThis is a hybrid role based in our San Francisco or Seattle hub. \n\n\n\n🦸🏻‍♀️ What you'll do\n\nOwn activation and platform success\n\n - Deeply understand each customer's specific use cases, business objectives, and success metrics\n\n - Build and co-develop custom AI solutions with customers, translating their specific use cases into workflows that drive measurable business impact\n\n - Design and execute activation strategies that drive measurable platform adoption and business outcomes\n\n - Implement champion programs, office hours, usage dashboards, customized trainings, and workshops\n\nBuild champion communities\n\n - Create advocate networks and champion communities within customer organizations\n\n - Establish power user communities that drive peer-to-peer learning\n\n - Train internal customer trainers to scale enablement\n\n - Design innovative customer experiences that deepen engagement\n\nLead educational workshops & live events\n\n - Facilitate dynamic live and virtual training sessions tailored to diverse audiences\n\n - Partner with curriculum team while owning customization and delivery for your customers\n\n - Create memorable learning experiences that inspire action and drive adoption\n\nContinuously improve & collaborate\n\n - Refine materials based on customer feedback and adoption data\n\n - Work cross-functionally to understand evolving customer needs\n\n - Identify gaps and champion new training opportunities\n\n - Build deep relationships with customer stakeholders and executive sponsors\n\n\n\n⭐️ What you need\n\nCustomer success & activation expertise\n\n - At least 9 years of proven track record owning activation success and driving measurable adoption outcomes\n\n - Deep experience understanding customer use cases: you discover, map, and leverage specific workflows and business objectives\n\n - Experience implementing activation strategies: champion programs, office hours, dashboards, and workshops\n\n - Success building advocate networks and power user communities\n\n - Ability to connect platform usage to business outcomes and articulate ROI\n\nAI & technical proficiency\n\n - Ability to scope, design, and deliver custom solutions and demos tailored to customer use cases, working hands-on alongside business stakeholders\n\n - Comfortable understanding technical concepts and communicating them effectively to varied audiences\n\n - Ability to demonstrate use cases and articulate business value\n\nFacilitation & education skills\n\n - Expertise delivering virtual and live instructor-led workshops\n\n - Skilled at tailoring content and delivery to diverse audiences based on their use cases\n\n - Ability to partner effectively with curriculum teams while owning customization and delivery\n\nCollaboration & growth\n\n - Excellence building relationships with stakeholders at all levels\n\n - Strong program management skills and natural advisor mindset\n\n - Thrive in fast-paced environments; comfortable with experimentation\n\n - Self-aware, feedback-driven, and committed to continuous growth\n\n\nNOTE\n\nTravel Requirements: 25% domestic and international travel may be required.\n\n\n🍩 Benefits & perks (US Full-time employees)\n\n - Generous PTO, plus company holidays\n\n - Medical, dental, and vision coverage for you and your family\n\n - Paid parental leave for all parents (16 weeks)\n\n - Fertility and family planning support\n\n - Early-detection cancer testing through Galleri https://www.galleri.com/partner/writer\n\n - Flexible spending account and dependent FSA options\n\n - Health savings account for eligible plans with company contribution\n\n - Annual work-life stipends for:\n   \n   - Wellness stipend for gym, massage/chiropractor, personal training, etc.\n   \n   - Learning and development stipend\n\n - Company-wide off-sites and team off-sites\n\n - Competitive compensation, company stock options and 401k\n\nWRITER is an equal-opportunity employer and is committed to diversity. We don't make hiring or employment decisions based on race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other basis protected by applicable local, state or federal law. Under the "
+  },
+  {
    "id": "ab-writer-7a54d709-5f21-495e-ab8c-64aff82142e6",
    "title": "Senior AI adoption lead (East)",
    "company": "Writer",
@@ -3717,39 +3755,6 @@
    "visaEvidence": "",
    "snippet": "🚀 About WRITER\n\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that ",
    "description": "🚀 About WRITER\n\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that unites brand, product, and company knowledge with fiduciary-grade governance and compliance. \n\nFortune 500 companies are transforming how they go to market with WRITER, including 3 of the top 5 US banks, 2 of the 5 largest global CPG conglomerates, and 4 of the top 5 US healthcare insurers. Founded in 2020, WRITER is backed by investors including Insight Partners, ICONIQ, Radical Ventures, Premji Invest, Balderton, B Capital, Salesforce Ventures, Adobe Ventures, Accenture, Citi Ventures, IBM Ventures, WndrCo, and others. Learn more at WRITER.com http://WRITER.com.\n\n \n\n📐 About the role\n\nWRITER is looking for a customer success professional who will own deployment and activation success across a customer portfolio. You'll embed deeply into your customers' organizations, understand their business objectives, and build the programs, communities, and frameworks that turn AI investment into measurable outcomes. You'll partner closely with a Transformation lead to identify the right WRITER capabilities for each use case, then design and execute the strategies that drive meaningful adoption: building champion networks, running customized workshops, and advising customers on how to scale their AI programs over time. The ideal candidate brings a builder's mindset to customer success: you're not waiting for customers to engage, you're creating the conditions for it. This is a hybrid role based in our New York City hub.\n\n\n\n🦸🏻‍♀️ What you'll do\n\nOwn activation and platform success\n\n - Deeply understand each customer's specific use cases, business objectives, and success metrics\n\n - Build and co-develop custom AI solutions with customers, translating their specific use cases into workflows that drive measurable business impact\n\n - Design and execute activation strategies that drive measurable platform adoption and business outcomes\n\n - Implement champion programs, office hours, usage dashboards, customized trainings, and workshops\n\nBuild champion communities\n\n - Create advocate networks and champion communities within customer organizations\n\n - Establish power user communities that drive peer-to-peer learning\n\n - Train internal customer trainers to scale enablement\n\n - Design innovative customer experiences that deepen engagement\n\nLead educational workshops & live events\n\n - Facilitate dynamic live and virtual training sessions tailored to diverse audiences\n\n - Partner with curriculum team while owning customization and delivery for your customers\n\n - Create memorable learning experiences that inspire action and drive adoption\n\nContinuously improve & collaborate\n\n - Refine materials based on customer feedback and adoption data\n\n - Work cross-functionally to understand evolving customer needs\n\n - Identify gaps and champion new training opportunities\n\n - Build deep relationships with customer stakeholders and executive sponsors\n   \n   \n\n⭐️ What you need\n\nCustomer success & activation expertise\n\n - At least 9 years of proven track record owning activation success and driving measurable adoption outcomes\n\n - Deep experience understanding customer use cases: you discover, map, and leverage specific workflows and business objectives\n\n - Experience implementing activation strategies: champion programs, office hours, dashboards, and workshops\n\n - Success building advocate networks and power user communities\n\n - Ability to connect platform usage to business outcomes and articulate ROI\n\nAI & technical proficiency\n\n - Ability to scope, design, and deliver custom solutions and demos tailored to customer use cases, working hands-on alongside business stakeholders\n\n - Comfortable understanding technical concepts and communicating them effectively to varied audiences\n\n - Ability to demonstrate use cases and articulate business value\n\nFacilitation & education skills\n\n - Expertise delivering virtual and live instructor-led workshops\n\n - Skilled at tailoring content and delivery to diverse audiences based on their use cases\n\n - Ability to partner effectively with curriculum teams while owning customization and delivery\n\nCollaboration & growth\n\n - Excellence building relationships with stakeholders at all levels\n\n - Strong program management skills and natural advisor mindset\n\n - Thrive in fast-paced environments; comfortable with experimentation\n\n - Self-aware, feedback-driven, and committed to continuous growth\n   \n   \n\nNote\n\nTravel Requirements: 25% domestic and international travel may be required.\n\n\n🍩 Benefits & perks (US Full-time employees)\n\n - Generous PTO, plus company holidays\n\n - Medical, dental, and vision coverage for you and your family\n\n - Paid parental leave for all parents (16 weeks)\n\n - Fertility and family planning support\n\n - Early-detection cancer testing through Galleri https://www.galleri.com/partner/writer\n\n - Flexible spending account and dependent FSA options\n\n - Health savings account for eligible plans with company contribution\n\n - Annual work-life stipends for:\n   \n   - Wellness stipend for gym, massage/chiropractor, personal training, etc.\n   \n   - Learning and development stipend\n\n - Company-wide off-sites and team off-sites\n\n - Competitive compensation, company stock options and 401k\n\nWRITER is an equal-opportunity employer and is committed to diversity. We don't make hiring or employment decisions based on race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other basis protected by applicable local, state or federal law. Under the San "
-  },
-  {
-   "id": "ab-writer-761a70a7-672c-4069-a451-f8bab5921d4d",
-   "title": "Senior AI adoption lead (West)",
-   "company": "Writer",
-   "location": "San Francisco, CA; Seattle, WA",
-   "locationLabel": "Remote (San Francisco  CA; Seattle  WA)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/WRITER/761a70a7-672c-4069-a451-f8bab5921d4d",
-   "source": "Ashby · writer",
-   "sourceType": "employer",
-   "postedAt": "2026-11-03T23:53:34.618Z",
-   "firstSeen": "2026-11-26T07:29:33.881Z",
-   "score": 66,
-   "tier": "good",
-   "reasons": [
-    "AI content/knowledge title"
-   ],
-   "skills": [
-    "People management",
-    "Learning & training",
-    "Governance / standards",
-    "Change management"
-   ],
-   "domains": [
-    "ai"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "🚀 About WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that u",
-   "description": "🚀 About WRITER\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that unites brand, product, and company knowledge with fiduciary-grade governance and compliance. \n\n\n\nFortune 500 companies are transforming how they go to market with WRITER, including 3 of the top 5 US banks, 2 of the 5 largest global CPG conglomerates, and 4 of the top 5 US healthcare insurers. Founded in 2020, WRITER is backed by investors including Insight Partners, ICONIQ, Radical Ventures, Premji Invest, Balderton, B Capital, Salesforce Ventures, Adobe Ventures, Accenture, Citi Ventures, IBM Ventures, WndrCo, and others. Learn more at WRITER.com http://WRITER.com.\n\n\n📐 About the role\n\nWRITER is looking for a customer success professional who will own deployment and activation success across a customer portfolio. You'll embed deeply into your customers' organizations, understand their business objectives, and build the programs, communities, and frameworks that turn AI investment into measurable outcomes. You'll partner closely with a Transformation lead to identify the right WRITER capabilities for each use case, then design and execute the strategies that drive meaningful adoption: building champion networks, running customized workshops, and advising customers on how to scale their AI programs over time.\n\n\n\nThe ideal candidate brings a builder's mindset to customer success: you're not waiting for customers to engage, you're creating the conditions for it.\n\n\n\nThis is a hybrid role based in our San Francisco or Seattle hub. \n\n\n\n🦸🏻‍♀️ What you'll do\n\nOwn activation and platform success\n\n - Deeply understand each customer's specific use cases, business objectives, and success metrics\n\n - Build and co-develop custom AI solutions with customers, translating their specific use cases into workflows that drive measurable business impact\n\n - Design and execute activation strategies that drive measurable platform adoption and business outcomes\n\n - Implement champion programs, office hours, usage dashboards, customized trainings, and workshops\n\nBuild champion communities\n\n - Create advocate networks and champion communities within customer organizations\n\n - Establish power user communities that drive peer-to-peer learning\n\n - Train internal customer trainers to scale enablement\n\n - Design innovative customer experiences that deepen engagement\n\nLead educational workshops & live events\n\n - Facilitate dynamic live and virtual training sessions tailored to diverse audiences\n\n - Partner with curriculum team while owning customization and delivery for your customers\n\n - Create memorable learning experiences that inspire action and drive adoption\n\nContinuously improve & collaborate\n\n - Refine materials based on customer feedback and adoption data\n\n - Work cross-functionally to understand evolving customer needs\n\n - Identify gaps and champion new training opportunities\n\n - Build deep relationships with customer stakeholders and executive sponsors\n\n\n\n⭐️ What you need\n\nCustomer success & activation expertise\n\n - At least 9 years of proven track record owning activation success and driving measurable adoption outcomes\n\n - Deep experience understanding customer use cases: you discover, map, and leverage specific workflows and business objectives\n\n - Experience implementing activation strategies: champion programs, office hours, dashboards, and workshops\n\n - Success building advocate networks and power user communities\n\n - Ability to connect platform usage to business outcomes and articulate ROI\n\nAI & technical proficiency\n\n - Ability to scope, design, and deliver custom solutions and demos tailored to customer use cases, working hands-on alongside business stakeholders\n\n - Comfortable understanding technical concepts and communicating them effectively to varied audiences\n\n - Ability to demonstrate use cases and articulate business value\n\nFacilitation & education skills\n\n - Expertise delivering virtual and live instructor-led workshops\n\n - Skilled at tailoring content and delivery to diverse audiences based on their use cases\n\n - Ability to partner effectively with curriculum teams while owning customization and delivery\n\nCollaboration & growth\n\n - Excellence building relationships with stakeholders at all levels\n\n - Strong program management skills and natural advisor mindset\n\n - Thrive in fast-paced environments; comfortable with experimentation\n\n - Self-aware, feedback-driven, and committed to continuous growth\n\n\nNOTE\n\nTravel Requirements: 25% domestic and international travel may be required.\n\n\n🍩 Benefits & perks (US Full-time employees)\n\n - Generous PTO, plus company holidays\n\n - Medical, dental, and vision coverage for you and your family\n\n - Paid parental leave for all parents (16 weeks)\n\n - Fertility and family planning support\n\n - Early-detection cancer testing through Galleri https://www.galleri.com/partner/writer\n\n - Flexible spending account and dependent FSA options\n\n - Health savings account for eligible plans with company contribution\n\n - Annual work-life stipends for:\n   \n   - Wellness stipend for gym, massage/chiropractor, personal training, etc.\n   \n   - Learning and development stipend\n\n - Company-wide off-sites and team off-sites\n\n - Competitive compensation, company stock options and 401k\n\nWRITER is an equal-opportunity employer and is committed to diversity. We don't make hiring or employment decisions based on race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other basis protected by applicable local, state or federal law. Under the "
   },
   {
    "id": "ab-writer-8d73c429-203a-4375-9aba-5e9576e5fd98",
@@ -3820,18 +3825,18 @@
    "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nAs Harvey's first Content Designer, you'll shape how people understand, interact with, and trust our product. You'll lead content design across interfaces and AI responses, defining everything from terminology and interaction patterns to how Harvey expresses itself.\n\nWorking closely with product designers, engineers, PMs, and AI researchers, you'll bring clarity and consistency to experiences across the Harvey ecosystem. You'll lay the foundations for our content practice and develop the tools and guidance that help teams put content principles into practice as they design and ship.\n\nWe're looking for someone who combines strong writing craft with systems thinking and a clear point of view on AI experiences.\n\n\n\n\nWHAT YOU'LL DO\n\n - Define Harvey's voice, tone, and content principles across interfaces and AI responses.\n\n - Lead content design of key experiences, from initial concept through polished execution.\n\n - Develop AI-assisted tools and guidance that help teams apply content standards as they build.\n\n - Champion a high design bar, helping the team make thoughtful, intentional decisions at every step.\n   \n   \n\n\nWHAT YOU HAVE\n\n - 8+ years (Staff) in content design, UX writing, or content strategy, with a portfolio that demonstrates your best work.\n\n - Ability to translate complex concepts into clear, intuitive language for expert audiences.\n\n - Deep understanding of voice, tone, and content systems, with a strong sense of writing craft.\n\n - Ability to design AI experiences and use AI-assisted tools to scale content quality.\n\n - Ability to move between content details and broader strategy, building a content practice while maintaining a high pace of execution and quality bar.\n\n - Ability to clearly articulate system decisions and tradeoffs to designers, engineers, and cross-functional partners\n\n - Strong opinions, loosely held, being comfortable challenging conventions and evolving best practices as the discipline changes\n\n - Comfort operating in ambiguous problem spaces and bringing structure where it doesn't yet exist\n\n - Excellent communication and storytelling skills to articulate content decisions and rationale.\n\n\n\n\nCOMPENSATION\n\n$195,500- 264,500 USD \n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-MV1\n\n\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
   },
   {
-   "id": "gh-databricks-8964086002",
+   "id": "gh-databricks-8964095002",
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
    "company": "Databricks",
-   "location": "Paris, France; London, United Kingdom",
-   "locationLabel": "Paris, France; London, United Kingdom",
+   "location": "Munich, Germany; London, United Kingdom",
+   "locationLabel": "Munich, Germany; London, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002",
    "source": "Greenhouse · databricks",
    "sourceType": "employer",
-   "postedAt": "2026-11-27T15:41:17.000Z",
-   "firstSeen": "2026-12-16T21:11:22.344Z",
+   "postedAt": "2026-11-27T15:44:44.000Z",
+   "firstSeen": "2026-12-17T06:01:04.862Z",
    "score": 65,
    "tier": "good",
    "reasons": [
@@ -4182,18 +4187,18 @@
    "description": ""
   },
   {
-   "id": "gh-fivetran-8214600003",
+   "id": "gh-fivetran-8214601003",
    "title": "Manager, Technical Enablement",
    "company": "Fivetran",
-   "location": "Remote, Texas, United States, AMER; USA - New York (dbt)",
-   "locationLabel": "Remote (Texas  United States  AMER; USA   New York  dbt)",
+   "location": "Remote, Colorado, United States, AMER; USA - New York (dbt)",
+   "locationLabel": "Remote (Colorado  United States  AMER; USA   New York  dbt)",
    "fit": "remote-restricted",
    "remote": true,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
    "source": "Greenhouse · fivetran",
    "sourceType": "employer",
-   "postedAt": "2026-11-23T23:12:59.000Z",
-   "firstSeen": "2026-12-16T08:40:38.705Z",
+   "postedAt": "2026-11-23T23:14:03.000Z",
+   "firstSeen": "2026-12-17T06:01:04.862Z",
    "score": 58,
    "tier": "good",
    "reasons": [
