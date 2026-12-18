@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T12:56:20.654Z",
- "durationMs": 68990,
+ "generatedAt": "2026-12-18T22:07:33.178Z",
+ "durationMs": 61201,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,12 +20,12 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 118,
-  "rawMatches": 161,
+  "sourcesOk": 117,
+  "rawMatches": 162,
   "alertJobs": 47,
-  "kept": 86,
+  "kept": 88,
   "dropped": {
-   "score": 52,
+   "score": 51,
    "age": 10,
    "dup": 13
   }
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 99
+   "ms": 18
   },
   {
    "source": "Ashby · jasper",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 16
   },
   {
    "source": "Ashby · pitch",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 16
+   "ms": 36
   },
   {
    "source": "Ashby · speechify",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 119
+   "ms": 28
   },
   {
    "source": "Ashby · synthflow",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 105
+   "ms": 23
   },
   {
    "source": "Ashby · together-ai",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 98
+   "ms": 19
   },
   {
    "source": "Ashby · typeface",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 88
+   "ms": 18
   },
   {
    "source": "Greenhouse · ampere",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 41
+   "ms": 23
   },
   {
    "source": "Greenhouse · atlassian",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 24
   },
   {
    "source": "Greenhouse · booking",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 27
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 46
+   "ms": 27
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 35
+   "ms": 25
   },
   {
    "source": "Greenhouse · deepmind",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 32
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 26
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 24
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 36
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 34
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 28
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 92
+   "ms": 20
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 65
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 29
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 23
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 45
+   "ms": 23
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 43
+   "ms": 109
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 42
+   "ms": 19
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 27
   },
   {
    "source": "Greenhouse · udemy",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 68
   },
   {
    "source": "Lever · kraken",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 19
+   "ms": 144
   },
   {
    "source": "Lever · mistral",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 4635
+   "ms": 177
   },
   {
    "source": "Lever · scaler",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 4678
+   "ms": 87
   },
   {
    "source": "Lever · simplilearn",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 23
+   "ms": 100
   },
   {
    "source": "Lever · unacademy",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 49
+   "ms": 120
   },
   {
    "source": "Lever · upgrad",
@@ -293,7 +293,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 23
+   "ms": 636
+  },
+  {
+   "source": "Microsoft",
+   "ok": false,
+   "scanned": 0,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 20774
   },
   {
    "source": "Workday · Adobe",
@@ -301,7 +309,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 20032
+   "ms": 19575
   },
   {
    "source": "Workday · AMD",
@@ -338,10 +346,10 @@
   {
    "source": "Workday · Autodesk",
    "ok": false,
-   "scanned": 1,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 28984
+   "ms": 18379
   },
   {
    "source": "Workday · Blackbaud",
@@ -469,7 +477,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "ms": 1
   },
   {
    "source": "Workday · Morgan Stanley",
@@ -482,10 +490,10 @@
   {
    "source": "Workday · NVIDIA",
    "ok": false,
-   "scanned": 0,
+   "scanned": 20,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19842
+   "ms": 23056
   },
   {
    "source": "Workday · NXP",
@@ -549,7 +557,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 1
+   "ms": 0
   },
   {
    "source": "Workday · Salesforce",
@@ -632,86 +640,86 @@
    "ms": 0
   },
   {
+   "source": "Ashby · openai",
+   "ok": true,
+   "scanned": 911,
+   "found": 10,
+   "ms": 266
+  },
+  {
    "source": "Greenhouse · datacamp",
    "ok": true,
    "scanned": 46,
    "found": 10,
-   "ms": 137
-  },
-  {
-   "source": "Ashby · openai",
-   "ok": true,
-   "scanned": 892,
-   "found": 9,
-   "ms": 264
+   "ms": 38
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
-   "scanned": 752,
+   "scanned": 748,
    "found": 8,
-   "ms": 788
+   "ms": 598
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 7,
-   "ms": 780
+   "ms": 744
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
-   "scanned": 319,
+   "scanned": 317,
    "found": 6,
-   "ms": 151
+   "ms": 77
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
-   "scanned": 719,
+   "scanned": 727,
    "found": 6,
-   "ms": 993
+   "ms": 791
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 293,
    "found": 5,
-   "ms": 8296
+   "ms": 3242
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
-   "scanned": 174,
+   "scanned": 168,
    "found": 5,
-   "ms": 153
+   "ms": 180
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 336,
+   "scanned": 331,
    "found": 5,
-   "ms": 523
+   "ms": 240
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 61,
    "found": 4,
-   "ms": 61
+   "ms": 60
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 361
+   "ms": 323
   },
   {
    "source": "Ashby · writer",
    "ok": true,
-   "scanned": 50,
+   "scanned": 49,
    "found": 3,
    "ms": 28
   },
@@ -720,259 +728,259 @@
    "ok": true,
    "scanned": 314,
    "found": 3,
-   "ms": 308
+   "ms": 728
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
-   "scanned": 401,
+   "scanned": 392,
    "found": 2,
-   "ms": 342
+   "ms": 317
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
-   "scanned": 155,
+   "scanned": 157,
    "found": 2,
-   "ms": 143
+   "ms": 107
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 344,
+   "scanned": 345,
    "found": 2,
-   "ms": 438
+   "ms": 181
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 32,
    "found": 2,
-   "ms": 748
+   "ms": 1089
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
-   "scanned": 78,
+   "scanned": 79,
    "found": 2,
-   "ms": 682
+   "ms": 560
   },
   {
    "source": "Ashby · cognition",
    "ok": true,
    "scanned": 182,
    "found": 1,
-   "ms": 42
+   "ms": 68
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
-   "scanned": 130,
+   "scanned": 134,
    "found": 1,
-   "ms": 101
+   "ms": 81
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
-   "scanned": 89,
+   "scanned": 87,
    "found": 1,
-   "ms": 47
+   "ms": 52
   },
   {
    "source": "Ashby · elevenlabs",
    "ok": true,
-   "scanned": 90,
+   "scanned": 91,
    "found": 1,
-   "ms": 30
+   "ms": 48
   },
   {
    "source": "Ashby · helsing",
    "ok": true,
-   "scanned": 154,
+   "scanned": 155,
    "found": 1,
-   "ms": 62
+   "ms": 125
   },
   {
    "source": "Ashby · modal",
    "ok": true,
-   "scanned": 66,
+   "scanned": 70,
    "found": 1,
-   "ms": 30
+   "ms": 42
   },
   {
    "source": "Ashby · notion",
    "ok": true,
-   "scanned": 172,
+   "scanned": 173,
    "found": 1,
-   "ms": 97
+   "ms": 106
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 152,
    "found": 1,
-   "ms": 41
+   "ms": 49
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
-   "scanned": 217,
+   "scanned": 210,
    "found": 1,
-   "ms": 110
+   "ms": 81
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 180,
+   "scanned": 191,
    "found": 1,
-   "ms": 290
+   "ms": 185
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
-   "scanned": 154,
+   "scanned": 162,
    "found": 1,
-   "ms": 133
+   "ms": 166
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 320,
    "found": 1,
-   "ms": 170
+   "ms": 136
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
    "scanned": 97,
    "found": 1,
-   "ms": 77
+   "ms": 65
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 557,
+   "scanned": 560,
    "found": 1,
-   "ms": 890
+   "ms": 662
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 311,
+   "scanned": 324,
    "found": 1,
-   "ms": 614
+   "ms": 448
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
-   "scanned": 155,
+   "scanned": 152,
    "found": 1,
-   "ms": 265
+   "ms": 162
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
-   "scanned": 234,
+   "scanned": 227,
    "found": 1,
-   "ms": 469
+   "ms": 197
+  },
+  {
+   "source": "Greenhouse · mongodb",
+   "ok": true,
+   "scanned": 456,
+   "found": 1,
+   "ms": 321
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
    "scanned": 473,
    "found": 1,
-   "ms": 275
+   "ms": 371
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
-   "scanned": 214,
+   "scanned": 215,
    "found": 1,
-   "ms": 226
+   "ms": 159
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
-   "scanned": 232,
+   "scanned": 242,
    "found": 1,
-   "ms": 290
+   "ms": 216
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 741,
+   "scanned": 743,
    "found": 1,
-   "ms": 726
+   "ms": 422
   },
   {
    "source": "Greenhouse · toast",
    "ok": true,
-   "scanned": 305,
+   "scanned": 302,
    "found": 1,
-   "ms": 203
+   "ms": 149
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 108,
+   "scanned": 104,
    "found": 1,
-   "ms": 152
+   "ms": 116
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
-   "scanned": 85,
+   "scanned": 84,
    "found": 1,
-   "ms": 89
+   "ms": 72
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 39,
    "found": 1,
-   "ms": 145
+   "ms": 411
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 18,
    "found": 1,
-   "ms": 50
+   "ms": 461
   },
   {
    "source": "Oracle",
    "ok": true,
-   "scanned": 156,
+   "scanned": 154,
    "found": 1,
-   "ms": 5430
+   "ms": 5279
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 1,
-   "ms": 854
+   "ms": 1271
   },
   {
    "source": "SmartRecruiters · Canva",
    "ok": true,
-   "scanned": 25,
+   "scanned": 24,
    "found": 1,
-   "ms": 854
-  },
-  {
-   "source": "SmartRecruiters · Experian",
-   "ok": true,
-   "scanned": 82,
-   "found": 1,
-   "ms": 661
+   "ms": 1128
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 192,
+   "ms": 169,
    "samples": []
   },
   {
@@ -980,13 +988,13 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 272,
+   "ms": 310,
    "samples": []
   },
   {
    "source": "Ashby · anyscale",
    "ok": true,
-   "scanned": 25,
+   "scanned": 21,
    "found": 0,
    "ms": 18,
    "samples": [
@@ -1001,7 +1009,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 21,
+   "ms": 11,
    "samples": []
   },
   {
@@ -1009,7 +1017,7 @@
    "ok": true,
    "scanned": 6,
    "found": 0,
-   "ms": 21,
+   "ms": 67,
    "samples": [
     "Machine Learning Engineering Manager ",
     "Staff Platform Engineer",
@@ -1022,7 +1030,7 @@
    "ok": true,
    "scanned": 102,
    "found": 0,
-   "ms": 42,
+   "ms": 71,
    "samples": [
     "Web Lead",
     "Software Engineering Manager, Enterprise Readiness & Identity",
@@ -1035,7 +1043,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 16,
+   "ms": 19,
    "samples": []
   },
   {
@@ -1043,7 +1051,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 27,
+   "ms": 118,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1054,9 +1062,9 @@
   {
    "source": "Ashby · n8n",
    "ok": true,
-   "scanned": 77,
+   "scanned": 78,
    "found": 0,
-   "ms": 226,
+   "ms": 61,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1069,7 +1077,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 97,
+   "ms": 14,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1077,9 +1085,9 @@
   {
    "source": "Ashby · parloa",
    "ok": true,
-   "scanned": 34,
+   "scanned": 31,
    "found": 0,
-   "ms": 18,
+   "ms": 32,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Senior IS&T Governance Partner",
@@ -1092,7 +1100,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 391,
+   "ms": 18,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1105,7 +1113,7 @@
    "ok": true,
    "scanned": 6,
    "found": 0,
-   "ms": 36,
+   "ms": 19,
    "samples": [
     "Talent Partner",
     "AI Research Engineer",
@@ -1116,9 +1124,9 @@
   {
    "source": "Ashby · ramp",
    "ok": true,
-   "scanned": 183,
+   "scanned": 179,
    "found": 0,
-   "ms": 110,
+   "ms": 149,
    "samples": [
     " Software Engineer, Security, Cloud",
     "Software Engineer, Android",
@@ -1131,7 +1139,7 @@
    "ok": true,
    "scanned": 33,
    "found": 0,
-   "ms": 78,
+   "ms": 33,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Senior/Product Marketing Manager - Security",
@@ -1144,7 +1152,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 20,
+   "ms": 30,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1157,7 +1165,7 @@
    "ok": true,
    "scanned": 195,
    "found": 0,
-   "ms": 95,
+   "ms": 93,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1168,14 +1176,14 @@
   {
    "source": "Ashby · snyk",
    "ok": true,
-   "scanned": 35,
+   "scanned": 37,
    "found": 0,
-   "ms": 89,
+   "ms": 26,
    "samples": [
     "Senior AI Systems Engineer",
+    "Senior Technical Success Manager",
     "Account Director - TX",
-    "Account Director - Southeast",
-    "Senior Cloud Product Security Engineer"
+    "Account Director - Southeast"
    ]
   },
   {
@@ -1183,7 +1191,7 @@
    "ok": true,
    "scanned": 81,
    "found": 0,
-   "ms": 30,
+   "ms": 106,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1194,22 +1202,22 @@
   {
    "source": "Ashby · synthesia",
    "ok": true,
-   "scanned": 12,
+   "scanned": 11,
    "found": 0,
-   "ms": 20,
+   "ms": 21,
    "samples": [
     "Senior Performance Copywriter, Web",
     "Staff SecOps Security Engineer ",
     "SEO Manager",
-    "Product Designer, Enterprise (Staff/Principal-level) "
+    "Solutions Engineer "
    ]
   },
   {
    "source": "Ashby · temporal",
    "ok": true,
-   "scanned": 102,
+   "scanned": 103,
    "found": 0,
-   "ms": 35,
+   "ms": 51,
    "samples": [
     "Technical Executive Communications, Director",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1222,20 +1230,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 14,
+   "ms": 95,
    "samples": []
   },
   {
    "source": "Greenhouse · acquia",
    "ok": true,
-   "scanned": 4,
+   "scanned": 5,
    "found": 0,
-   "ms": 42,
+   "ms": 36,
    "samples": [
+    "Cloud Financial Analyst (FinOps)",
     "Global Account Manager",
     "Key Account Manager",
-    "Lead Solutions Engineer",
-    "Regional Account Manager"
+    "Lead Solutions Engineer"
    ]
   },
   {
@@ -1243,7 +1251,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 49,
+   "ms": 87,
    "samples": [
     "Account Executive, Corporate",
     "Account Executive, Strategic",
@@ -1254,9 +1262,9 @@
   {
    "source": "Greenhouse · bitpanda",
    "ok": true,
-   "scanned": 26,
+   "scanned": 24,
    "found": 0,
-   "ms": 53,
+   "ms": 36,
    "samples": [
     "Associate, Phone Support - DACH ",
     "Associate, Project Management",
@@ -1267,9 +1275,9 @@
   {
    "source": "Greenhouse · brex",
    "ok": true,
-   "scanned": 274,
+   "scanned": 278,
    "found": 0,
-   "ms": 135,
+   "ms": 125,
    "samples": [
     "Account Executive, Mid Market",
     "Account Executive, Mid Market",
@@ -1282,7 +1290,7 @@
    "ok": true,
    "scanned": 251,
    "found": 0,
-   "ms": 171,
+   "ms": 157,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1293,9 +1301,9 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 223,
+   "scanned": 221,
    "found": 0,
-   "ms": 302,
+   "ms": 255,
    "samples": [
     "Accounting Intern",
     "Analyst II, Treasury Operations",
@@ -1308,7 +1316,7 @@
    "ok": true,
    "scanned": 44,
    "found": 0,
-   "ms": 77,
+   "ms": 46,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1321,15 +1329,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 59,
+   "ms": 45,
    "samples": []
   },
   {
    "source": "Greenhouse · dataiku",
    "ok": true,
-   "scanned": 34,
+   "scanned": 35,
    "found": 0,
-   "ms": 64,
+   "ms": 38,
    "samples": [
     "Analytics Engineer",
     "Associate GenAI Engineer",
@@ -1340,9 +1348,9 @@
   {
    "source": "Greenhouse · dropbox",
    "ok": true,
-   "scanned": 85,
+   "scanned": 82,
    "found": 0,
-   "ms": 180,
+   "ms": 155,
    "samples": [
     "Account Executive, Growth",
     "APJ Communications Lead",
@@ -1355,7 +1363,7 @@
    "ok": true,
    "scanned": 18,
    "found": 0,
-   "ms": 48,
+   "ms": 44,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1366,9 +1374,9 @@
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 120,
+   "scanned": 111,
    "found": 0,
-   "ms": 121,
+   "ms": 160,
    "samples": [
     "AI Staff Application Security Engineer | Germany | Remote",
     "AI Staff Application Security Engineer | Ireland | Remote",
@@ -1379,9 +1387,9 @@
   {
    "source": "Greenhouse · gusto",
    "ok": true,
-   "scanned": 78,
+   "scanned": 84,
    "found": 0,
-   "ms": 86,
+   "ms": 89,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Benefits Account Executive I, Broker Sales",
@@ -1392,9 +1400,9 @@
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 342,
+   "scanned": 340,
    "found": 0,
-   "ms": 1038,
+   "ms": 264,
    "samples": [
     " Accounts Payable Specialist",
     "Analytics and AI Automation Lead",
@@ -1405,9 +1413,9 @@
   {
    "source": "Greenhouse · lightmatter",
    "ok": true,
-   "scanned": 84,
+   "scanned": 83,
    "found": 0,
-   "ms": 71,
+   "ms": 62,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1418,9 +1426,9 @@
   {
    "source": "Greenhouse · lucidsoftware",
    "ok": true,
-   "scanned": 17,
+   "scanned": 18,
    "found": 0,
-   "ms": 46,
+   "ms": 28,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Director, Strategy",
@@ -1433,7 +1441,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 114,
+   "ms": 64,
    "samples": [
     "Business Development Associate",
     "Customer Engineer",
@@ -1442,24 +1450,11 @@
    ]
   },
   {
-   "source": "Greenhouse · mongodb",
-   "ok": true,
-   "scanned": 450,
-   "found": 0,
-   "ms": 559,
-   "samples": [
-    "2027 - AI and People Transformation Intern, NYC",
-    "2027 - Finance Intern, San Francisco",
-    "2027 - Legal Intern, Dublin",
-    "2027 - Summer Software Engineer Intern, Dublin"
-   ]
-  },
-  {
    "source": "Greenhouse · monzo",
    "ok": true,
-   "scanned": 62,
+   "scanned": 58,
    "found": 0,
-   "ms": 79,
+   "ms": 54,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1470,9 +1465,9 @@
   {
    "source": "Greenhouse · n26",
    "ok": true,
-   "scanned": 21,
+   "scanned": 22,
    "found": 0,
-   "ms": 56,
+   "ms": 42,
    "samples": [
     "AFC Analyst ",
     "AFC Operations Team Lead (Italian Speaker)",
@@ -1483,9 +1478,9 @@
   {
    "source": "Greenhouse · netskope",
    "ok": true,
-   "scanned": 135,
+   "scanned": 132,
    "found": 0,
-   "ms": 139,
+   "ms": 87,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1496,9 +1491,9 @@
   {
    "source": "Greenhouse · newrelic",
    "ok": true,
-   "scanned": 40,
+   "scanned": 41,
    "found": 0,
-   "ms": 147,
+   "ms": 74,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
@@ -1509,9 +1504,9 @@
   {
    "source": "Greenhouse · pagerduty",
    "ok": true,
-   "scanned": 44,
+   "scanned": 43,
    "found": 0,
-   "ms": 179,
+   "ms": 86,
    "samples": [
     "Account Manager (US)",
     "AI/Data Product Manager ",
@@ -1524,7 +1519,7 @@
    "ok": true,
    "scanned": 310,
    "found": 0,
-   "ms": 193,
+   "ms": 223,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
@@ -1535,9 +1530,9 @@
   {
    "source": "Greenhouse · scaleai",
    "ok": true,
-   "scanned": 153,
+   "scanned": 152,
    "found": 0,
-   "ms": 137,
+   "ms": 89,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1548,9 +1543,9 @@
   {
    "source": "Greenhouse · sigmacomputing",
    "ok": true,
-   "scanned": 71,
+   "scanned": 75,
    "found": 0,
-   "ms": 87,
+   "ms": 67,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1561,9 +1556,9 @@
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
-   "scanned": 78,
+   "scanned": 80,
    "found": 0,
-   "ms": 73,
+   "ms": 59,
    "samples": [
     "AI ML Ops- Senior Engineer I",
     "AI ML Ops Software Engineer (Bangalore Hybrid)",
@@ -1574,9 +1569,9 @@
   {
    "source": "Greenhouse · sumologic",
    "ok": true,
-   "scanned": 28,
+   "scanned": 25,
    "found": 0,
-   "ms": 59,
+   "ms": 34,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1587,9 +1582,9 @@
   {
    "source": "Greenhouse · tenstorrent",
    "ok": true,
-   "scanned": 140,
+   "scanned": 141,
    "found": 0,
-   "ms": 95,
+   "ms": 60,
    "samples": [
     "Accounting Lead - Cost ",
     "Accounting Manager ",
@@ -1602,7 +1597,7 @@
    "ok": true,
    "scanned": 20,
    "found": 0,
-   "ms": 112,
+   "ms": 34,
    "samples": [
     "Developer Community Manager",
     "Director, HR",
@@ -1615,7 +1610,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 30,
+   "ms": 72,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1628,7 +1623,7 @@
    "ok": true,
    "scanned": 14,
    "found": 0,
-   "ms": 10606,
+   "ms": 391,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1641,7 +1636,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 97,
+   "ms": 344,
    "samples": []
   },
   {
@@ -1649,7 +1644,7 @@
    "ok": true,
    "scanned": 64,
    "found": 0,
-   "ms": 236,
+   "ms": 956,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1662,7 +1657,7 @@
    "ok": true,
    "scanned": 188,
    "found": 0,
-   "ms": 736,
+   "ms": 654,
    "samples": [
     "Account Director - Agentic AI Enterprise Sales",
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
@@ -1675,7 +1670,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 112,
+   "ms": 272,
    "samples": []
   },
   {
@@ -1683,7 +1678,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 191,
+   "ms": 393,
    "samples": [
     "Analyst II - SIEM/SecOps",
     "Associate / Sr. Associate- People Experience",
@@ -1692,32 +1687,32 @@
    ]
   },
   {
-   "source": "Microsoft",
-   "ok": true,
-   "scanned": 46,
-   "found": 0,
-   "ms": 1120,
-   "samples": [
-    "Software Engineer 2",
-    "Senior Software Engineer",
-    "Senior Software Engineer",
-    "Software Engineer"
-   ]
-  },
-  {
    "source": "SmartRecruiters · Equinix",
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 639,
+   "ms": 718,
    "samples": []
+  },
+  {
+   "source": "SmartRecruiters · Experian",
+   "ok": true,
+   "scanned": 79,
+   "found": 0,
+   "ms": 710,
+   "samples": [
+    "Client Success Executive",
+    "Data Modeler",
+    "Data Analyst",
+    "Third Party Risk Analyst"
+   ]
   },
   {
    "source": "SmartRecruiters · Infineon",
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 585,
+   "ms": 919,
    "samples": []
   },
   {
@@ -1725,7 +1720,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 792,
+   "ms": 1475,
    "samples": []
   },
   {
@@ -1733,7 +1728,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 577,
+   "ms": 856,
    "samples": []
   },
   {
@@ -1741,7 +1736,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 731,
+   "ms": 766,
    "samples": []
   },
   {
@@ -1749,7 +1744,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 696,
+   "ms": 519,
    "samples": []
   },
   {
@@ -1757,20 +1752,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 619,
+   "ms": 591,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Ubisoft2",
    "ok": true,
-   "scanned": 133,
+   "scanned": 134,
    "found": 0,
-   "ms": 685,
+   "ms": 951,
    "samples": [
-    "Communications & Creator Strategy Manager (M/F/NB) ",
+    "Lead Audio Designer",
+    "Concepteur·trice sonore en chef",
     "Junior Communications & Creator Strategy Coordinator (M/W/NB) - 6 months fixed term contract (CDD) ",
-    "Security Specialist - Applications & Platforms",
-    "Spécialiste sécurité - Application & Plateforme"
+    "Senior IT Business Analyst [Procurement]"
    ]
   },
   {
@@ -1778,7 +1773,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 652,
+   "ms": 697,
    "samples": []
   },
   {
@@ -1786,7 +1781,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 618,
+   "ms": 520,
    "samples": []
   }
  ],
@@ -3857,18 +3852,18 @@
    "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nAs Harvey's first Content Designer, you'll shape how people understand, interact with, and trust our product. You'll lead content design across interfaces and AI responses, defining everything from terminology and interaction patterns to how Harvey expresses itself.\n\nWorking closely with product designers, engineers, PMs, and AI researchers, you'll bring clarity and consistency to experiences across the Harvey ecosystem. You'll lay the foundations for our content practice and develop the tools and guidance that help teams put content principles into practice as they design and ship.\n\nWe're looking for someone who combines strong writing craft with systems thinking and a clear point of view on AI experiences.\n\n\n\n\nWHAT YOU'LL DO\n\n - Define Harvey's voice, tone, and content principles across interfaces and AI responses.\n\n - Lead content design of key experiences, from initial concept through polished execution.\n\n - Develop AI-assisted tools and guidance that help teams apply content standards as they build.\n\n - Champion a high design bar, helping the team make thoughtful, intentional decisions at every step.\n   \n   \n\n\nWHAT YOU HAVE\n\n - 8+ years (Staff) in content design, UX writing, or content strategy, with a portfolio that demonstrates your best work.\n\n - Ability to translate complex concepts into clear, intuitive language for expert audiences.\n\n - Deep understanding of voice, tone, and content systems, with a strong sense of writing craft.\n\n - Ability to design AI experiences and use AI-assisted tools to scale content quality.\n\n - Ability to move between content details and broader strategy, building a content practice while maintaining a high pace of execution and quality bar.\n\n - Ability to clearly articulate system decisions and tradeoffs to designers, engineers, and cross-functional partners\n\n - Strong opinions, loosely held, being comfortable challenging conventions and evolving best practices as the discipline changes\n\n - Comfort operating in ambiguous problem spaces and bringing structure where it doesn't yet exist\n\n - Excellent communication and storytelling skills to articulate content decisions and rationale.\n\n\n\n\nCOMPENSATION\n\n$195,500- 264,500 USD \n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-MV1\n\n\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
   },
   {
-   "id": "gh-databricks-8963388002",
+   "id": "gh-databricks-8964086002",
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
    "company": "Databricks",
-   "location": "London, United Kingdom",
-   "locationLabel": "London, United Kingdom",
+   "location": "Paris, France; London, United Kingdom",
+   "locationLabel": "Paris, France; London, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963388002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002",
    "source": "Greenhouse · databricks",
    "sourceType": "employer",
-   "postedAt": "2026-11-27T11:46:51.000Z",
-   "firstSeen": "2026-12-18T05:32:30.709Z",
+   "postedAt": "2026-11-27T15:41:17.000Z",
+   "firstSeen": "2026-12-18T22:07:33.178Z",
    "score": 65,
    "tier": "good",
    "reasons": [
@@ -4362,7 +4357,7 @@
    "visa": "unknown",
    "visaEvidence": "",
    "snippet": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel",
-   "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers who are passionate about bettering business and the world through AI. Ready to level up your career at the company leading workforce transformation in the agentic era? You're in the right place. Agentforce is the future of AI, and you are the future of Salesforce. What's the opportunity? Fin's Customer Education team drives customer onboarding, adoption, and transformation at scale through on-demand and live educational experiences. Live programming has the opportunity to genuinely connect with customers in unique ways that cut through the noise to build relationships that drive adoption. As a result, we’re looking for someone who can make this program exceptional. As our Senior Customer Education Manager, Live Programs, you'll own the live training program end-to-end: designing the curriculum, building and delivering the content, running our flagship Fin Academy Live event, and supporting strategic customers alongside our Deployment Services team. This is a high-visibility role where you'll regularly present to users, admins and C-suite audiences, and shape how Fin shows up in the room. This role requires travel to support live events and customer engagements throughout the year. What will I be doing? Own the live education program end-to-end by setting the vision, roadmap, and success metrics for what we run, for whom, and to what outcome. Design and deliver engaging, live experiences including webinars, cohorts, in-person workshops, and our annual Fin Academy Live event in order to drive customer outcomes and retention. Partner with the Deployment Services team to define, create, and deliver tailored training to Enterprise customers, ensuring their teams are able to manage and scale Fin past the initial deployment. Partner with the Customer Education team to plan and maintain a holistic training curriculum that supports our customers’ and company’s objectives to provide a cohesive, end-to-end learning experience across all of Fin Academy’s offerings. Continually iterate on offerings to increase their impact on onboarding, feature adoption, and automation rate and to incorporate feedback from customers, partners, and cross-functional teams. What skills do I need? 8+ years of training experience with 3–5 years in a SaaS or tech environment; professional services and/or customer success experience required. Strong grasp of adult learning principles and best practices that underpin effective and supportive live training experiences. Proven content design skills with a track record of producing presentations and training that have clear information hierarchy, a relentless focus on driving customer action, and uses grounded examples to ensure concepts land. Able to understand and clearly communicate complex, technical concepts and the nuances of AI products. Strong executive presence with the ability to deliver compellingly to both large audiences and small groups. This includes an ability to present in high stakes situations with our largest customers and their senior management. Skilled at maintaining engagement with all audiences and adapting in the moment whether that's managing a derailed discussion, a difficult question, or an unengaged group. Superb program management skills, including stakeholder management, SME engagement, and end-to-end project management to lead large initiatives. #LI-Hybrid Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. At Fin, we want to give people what they need to do the best work of their careers. Our benefits and programs are designed to support your health and wellbeing, your family, your time away from work, and your financial future. Offerings vary by location in line with local practices and requirements. Learn more about working at Fin and the benefits we offer at fin.ai/careers . Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records. Policies Fin has a hybrid working policy. We believe that working in person helps us stay connected, collaborate easier and create a great culture while still providing flexibility to work from home. We expect employees to be in the office at least three days per week. We have a radically open and accepting culture at Fin. We avoid spending time on divisive subjects to foster a safe and cohesive work environment for everyone. As an organization, our policy is to not advocate on behalf of the company or our employees on any social or political topics out of our internal or"
+   "description": "Fin , now part of Salesforce, is on a mission to help businesses provide perfect customer experiences. Our AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system. Together with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we’re building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword, it’s a way of life. The world of work as we know it is changing, and we’re looking for Trailblazers who are passionate about bettering business and the world through AI. Ready to level up your career at the company leading transformation in the agentic era? What's the opportunity? Fin's Customer Education team drives customer onboarding, adoption, and transformation at scale through on-demand and live educational experiences. Live programming has the opportunity to genuinely connect with customers in unique ways that cut through the noise to build relationships that drive adoption. As a result, we’re looking for someone who can make this program exceptional. As our Senior Customer Education Manager, Live Programs, you'll own the live training program end-to-end: designing the curriculum, building and delivering the content, running our flagship Fin Academy Live event, and supporting strategic customers alongside our Deployment Services team. This is a high-visibility role where you'll regularly present to users, admins and C-suite audiences, and shape how Fin shows up in the room. This role requires travel to support live events and customer engagements throughout the year. What will I be doing? Own the live education program end-to-end by setting the vision, roadmap, and success metrics for what we run, for whom, and to what outcome. Design and deliver engaging, live experiences including webinars, cohorts, in-person workshops, and our annual Fin Academy Live event in order to drive customer outcomes and retention. Partner with the Deployment Services team to define, create, and deliver tailored training to Enterprise customers, ensuring their teams are able to manage and scale Fin past the initial deployment. Partner with the Customer Education team to plan and maintain a holistic training curriculum that supports our customers’ and company’s objectives to provide a cohesive, end-to-end learning experience across all of Fin Academy’s offerings. Continually iterate on offerings to increase their impact on onboarding, feature adoption, and automation rate and to incorporate feedback from customers, partners, and cross-functional teams. What skills do I need? 8+ years of training experience with 3–5 years in a SaaS or tech environment; professional services and/or customer success experience required. Strong grasp of adult learning principles and best practices that underpin effective and supportive live training experiences. Proven content design skills with a track record of producing presentations and training that have clear information hierarchy, a relentless focus on driving customer action, and uses grounded examples to ensure concepts land. Able to understand and clearly communicate complex, technical concepts and the nuances of AI products. Strong executive presence with the ability to deliver compellingly to both large audiences and small groups. This includes an ability to present in high stakes situations with our largest customers and their senior management. Skilled at maintaining engagement with all audiences and adapting in the moment whether that's managing a derailed discussion, a difficult question, or an unengaged group. Superb program management skills, including stakeholder management, SME engagement, and end-to-end project management to lead large initiatives. #LI-Hybrid Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best, and our AI agents accelerate your impact so you can do your best. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. At Fin, we want to give people what they need to do the best work of their careers. Our benefits and programs are designed to support your health and wellbeing, your family, your time away from work, and your financial future. Offerings vary by location in line with local practices and requirements. Learn more about working at Fin and the benefits we offer at fin.ai/careers . Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Salesforce will consider for employment qualified applicants with arrest and conviction records. Policies Fin has a hybrid working policy. We believe that working in person helps us stay connected, collaborate easier and create a great culture while still providing flexibility to work from home. We expect employees to be in the office at least three days per week. We have a radically open and accepting culture at Fin. We avoid spending time on divisive subjects to foster a safe and cohesive work environment for everyone. As an organization, our policy is to not advocate on behalf of the company or our employees on any social or political topics out of our internal or external communications. We respect personal opinion and expression on these topics on personal social pla"
   },
   {
    "id": "gh-okta-8407531",
@@ -4529,6 +4524,40 @@
    "visaEvidence": "",
    "snippet": "About the Role\n\nAt OpenAI, we are proud to build and operate our data centers with a community-first led approach. From construction to operations, we want to be positive partners within our data center communities that we are honored to call home…and we are just getting started.\n\nOpenAI is seeking a Workforce Development & Education Manager to help build local talent for data center construction, commissioning, and ",
    "description": "About the Role\n\nAt OpenAI, we are proud to build and operate our data centers with a community-first led approach. From construction to operations, we want to be positive partners within our data center communities that we are honored to call home…and we are just getting started.\n\nOpenAI is seeking a Workforce Development & Education Manager to help build local talent for data center construction, commissioning, and operations in communities hosting OpenAI infrastructure projects. You will work with infrastructure teams and project partners, education providers, and local Community Engagement Leads to understand workforce needs and help education and training providers prepare people for these jobs of the future.\n\nYou will build partnerships with local community colleges, technical schools, universities, and union apprenticeship programs from the ground up. Working with educators and technical experts, you will develop and expand training programs that connect local residents with career opportunities and meet the local industry hiring needs.\n\nKey Responsibilities\n\n - Work in partnership with the local Community Engagement Lead to build and manage relationships with community colleges, technical schools, universities, career and technical education programs, and local workforce boards.\n\n - Work with building trades unions and joint apprenticeship and training committees to expand training opportunities aligned with project needs both on a local and national level.\n\n - Partner with OpenAI’s infrastructure teams, developers, contractors, and operators to identify job requirements, skills gaps, and hiring timelines across construction, commissioning, and operations.\n\n - Work with educators and technical experts to develop or adapt curricula, hands-on training, and credential programs that reflect employer requirements and offerings available through OpenAI’s literacy programs.\n\n - Support apprenticeships, internships, and other work-based learning opportunities with participating employers.\n\n - Manage program implementation, including timelines, partner responsibilities, and progress against agreed goals.\n\n - Track participation, completion, credential attainment, job placement, and retention, working with partners to use the results to improve programs.\n\n - Partner with the local Community Engagement Lead to identify workforce grants and other funding opportunities, and help education and training partners pursue relevant support.\n\n - Represent OpenAI on local workforce advisory councils and in meetings with education, labor, and community partners, in partnership with the Community Engagement Lead.\n\n - Manage the program operations and administrative tasks needed to run a successful workforce development program within our data center communities.\n\nQualifications\n\n - Seven or more years of experience in workforce development, technical education, apprenticeship programs, or education–industry partnerships.\n\n - Bachelor’s degree in education, instructional design, workforce development, engineering technology, or a related field, or equivalent professional experience.\n\n - Experience developing and delivering technical training programs with employers and education providers.\n\n - Experience working with trade unions, apprenticeship programs, and labor leaders.\n\n - Ability to work with technical experts to translate job requirements into clear learning objectives and practical training.\n\n - Experience managing programs with multiple partners, competing priorities, and defined deadlines.\n\n - Strong written and verbal communication skills, including experience working with educators, public officials, labor representatives, and technical leaders.\n\n - Experience evaluating program outcomes and using findings to improve delivery.\n\n - Experience in operating with ambiguity and building successful programs from the ground up, with responsible scalability in mind.\n\nPreferred Skills\n\n - Experience in data centers, manufacturing, energy or other industries with substantial technical workforce needs.\n\n - Familiarity with training and credentials relevant to data center careers, such as OSHA 30-hour and NFPA 70E safety training, Schneider Electric DCCA, BICSI cabling credentials, CompTIA certifications, and EPA Section 608 certification for refrigerant work.\n\n - Experience with workforce funding sources, including Workforce Innovation and Opportunity Act programs, apprenticeship grants, and state workforce or community college grants.\n\n - Experience helping local residents enter skilled trades and technical careers through community-based education and training partnerships.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. \n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For uni"
+  },
+  {
+   "id": "gh-mongodb-8412778",
+   "title": "Manager, Education",
+   "company": "MongoDB",
+   "location": "Dublin, Ireland",
+   "locationLabel": "Dublin, Ireland",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8412778",
+   "source": "Greenhouse · mongodb",
+   "sourceType": "employer",
+   "postedAt": "2026-12-15T11:23:37.000Z",
+   "firstSeen": "2026-12-18T22:07:33.178Z",
+   "score": 52,
+   "tier": "fair",
+   "reasons": [
+    "Learning & training leadership"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "People management",
+    "Learning & training",
+    "Automation"
+   ],
+   "domains": [
+    "ai",
+    "learning"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "TS Education is the internal service provider for the Technical Services (TS) organization. This role directly manages the TS Education team, a globally distributed group of Curriculum Engineers, responsible for setting the team's strategic direction and goals. This position partners with TS leadership, TS managers and subject-matter experts to identify learning needs and gaps across Technical Services, deploying the",
+   "description": "TS Education is the internal service provider for the Technical Services (TS) organization. This role directly manages the TS Education team, a globally distributed group of Curriculum Engineers, responsible for setting the team's strategic direction and goals. This position partners with TS leadership, TS managers and subject-matter experts to identify learning needs and gaps across Technical Services, deploying the training, systems and processes needed to close them. We are looking to speak to candidates who are based in Dublin for our hybrid working model. What this role will do. . . Manage the Technical Services Education team Directly manage Curriculum Engineers across regions: set priorities, coach, and support their career growth Design and deliver the TS Education roadmap and operating model with the Director of TS Enablement, in support of the department-wide objectives and strategic plan Establish and report on measures of success, including new hire ramping, ongoing technical and soft-skill development, overall content creation, effectiveness of new product readiness, and the impact of learning on the speed and quality of customer problem resolution Represent and advocate for TS Education in TS leadership and cross-departmental Enablement forums, and communicate progress and impact to TS leadership Own the TS learning experience Own the new hire journey, from pre-boarding through New Hire Training (NHT), check-ins, labs and ramp plans Oversee continuous education for experienced engineers: workshops, deep dives, case retrospectives and essential-skills training Drive product readiness enablement for new products and features, working with Product Engineering and Product Management Evaluate and recommend the most effective delivery methods, including just-in-time learning, hands-on labs, and GenAI and automation-assisted approaches Partner across the business Work with TS leadership and managers to identify technical, process and essential-skills training needs and prioritize content gaps Foster subject-matter expert contributions to the creation and review of technical content Collaborate with Product, Customer Success and other internal teams, and with the broader Enablement and MongoDB University teams, to align learning priorities We're looking for someone with. . . 5+ years of experience in technical education, enablement or training, including experience leading or mentoring a team Demonstrated track record of successfully working across multiple teams Strong understanding of adult learning methodologies and principles of learning science Experience creating and curating technical product enablement content (please be prepared to share an example of your work) Experience conducting needs analysis and evaluating training effectiveness (for example assessment rubrics and training KPIs) Experience owning programs and projects from strategy to execution across multiple teams and time zones Excellent customer-facing communication and collaboration skills Nice to have: experience in a SaaS customer organization or experience working with Technical Support Nice to have: experience in developing / delivering Train the Trainer programs The ideal candidate will be: Intellectually curious, always asking “how can we improve?” Cares deeply about the impact of their work Has a positive, resourceful mindset Has a desire to always improve self, others, and the experience our customers receive Demonstrates a highly collaborative attitude Able to confidently express firmly held beliefs, but willing to change them based on new evidence Proactively provides and seeks constructive feedback What makes our education team great? We value doing what’s best for each other, for the team, and for the customer We encourage open, honest, authentic communication that’s always respectful We work on innovative projects that allow us to experiment with fresh ideas We have strong relationships and alignment with our stakeholders We have a growth mindset, we learn from each other and with each other We like to have fun Did you check most of the boxes, but not all? That’s fine. There is no such thing as a “perfect candidate.” MongoDB is a place where everyone can grow. Our supportive, inclusive environment is a place where you can be your best self and safely ask others to help you get there. We just ask that you be open and honest where you might need a bit of extra support. Each person that joins our team adds something unique and special, changing the team for the better. About MongoDB MongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure. With offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software. Our compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB. To drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy , we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB , and help us make an impact on the world! MongoDB is committe"
   },
   {
    "id": "ab-harvey-963c030b-8f61-4fd9-bb4c-f3f45a4ed594",
@@ -5033,6 +5062,41 @@
    "visaEvidence": "",
    "snippet": "",
    "description": ""
+  },
+  {
+   "id": "ab-openai-3942de32-739a-409a-841c-828af04bad83",
+   "title": "Content Designer",
+   "company": "Openai",
+   "location": "San Francisco",
+   "locationLabel": "Remote (San Francisco) · visa sponsorship",
+   "fit": "global-visa",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
+   "source": "Ashby · openai",
+   "sourceType": "employer",
+   "postedAt": "2026-12-18T19:22:37.829Z",
+   "firstSeen": "2026-12-18T22:07:33.178Z",
+   "score": 40,
+   "tier": "fair",
+   "reasons": [
+    "Technical writing",
+    "Visa sponsorship offered"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "AI evaluation / quality",
+    "Governance / standards",
+    "Content strategy",
+    "API / SDK docs"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "yes",
+   "visaEvidence": "ybrid work model of 3 days in the office per week and offer relocation assistance to new employees. In this role, you will: - Shape conten",
+   "snippet": "About the team\n\nOpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. The ChatGPT team works across research, engineering, product, and design to bring OpenAI’s technology to the world. We serve a diverse audience of users who are already using ChatGPT daily in their lives and work.\n\nWe seek to learn from deployment and distribute the benefits of AI, while ensuring that ",
+   "description": "About the team\n\nOpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. The ChatGPT team works across research, engineering, product, and design to bring OpenAI’s technology to the world. We serve a diverse audience of users who are already using ChatGPT daily in their lives and work.\n\nWe seek to learn from deployment and distribute the benefits of AI, while ensuring that this powerful tool is used responsibly and safely. Safety is more important to us than unfettered growth.\n\nAbout the role\n\nWe’re looking for a Content Designer to join OpenAI’s Content Design team, bringing deep expertise in prompt engineering and AI evaluation alongside strong content design craft and product judgment.\n\nYou’ll combine editorial judgment, product strategy, and technical implementation to build prompts, evaluations, and tools that help us create and improve content and messaging at scale. Your primary focus will be experiences that help people discover ChatGPT’s value, get started, and stay engaged—including notifications—with contributions to broader Content Design work as team needs evolve.\n\nThis role is based in San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.\n\nIn this role, you will:\n\n - Shape content strategy for experiences that help people discover ChatGPT’s value, get started, and return to meaningful uses of the product.\n\n - Design, implement, and iterate on prompt frameworks that guide AI-generated product content and messaging.\n\n - Define content quality standards and build evaluation systems, datasets, and reviewer guidance that combine human judgment with automated assessments.\n\n - Shape tools and workflows for generating, reviewing, and improving content across experiments and product experiences.\n\n - Analyze model outputs and evaluation results to diagnose problems and improve content systems as models, products, and user needs evolve.\n\n - Partner with product, engineering, design, research, and data science to connect content quality with user understanding, trust, engagement, and retention.\n\n - Document reusable approaches and coach other Content Designers in developing prompts, defining evaluation criteria, and interpreting results.\n\nYou might thrive in this role if you:\n\n - Bring 5+ years of experience in content design, content engineering, or a related discipline, with a track record of delivering work across complex product areas.\n\n - Have hands-on experience developing prompts for shipped generative AI experiences and understand model capabilities, limitations, and failure patterns.\n\n - Have designed and implemented content evaluation frameworks—and validated how reliably they assess quality.\n\n - Have hands-on experience using code and APIs to build repeatable generation and evaluation workflows, and can partner with Engineering to integrate them into production.\n\n - Bring strong writing, editorial judgment, and content strategy skills that you can apply across product experiences.\n\n - Can turn qualitative and quantitative evidence into clear recommendations and demonstrate how your work improved content quality, team effectiveness, or product outcomes.\n\n - Collaborate effectively across technical and nontechnical teams, bringing structure and clarity to ambiguous problems and evolving requirements.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. \n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\n"
   },
   {
    "id": "li-4490736388",
