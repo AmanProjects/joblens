@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T05:17:39.664Z",
- "durationMs": 323569,
+ "generatedAt": "2026-12-20T12:33:26.475Z",
+ "durationMs": 239534,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,14 +20,14 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 122,
-  "rawMatches": 165,
+  "sourcesOk": 120,
+  "rawMatches": 168,
   "alertJobs": 47,
-  "kept": 89,
+  "kept": 91,
   "dropped": {
    "score": 52,
    "age": 10,
-   "dup": 14
+   "dup": 15
   }
  },
  "sources": [
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 54
+   "ms": 23
   },
   {
    "source": "Ashby · jasper",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 47
+   "ms": 13
   },
   {
    "source": "Ashby · pitch",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 57
+   "ms": 13
   },
   {
    "source": "Ashby · speechify",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 50
+   "ms": 18
   },
   {
    "source": "Ashby · synthflow",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 91
+   "ms": 26
   },
   {
    "source": "Ashby · together-ai",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 62
+   "ms": 13
   },
   {
    "source": "Ashby · typeface",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 62
+   "ms": 12
   },
   {
    "source": "Greenhouse · ampere",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 51
+   "ms": 27
   },
   {
    "source": "Greenhouse · atlassian",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 54
+   "ms": 24
   },
   {
    "source": "Greenhouse · booking",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 49
+   "ms": 28
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 56
+   "ms": 27
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 48
+   "ms": 25
   },
   {
    "source": "Greenhouse · deepmind",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 51
+   "ms": 27
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 51
+   "ms": 24
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 51
+   "ms": 32
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 97
+   "ms": 28
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 99
+   "ms": 29
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 28
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 72
+   "ms": 24
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 45
+   "ms": 28
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 48
+   "ms": 50
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 53
+   "ms": 29
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 55
+   "ms": 28
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 49
+   "ms": 30
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 52
+   "ms": 24
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 63
+   "ms": 25
   },
   {
    "source": "Greenhouse · udemy",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 57
+   "ms": 26
   },
   {
    "source": "Lever · kraken",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 56
+   "ms": 542
   },
   {
    "source": "Lever · mistral",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 82
   },
   {
    "source": "Lever · scaler",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 81
   },
   {
    "source": "Lever · simplilearn",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 1966
+   "ms": 87
   },
   {
    "source": "Lever · unacademy",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 366
   },
   {
    "source": "Lever · upgrad",
@@ -293,23 +293,31 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 58
+   "ms": 81
+  },
+  {
+   "source": "Workday · Adobe",
+   "ok": false,
+   "scanned": 0,
+   "found": 0,
+   "error": "HTTP 429",
+   "ms": 19744
   },
   {
    "source": "Workday · AMD",
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 422",
-   "ms": 19598
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
   },
   {
    "source": "Workday · Analog Devices",
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 18787
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
   },
   {
    "source": "Workday · Applied Materials",
@@ -330,10 +338,10 @@
   {
    "source": "Workday · Autodesk",
    "ok": false,
-   "scanned": 0,
+   "scanned": 1,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19474
+   "ms": 35237
   },
   {
    "source": "Workday · Blackbaud",
@@ -348,8 +356,16 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 19292
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
+  },
+  {
+   "source": "Workday · Cadence",
+   "ok": false,
+   "scanned": 0,
+   "found": 0,
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
   },
   {
    "source": "Workday · Citi",
@@ -372,8 +388,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 422",
-   "ms": 190
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
   },
   {
    "source": "Workday · GlobalFoundries",
@@ -388,8 +404,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 19203
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
   },
   {
    "source": "Workday · Intel",
@@ -397,7 +413,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 18962
+   "ms": 19810
   },
   {
    "source": "Workday · Keysight",
@@ -437,10 +453,18 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 20343
+   "ms": 20044
   },
   {
    "source": "Workday · Microchip",
+   "ok": false,
+   "scanned": 0,
+   "found": 0,
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
+  },
+  {
+   "source": "Workday · Micron",
    "ok": false,
    "scanned": 0,
    "found": 0,
@@ -456,20 +480,12 @@
    "ms": 0
   },
   {
-   "source": "Workday · NVIDIA",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "HTTP 429",
-   "ms": 19199
-  },
-  {
    "source": "Workday · NXP",
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 20347
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
   },
   {
    "source": "Workday · onsemi",
@@ -500,16 +516,16 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 19553
+   "error": "skipped: Workday is rate-limiting this runner",
+   "ms": 0
   },
   {
    "source": "Workday · Qualcomm",
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 422",
-   "ms": 18918
+   "error": "HTTP 429",
+   "ms": 18496
   },
   {
    "source": "Workday · Red Hat",
@@ -525,7 +541,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 1
+   "ms": 0
   },
   {
    "source": "Workday · Siemens EDA",
@@ -589,7 +605,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 19175
+   "ms": 19999
   },
   {
    "source": "Workday · Zoom",
@@ -604,357 +620,350 @@
    "ok": true,
    "scanned": 46,
    "found": 10,
-   "ms": 73
+   "ms": 145
   },
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 906,
+   "scanned": 904,
    "found": 9,
-   "ms": 372
+   "ms": 278
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
    "scanned": 745,
    "found": 8,
-   "ms": 687
+   "ms": 525
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 7,
-   "ms": 877
+   "ms": 735
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
    "scanned": 317,
    "found": 6,
-   "ms": 91
+   "ms": 72
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
-   "scanned": 727,
+   "scanned": 725,
    "found": 6,
-   "ms": 933
+   "ms": 605
+  },
+  {
+   "source": "Workday · NVIDIA",
+   "ok": true,
+   "scanned": 60,
+   "found": 6,
+   "ms": 88767
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 288,
    "found": 5,
-   "ms": 3606
+   "ms": 3249
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
    "scanned": 168,
    "found": 5,
-   "ms": 154
+   "ms": 110
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
    "scanned": 331,
    "found": 5,
-   "ms": 431
+   "ms": 355
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 61,
    "found": 4,
-   "ms": 86
+   "ms": 50
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 459
+   "ms": 406
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 47,
    "found": 3,
-   "ms": 35
+   "ms": 57
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 315,
    "found": 3,
-   "ms": 674
+   "ms": 747
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
    "scanned": 392,
    "found": 2,
-   "ms": 327
+   "ms": 287
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 160,
    "found": 2,
-   "ms": 161
+   "ms": 119
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
    "scanned": 344,
    "found": 2,
-   "ms": 208
+   "ms": 196
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 32,
    "found": 2,
-   "ms": 661
+   "ms": 545
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
    "scanned": 79,
    "found": 2,
-   "ms": 748
-  },
-  {
-   "source": "Workday · Adobe",
-   "ok": true,
-   "scanned": 60,
-   "found": 2,
-   "ms": 21024
+   "ms": 577
   },
   {
    "source": "Workday · Salesforce",
    "ok": true,
    "scanned": 42,
    "found": 2,
-   "ms": 17372
+   "ms": 17367
   },
   {
    "source": "Ashby · cognition",
    "ok": true,
    "scanned": 181,
    "found": 1,
-   "ms": 67
+   "ms": 85
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
    "scanned": 135,
    "found": 1,
-   "ms": 60
+   "ms": 95
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
    "scanned": 87,
    "found": 1,
-   "ms": 46
+   "ms": 27
   },
   {
    "source": "Ashby · elevenlabs",
    "ok": true,
    "scanned": 87,
    "found": 1,
-   "ms": 111
+   "ms": 82
   },
   {
    "source": "Ashby · helsing",
    "ok": true,
    "scanned": 153,
    "found": 1,
-   "ms": 219
+   "ms": 226
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 70,
    "found": 1,
-   "ms": 43
+   "ms": 23
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 152,
    "found": 1,
-   "ms": 72
+   "ms": 46
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
    "scanned": 207,
    "found": 1,
-   "ms": 108
+   "ms": 86
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 189,
+   "scanned": 190,
    "found": 1,
-   "ms": 247
+   "ms": 205
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
    "scanned": 161,
    "found": 1,
-   "ms": 138
+   "ms": 115
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
-   "scanned": 320,
+   "scanned": 319,
    "found": 1,
-   "ms": 249
+   "ms": 193
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
    "scanned": 95,
    "found": 1,
-   "ms": 108
+   "ms": 58
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
    "scanned": 560,
    "found": 1,
-   "ms": 779
+   "ms": 632
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
    "scanned": 323,
    "found": 1,
-   "ms": 550
+   "ms": 469
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
    "scanned": 152,
    "found": 1,
-   "ms": 219
+   "ms": 182
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
    "scanned": 228,
    "found": 1,
-   "ms": 392
+   "ms": 311
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
    "scanned": 455,
    "found": 1,
-   "ms": 496
+   "ms": 441
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
    "scanned": 468,
    "found": 1,
-   "ms": 243
+   "ms": 194
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
    "scanned": 215,
    "found": 1,
-   "ms": 132
+   "ms": 96
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
    "scanned": 240,
    "found": 1,
-   "ms": 294
+   "ms": 197
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
    "scanned": 741,
    "found": 1,
-   "ms": 607
+   "ms": 412
   },
   {
    "source": "Greenhouse · toast",
    "ok": true,
    "scanned": 306,
    "found": 1,
-   "ms": 276
+   "ms": 185
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
    "scanned": 103,
    "found": 1,
-   "ms": 181
+   "ms": 130
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
-   "scanned": 84,
+   "scanned": 83,
    "found": 1,
-   "ms": 89
+   "ms": 73
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 39,
    "found": 1,
-   "ms": 566
+   "ms": 621
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 18,
    "found": 1,
-   "ms": 244
+   "ms": 371
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 154,
    "found": 1,
-   "ms": 5242
+   "ms": 5444
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 1,
-   "ms": 846
+   "ms": 828
   },
   {
    "source": "SmartRecruiters · Canva",
    "ok": true,
    "scanned": 24,
    "found": 1,
-   "ms": 805
-  },
-  {
-   "source": "Workday · Micron",
-   "ok": true,
-   "scanned": 40,
-   "found": 1,
-   "ms": 41203
+   "ms": 743
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 283,
+   "ms": 216,
    "samples": []
   },
   {
@@ -962,7 +971,7 @@
    "ok": true,
    "scanned": 16,
    "found": 0,
-   "ms": 292,
+   "ms": 304,
    "samples": []
   },
   {
@@ -970,7 +979,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 88,
+   "ms": 69,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -983,7 +992,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 42,
+   "ms": 15,
    "samples": []
   },
   {
@@ -991,7 +1000,7 @@
    "ok": true,
    "scanned": 6,
    "found": 0,
-   "ms": 22,
+   "ms": 18,
    "samples": [
     "Machine Learning Engineering Manager ",
     "Staff Platform Engineer",
@@ -1004,7 +1013,7 @@
    "ok": true,
    "scanned": 101,
    "found": 0,
-   "ms": 52,
+   "ms": 48,
    "samples": [
     "Web Lead",
     "Software Engineering Manager, Enterprise Readiness & Identity",
@@ -1017,7 +1026,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 56,
+   "ms": 18,
    "samples": []
   },
   {
@@ -1025,7 +1034,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 42,
+   "ms": 58,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1038,7 +1047,7 @@
    "ok": true,
    "scanned": 78,
    "found": 0,
-   "ms": 47,
+   "ms": 49,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "Sr Security Engineer | Remote | Europe",
@@ -1051,7 +1060,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 80,
+   "ms": 12,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1061,7 +1070,7 @@
    "ok": true,
    "scanned": 172,
    "found": 0,
-   "ms": 192,
+   "ms": 97,
    "samples": [
     "Head of Global Security Assurance",
     "Software Engineer, Developer Platform",
@@ -1074,7 +1083,7 @@
    "ok": true,
    "scanned": 31,
    "found": 0,
-   "ms": 68,
+   "ms": 48,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Senior IS&T Governance Partner",
@@ -1087,7 +1096,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 24,
+   "ms": 19,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1100,7 +1109,7 @@
    "ok": true,
    "scanned": 6,
    "found": 0,
-   "ms": 83,
+   "ms": 16,
    "samples": [
     "Talent Partner",
     "AI Research Engineer",
@@ -1113,7 +1122,7 @@
    "ok": true,
    "scanned": 183,
    "found": 0,
-   "ms": 152,
+   "ms": 102,
    "samples": [
     "Paid Growth Lead, International",
     "Organic Growth Lead, International",
@@ -1126,7 +1135,7 @@
    "ok": true,
    "scanned": 33,
    "found": 0,
-   "ms": 27,
+   "ms": 20,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Senior/Product Marketing Manager - Security",
@@ -1139,7 +1148,7 @@
    "ok": true,
    "scanned": 36,
    "found": 0,
-   "ms": 28,
+   "ms": 24,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1152,7 +1161,7 @@
    "ok": true,
    "scanned": 192,
    "found": 0,
-   "ms": 83,
+   "ms": 63,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1165,7 +1174,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 83,
+   "ms": 59,
    "samples": [
     "Senior AI Systems Engineer",
     "Senior Technical Success Manager",
@@ -1178,7 +1187,7 @@
    "ok": true,
    "scanned": 83,
    "found": 0,
-   "ms": 104,
+   "ms": 45,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1191,7 +1200,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 25,
+   "ms": 15,
    "samples": [
     "Senior Performance Copywriter, Web",
     "Staff SecOps Security Engineer ",
@@ -1204,7 +1213,7 @@
    "ok": true,
    "scanned": 103,
    "found": 0,
-   "ms": 131,
+   "ms": 90,
    "samples": [
     "Technical Executive Communications, Director",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1217,7 +1226,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 99,
+   "ms": 32,
    "samples": []
   },
   {
@@ -1225,7 +1234,7 @@
    "ok": true,
    "scanned": 5,
    "found": 0,
-   "ms": 64,
+   "ms": 44,
    "samples": [
     "Cloud Financial Analyst (FinOps)",
     "Global Account Manager",
@@ -1238,7 +1247,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 71,
+   "ms": 32,
    "samples": [
     "Account Executive, Corporate",
     "Account Executive, Strategic",
@@ -1251,7 +1260,7 @@
    "ok": true,
    "scanned": 24,
    "found": 0,
-   "ms": 78,
+   "ms": 33,
    "samples": [
     "Associate, Phone Support - DACH ",
     "Associate, Project Management",
@@ -1264,7 +1273,7 @@
    "ok": true,
    "scanned": 283,
    "found": 0,
-   "ms": 124,
+   "ms": 123,
    "samples": [
     "Account Executive, Mid Market",
     "Account Executive, Mid Market",
@@ -1277,7 +1286,7 @@
    "ok": true,
    "scanned": 251,
    "found": 0,
-   "ms": 162,
+   "ms": 158,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1290,7 +1299,7 @@
    "ok": true,
    "scanned": 221,
    "found": 0,
-   "ms": 237,
+   "ms": 191,
    "samples": [
     "Accounting Intern",
     "Analyst II, Treasury Operations",
@@ -1303,7 +1312,7 @@
    "ok": true,
    "scanned": 44,
    "found": 0,
-   "ms": 92,
+   "ms": 46,
    "samples": [
     "Customer Success Manager ",
     "Customer Success Manager ",
@@ -1316,7 +1325,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 56,
+   "ms": 58,
    "samples": []
   },
   {
@@ -1324,7 +1333,7 @@
    "ok": true,
    "scanned": 35,
    "found": 0,
-   "ms": 114,
+   "ms": 88,
    "samples": [
     "Analytics Engineer",
     "Associate GenAI Engineer",
@@ -1337,7 +1346,7 @@
    "ok": true,
    "scanned": 78,
    "found": 0,
-   "ms": 135,
+   "ms": 84,
    "samples": [
     "Account Executive, Growth",
     "APJ Communications Lead",
@@ -1350,7 +1359,7 @@
    "ok": true,
    "scanned": 18,
    "found": 0,
-   "ms": 56,
+   "ms": 32,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1363,7 +1372,7 @@
    "ok": true,
    "scanned": 104,
    "found": 0,
-   "ms": 161,
+   "ms": 81,
    "samples": [
     "AI Staff Application Security Engineer | Germany | Remote",
     "AI Staff Application Security Engineer | Ireland | Remote",
@@ -1376,7 +1385,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 107,
+   "ms": 68,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Benefits Account Executive I, Broker Sales",
@@ -1387,9 +1396,9 @@
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 341,
+   "scanned": 340,
    "found": 0,
-   "ms": 177,
+   "ms": 119,
    "samples": [
     " Accounts Payable Specialist",
     "Analytics and AI Automation Lead",
@@ -1402,7 +1411,7 @@
    "ok": true,
    "scanned": 83,
    "found": 0,
-   "ms": 100,
+   "ms": 68,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1415,7 +1424,7 @@
    "ok": true,
    "scanned": 17,
    "found": 0,
-   "ms": 72,
+   "ms": 39,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Director, Strategy",
@@ -1428,7 +1437,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 77,
+   "ms": 43,
    "samples": [
     "Business Development Associate",
     "Customer Engineer",
@@ -1441,7 +1450,7 @@
    "ok": true,
    "scanned": 58,
    "found": 0,
-   "ms": 93,
+   "ms": 68,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1454,7 +1463,7 @@
    "ok": true,
    "scanned": 22,
    "found": 0,
-   "ms": 74,
+   "ms": 68,
    "samples": [
     "AFC Analyst ",
     "AFC Operations Team Lead (Italian Speaker)",
@@ -1467,7 +1476,7 @@
    "ok": true,
    "scanned": 132,
    "found": 0,
-   "ms": 116,
+   "ms": 89,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1480,7 +1489,7 @@
    "ok": true,
    "scanned": 41,
    "found": 0,
-   "ms": 97,
+   "ms": 73,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
@@ -1493,7 +1502,7 @@
    "ok": true,
    "scanned": 43,
    "found": 0,
-   "ms": 128,
+   "ms": 115,
    "samples": [
     "Account Manager (US)",
     "AI/Data Product Manager ",
@@ -1506,7 +1515,7 @@
    "ok": true,
    "scanned": 312,
    "found": 0,
-   "ms": 324,
+   "ms": 149,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
@@ -1519,7 +1528,7 @@
    "ok": true,
    "scanned": 152,
    "found": 0,
-   "ms": 104,
+   "ms": 82,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1532,7 +1541,7 @@
    "ok": true,
    "scanned": 74,
    "found": 0,
-   "ms": 93,
+   "ms": 76,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1545,7 +1554,7 @@
    "ok": true,
    "scanned": 80,
    "found": 0,
-   "ms": 113,
+   "ms": 53,
    "samples": [
     "AI ML Ops- Senior Engineer I",
     "AI ML Ops Software Engineer (Bangalore Hybrid)",
@@ -1558,7 +1567,7 @@
    "ok": true,
    "scanned": 25,
    "found": 0,
-   "ms": 60,
+   "ms": 38,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1571,7 +1580,7 @@
    "ok": true,
    "scanned": 141,
    "found": 0,
-   "ms": 121,
+   "ms": 77,
    "samples": [
     "Accounting Lead - Cost ",
     "Accounting Manager ",
@@ -1584,7 +1593,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 105,
+   "ms": 41,
    "samples": [
     "Developer Community Manager",
     "Director, HR",
@@ -1597,7 +1606,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 115,
+   "ms": 148,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1610,7 +1619,7 @@
    "ok": true,
    "scanned": 14,
    "found": 0,
-   "ms": 322,
+   "ms": 426,
    "samples": [
     "area collections manager chennai- flows",
     "area collections manager hyderabad -flows",
@@ -1623,7 +1632,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 901,
+   "ms": 342,
    "samples": []
   },
   {
@@ -1631,7 +1640,7 @@
    "ok": true,
    "scanned": 64,
    "found": 0,
-   "ms": 352,
+   "ms": 527,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1644,7 +1653,7 @@
    "ok": true,
    "scanned": 188,
    "found": 0,
-   "ms": 506,
+   "ms": 747,
    "samples": [
     "Account Director - Agentic AI Enterprise Sales",
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
@@ -1657,7 +1666,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 235,
+   "ms": 329,
    "samples": []
   },
   {
@@ -1665,7 +1674,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 354,
+   "ms": 512,
    "samples": [
     "Analyst II - SIEM/SecOps",
     "Associate / Sr. Associate- People Experience",
@@ -1678,7 +1687,7 @@
    "ok": true,
    "scanned": 43,
    "found": 0,
-   "ms": 9837,
+   "ms": 1541,
    "samples": [
     "Software Engineer 2",
     "Senior Software Engineer",
@@ -1691,7 +1700,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 632,
+   "ms": 498,
    "samples": []
   },
   {
@@ -1699,7 +1708,7 @@
    "ok": true,
    "scanned": 78,
    "found": 0,
-   "ms": 894,
+   "ms": 900,
    "samples": [
     "Client Success Executive",
     "Data Modeler",
@@ -1712,7 +1721,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 616,
+   "ms": 486,
    "samples": []
   },
   {
@@ -1720,7 +1729,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 668,
+   "ms": 524,
    "samples": []
   },
   {
@@ -1728,7 +1737,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 497,
+   "ms": 461,
    "samples": []
   },
   {
@@ -1736,7 +1745,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 633,
+   "ms": 606,
    "samples": []
   },
   {
@@ -1744,7 +1753,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 571,
+   "ms": 523,
    "samples": []
   },
   {
@@ -1752,7 +1761,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 689,
+   "ms": 451,
    "samples": []
   },
   {
@@ -1760,7 +1769,7 @@
    "ok": true,
    "scanned": 134,
    "found": 0,
-   "ms": 638,
+   "ms": 658,
    "samples": [
     "Lead Audio Designer",
     "Concepteur·trice sonore en chef",
@@ -1773,7 +1782,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 667,
+   "ms": 588,
    "samples": []
   },
   {
@@ -1781,21 +1790,8 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 892,
+   "ms": 487,
    "samples": []
-  },
-  {
-   "source": "Workday · Cadence",
-   "ok": true,
-   "scanned": 60,
-   "found": 0,
-   "ms": 10838,
-   "samples": [
-    "Internship: Integration of License Management and Associated Metrics into Securyzr Server",
-    "Lead Design Engineer",
-    "Principal Design Engineer- Memory Controller Formal Verification Engineer",
-    "IT -Staff Systems Engineer - VM"
-   ]
   }
  ],
  "directSearch": [
@@ -1823,7 +1819,7 @@
   },
   {
    "name": "Adobe",
-   "blocked": false,
+   "blocked": true,
    "links": [
     {
      "label": "Docs & writing",
@@ -1845,7 +1841,7 @@
   },
   {
    "name": "NVIDIA",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -1977,7 +1973,7 @@
   },
   {
    "name": "Cadence",
-   "blocked": false,
+   "blocked": true,
    "links": [
     {
      "label": "Docs & writing",
@@ -2065,7 +2061,7 @@
   },
   {
    "name": "Micron",
-   "blocked": false,
+   "blocked": true,
    "links": [
     {
      "label": "Docs & writing",
@@ -2763,40 +2759,6 @@
    "description": "Operations Enablement and Excellence Training (OEXT) is a global organization supporting Operations teams in their training needs across Buyer Risk Prevention (BRP), Trust and Store Integrity (TSI), and Trustworthy Shopping Experience (TSE) - as well as partnering on mandatory training requirements managed by Risk and Compliance Solutions (RCS). We are looking for a strong manager to lead part of our team to develop global training content to drive investigator performance. The successful candidate will manage a team of learning experience designers. This includes regular meetings with direct reports, the global team, and business stakeholders. It also includes resource planning and allocation, delivering programmatic goals, and managing the team’s performance. The candidate will also be expected to drive content- related programs from conception to delivery, working in collaboration with global stakeholders. This role requires an individual with excellent instructional design, people management, and project management skills. The candidate must be a self-starter, with strong attention to detail, capable of diving deep, and able to work in a fast-paced and dynamic environment. Great interpersonal skills, strong verbal and written communication, time management, and the ability to deal with ambiguity are required. Demonstrated affinity for technology and a background in training, instructional design, technical writing, editing, and information design would be a plus. A passion for communicating effectively is essential to the role. Key job responsibilities - Direct and develop a cross-functional team, establishing performance standards, coaching for growth, and building organizational capability to deliver scalable learning solutions that meet evolving compliance requirements. - Use and promote tech advances including AI to drive efficiency and improve team deliverables - Lead strategic training teams ensuring regulatory compliance through comprehensive training programs that directly support business risk mitigation and operational excellence. - Define and execute multi-year training strategies and roadmaps aligned with Director and VP-level business objectives, translating regulatory requirements and business priorities into actionable learning initiatives that drive measurable improvements in investigator performance and compliance outcomes. - Balance competing priorities, make data-driven trade-offs between time, quality, and resources, and ensure training delivery meets service level agreements while maintaining the highest quality standards for regulatory training content. - Architect and oversee the development of specialized compliance training covering Anti-Money Laundering, Counter Financing of Terrorism, Safeguarding, Complaints, Risk Management, and Business Continuity Planning, ensuring content meets regulatory standards and supports business risk management objectives. - Drive organizational efficiency through automation and innovation, implementing automated QuickSight dashboards and AI-powered chatbots that enhance audit readiness, streamline talent management processes, and enable data-driven decision-making across the training organization. - Establish and scale performance evaluation frameworks and quality assurance processes. Lead capacity planning and resource allocation strategies. - Facilitate cross-organizational collaboration by connecting stakeholders across multiple business units, empowering teams to innovate learning solutions using instructional design standards and emerging AI technologies, and driving adoption of scalable, sustainable learning practices. - Support enterprise-level compliance initiatives by partnering with internal and external auditors, providing strategic insights on training effectiveness, and continuously enhance processes. - Contribute to OEXT's global community - Experience defining program requirements and using data and metrics to determine improvements - Experience working cross functionally with tech and non-tech teams - Experience delivering cross functional projects - 1+ years of experience managing or leading instructional designers - Knowledge of instructional design models and frameworks - Experience with Learning Management Systems - Experience implementing repeatable processes and driving automation or standardization - Knowledge of Microsoft Excel (macros, pivots, lookups) at an advanced level - Experience in creating process improvements with automation and analysis, or experience delivering results for large, cross-functional initiatives/projects - Bachelor's degree or equivalent, or experience in instructional design with a software technology company - Experience designing and developing training materials in all modalities including ILT, e-learning and video - UX design - Experience authoring proposals and reports Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
   },
   {
-   "id": "wd-adobe-R169730",
-   "title": "AI Studio - Content Operations Lead (GenStudio & Firefly)",
-   "company": "Adobe",
-   "location": "Bangalore; Noida",
-   "locationLabel": "Bengaluru",
-   "fit": "india",
-   "remote": false,
-   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/AI-Studio---Content-Operations-Lead--GenStudio---Firefly-_R169730-1",
-   "source": "Workday · Adobe",
-   "sourceType": "employer",
-   "postedAt": "2026-09-18T00:00:00.000Z",
-   "firstSeen": "2026-12-20T05:17:39.664Z",
-   "score": 99,
-   "tier": "excellent",
-   "reasons": [
-    "AI content/knowledge title"
-   ],
-   "skills": [
-    "GenAI / LLM",
-    "Content operations",
-    "People management",
-    "Governance / standards",
-    "Automation"
-   ],
-   "domains": [
-    "ai"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Content Operations Lead, AI Studio Job Description The Opportunity Adobe’s AI Studio is where the world’s leading brands bring their campaigns to life through generative AI; and behind every great campaign is an equally great production engine. As Content Operations Lead, you’ll be the operational backbone of that engine, working side by side with Creative Designers to keep projects on track, customers unblocked, and",
-   "description": "Content Operations Lead, AI Studio Job Description The Opportunity Adobe’s AI Studio is where the world’s leading brands bring their campaigns to life through generative AI; and behind every great campaign is an equally great production engine. As Content Operations Lead, you’ll be the operational backbone of that engine, working side by side with Creative Designers to keep projects on track, customers unblocked, and nothing falling through the cracks. This role is for someone who can walk into an unorganized customer situation, quickly make sense of what’s needed, and get the team delivering. You’re deeply comfortable with data (like wrangling CSVs, building Excel trackers, turning raw inputs into structured outputs), and you bring the kind of can-do energy that keeps teams moving even when timelines are tight. What You’ll Do Drive Programs and Unblock the Team Quickly assess what’s needed from a customer brief or request — even when information is incomplete or unorganized — and get the team moving. Organize complex inputs from customers into clear, structured briefs and action plans that creative partners can complete immediately. Proactively identify and remove blockers so Creative Designers can stay focused on the work, not the logistics. Coordinate handoffs between Creative Designers, copywriters, and engagement managers to keep production on schedule. Drive the team to on-time delivery, flagging risks early and pushing for resolution before they become problems. Own Data, Workflow, and Tooling Work extensively in Excel and with CSV data to manage asset tracking, reporting, and production operations at scale. Strong spreadsheet fluency is essential in this role. Build, refine, and document production workflows and processes that increase team efficiency and reduce manual effort. Additionally, you will make sure they’re clearly defined and repeatable. Leverage project management platforms and AI-assisted workflows to streamline operations and keep interested parties informed. Find opportunities to automate repetitive production tasks and contribute to a growing library of team guidelines. Support Creative Quality and Output Partner closely with Creative Designers to organize and prepare assets, manage file structures, and ensure outputs are formatted correctly for each channel and format. Bring a creative eye to production — catching inconsistencies, flagging quality issues, and helping maintain brand standards across deliverables. Manage variant tracking and asset organization at scale across formats, channels, and campaign phases. Be the Team’s Connective Tissue Serve as a reliable point of contact for internal coordination, keeping interested parties informed and aligned. Maintain a positive, resourceful presence that helps the team navigate competing priorities and shifting deadlines. Contribute to a collaborative team culture where people feel supported and set up to do their best work. What We’re Looking For 5+ years of experience in program management, marketing operations, creative production, or a related role. Agency, in-house, or studio environments all translate well. Demonstrated ability to quickly understand deliverables needed, organize ambiguous or incomplete information, and drive a team to execution. Strong data fluency: you’re deeply comfortable working in Excel and with CSV files, building and maintaining complex spreadsheets, and using data to drive clarity and decisions. Proven ability to define, document, and improve processes: you don’t just follow workflows, you build them. A track record of unblocking teams and ensuring timely delivery in fast paced, time-sensitive environments. Demonstrated ability to manage multiple projects simultaneously with strong attention to detail and follow-through. A creative eye and genuine appreciation for design quality, even if you’re not the one pushing pixels. Familiarity with generative AI tools and an openness to integrating them into daily work. Strong communication skills: you keep people informed without over-communicating, and you know when to flag something versus just handle it. A can-do attitude and the kind of steady, positive energy that makes teams want to work with you. Experience in digital marketing, advertising production, or campaign operations is a plus. Comfortable operating in a fast-moving environment where priorities can shift and timelines are rarely forgiving. About Adobe Adobe empowers everyone to create through innovative platforms and tools that unleash creativity, productivity and personalized customer experiences. Adobe’s industry-leading offerings including Adobe Acrobat Studio, Adobe Express, Adobe Firefly, Creative Cloud, Adobe Experience Platform, Adobe Experience Manager, and GenStudio enable people and businesses to turn ideas into impact, powered by AI and driven by human ingenuity. Our 30,000+ employees worldwide are creating the future and raising the bar as we drive the next decade of growth. We’re on a mission to hire the very best and believe in creating a company culture where all employees are empowered to make an impact. At Adobe, we believe that great ideas can come from anywhere in the organization. The next big idea could be yours. Let’s Adobe together At Adobe, we believe in creating a company culture where all employees are empowered to make an impact. Learn more about Adobe life, including our values and culture , focus on people, purpose and community , Adobe for All , comprehensive benefits programs , the stories we tell , the customers we serve, and how you can help us advance our mission of empowering everyone to create. Adobe is proud to be an Equal Employment Opportunity employer. We do not discriminate based on gender, race or color, ethnicity or national origin, age, disability, religion, sexual orientation, gender identity or expression, veteran status, or any other protected characteristic. Learn more. Adobe aims to make our Careers website and recruiting process a"
-  },
-  {
    "id": "gh-datacamp-8401855",
    "title": "Curriculum Manager - Cyber Security",
    "company": "DataCamp",
@@ -3391,42 +3353,6 @@
    "description": ""
   },
   {
-   "id": "wd-adobe-R169243",
-   "title": "Senior Solution Architect – Content Supply Chain & AI Transformation",
-   "company": "Adobe",
-   "location": "Remote France; Remote Paris; London; Paris",
-   "locationLabel": "Remote (France; Remote Paris; London; Paris)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-France/Senior-Solution-Architect---Content-Supply-Chain---AI-Transformation_R169243",
-   "source": "Workday · Adobe",
-   "sourceType": "employer",
-   "postedAt": "2026-11-19T00:00:00.000Z",
-   "firstSeen": "2026-12-20T05:17:39.664Z",
-   "score": 75,
-   "tier": "excellent",
-   "reasons": [
-    "AI content/knowledge title"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "RAG / knowledge for AI",
-    "Content operations",
-    "People management",
-    "Learning & training",
-    "Governance / standards",
-    "Change management"
-   ],
-   "domains": [
-    "ai"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "The opportunity: From the moment you wake up in the morning until you go to bed at night consider the media you consume, the adverts you see, the apps you use, the websites you browse and almost all of the shopping you do online throughout the day. Chances are that many of those interactions and experiences were touched by an Adobe product. We have an exciting opportunity for a Senior Solution Architect to join our P",
-   "description": "The opportunity: From the moment you wake up in the morning until you go to bed at night consider the media you consume, the adverts you see, the apps you use, the websites you browse and almost all of the shopping you do online throughout the day. Chances are that many of those interactions and experiences were touched by an Adobe product. We have an exciting opportunity for a Senior Solution Architect to join our Professional Services team in EMEA. This role can be based anywhere in Germany, Paris or London. This role is for a strategic, customer-facing architect who can help customers modernize content operations for the AI era. You will work with customers and prospects to understand their goals, capture requirements, shape scope, and translate complex needs into compelling solution direction that connects Adobe technology to clear business value. While a strong foundation in CMS platforms and Adobe Experience Manager is essential, this is not simply a product architecture role. We are looking for someone who can elevate customer conversations—helping organizations rethink how content is planned, created, governed, activated, and optimized through Content Supply Chain , AI-enabled workflows , and emerging agentic approaches. You will act as a trusted advisor to stakeholders ranging from business leaders to technical teams, using your CMS and digital experience background to bring credibility to strategic discussions. Working closely with Sales, Delivery, Product, and Partner teams , you will lead discovery, shape roadmaps, create compelling presentations and proposals, and help customers understand how Adobe can accelerate transformation across content operations, experience delivery, and long-term innovation. This is a highly collaborative, customer-facing role suited to someone who combines strategic thinking , technical credibility , and strong communication skills to help customers move from vision to action. The role requires travel across EMEA of up to 30%. What you’ll do: Lead business and technical discovery sessions to understand customer objectives, requirements, constraints, risks and success measures Capture and translate customer needs into clear solution strategies, recommendations, scoped proposals, and phased roadmaps Create compelling customer-ready presentations, proposals, estimates, and solution narratives that articulate the value of Adobe technology Help customers modernize content operations through Content Supply Chain strategies, AI-enabled workflows, and agentic approaches to experience delivery Connect business priorities to architecture direction and help customers understand how Adobe solutions support transformation outcomes Use your AEM and CMS background as a foundation for broader conversations around governance, reuse, metadata, operating models, and scalable content delivery Advise customers on architecture approaches, integration patterns, risks, and best practices across enterprise CMS and digital experience environments Partner closely with Sales, Delivery, Product, and Partner teams to shape opportunities and support successful customer outcomes Present confidently to executive and technical audiences, simplifying complex topics in business-friendly language and helping customers buy into the vision What you’ll need to succeed: Significant experience in consulting, professional services, pre-sales, delivery, or enterprise digital transformation Around 10+ years of relevant experience in customer-facing roles involving solutioning, scoping, advisory work, or strategic consulting Strong experience with enterprise CMS platforms, with Adobe Experience Manager preferred Experience capturing requirements, defining scope, supporting estimation, and developing proposals or customer-facing recommendations Ability to translate business requirements into solution direction and communicate value clearly to both executive and technical stakeholders Strong understanding of digital experience architecture, CMS integration patterns, and enterprise content management strategies Interest in helping customers apply Content Supply Chain, AI-enabled workflows, and emerging agentic capabilities to real business challenges Fluency in English is required . Any other european language (German, French,.. ) would be a plus. As our many awards will tell you, at Adobe you’ll be immersed in an exceptional work environment that is recognized around the world. You’ll be surrounded by colleagues who are committed to helping each other grow through our unique Check-In approach where ongoing feedback flows freely. If you’re looking to make an impact, Adobe's the place for you. Discover what our employees are saying about their career experiences on the Adobe Life blog, https:// blog.adobe.com/ en/ topics/ adobe- life and explore the fantastic benefits we offer at Rewards.adobe.com. Adobe is an equal opportunity employer. We hire talented individuals, regardless of gender, race or colour, ethnicity or national origin, age, disability, religion, sexual orientation, gender identity or expression, or veteran status. We know that when our employees feel appreciated and included, they can be more creative, innovative and successful. This is what it means to be Adobe For All. We’re on a mission to hire the very best and are committed to creating exceptional employee experiences where everyone is respected and has access to equal opportunity. We realize that new ideas can come from everywhere in the organization, and we know the next big idea could be yours. About Adobe Adobe empowers everyone to create through innovative platforms and tools that unleash creativity, productivity and personalized customer experiences. Adobe’s industry-leading offerings including Adobe Acrobat Studio, Adobe Express, Adobe Firefly, Creative Cloud, Adobe Experience Platform, Adobe Experience Manager, and GenStudio enable people and businesses to turn ideas into impact, powered by AI and driven by human ingen"
-  },
-  {
    "id": "sr-LinkedIn3-744000157732629",
    "title": "Manager, Knowledge Management",
    "company": "LinkedIn",
@@ -3867,6 +3793,42 @@
    "description": "🚀 About WRITER\n\nWRITER is the AI platform built for the world’s most ambitious marketing and revenue teams, bringing the frontier of AI to the people who drive enterprise growth. With WRITER, autonomous agents work across the buyer journey, continuously executing on market signals and enterprise intelligence to grow revenue faster. Every agent action and asset is grounded in trust, built on an Enterprise Brain that unites brand, product, and company knowledge with fiduciary-grade governance and compliance. \n\nFortune 500 companies are transforming how they go to market with WRITER, including 3 of the top 5 US banks, 2 of the 5 largest global CPG conglomerates, and 4 of the top 5 US healthcare insurers. Founded in 2020, WRITER is backed by investors including Insight Partners, ICONIQ, Radical Ventures, Premji Invest, Balderton, B Capital, Salesforce Ventures, Adobe Ventures, Accenture, Citi Ventures, IBM Ventures, WndrCo, and others. Learn more at WRITER.com http://WRITER.com.\n\n \n\n📐 About the role\n\nWRITER is looking for a customer success professional who will own deployment and activation success across a customer portfolio. You'll embed deeply into your customers' organizations, understand their business objectives, and build the programs, communities, and frameworks that turn AI investment into measurable outcomes. You'll partner closely with a Transformation lead to identify the right WRITER capabilities for each use case, then design and execute the strategies that drive meaningful adoption: building champion networks, running customized workshops, and advising customers on how to scale their AI programs over time. The ideal candidate brings a builder's mindset to customer success: you're not waiting for customers to engage, you're creating the conditions for it. This is a hybrid role based in our New York City hub.\n\n\n\n🦸🏻‍♀️ What you'll do\n\nOwn activation and platform success\n\n - Deeply understand each customer's specific use cases, business objectives, and success metrics\n\n - Build and co-develop custom AI solutions with customers, translating their specific use cases into workflows that drive measurable business impact\n\n - Design and execute activation strategies that drive measurable platform adoption and business outcomes\n\n - Implement champion programs, office hours, usage dashboards, customized trainings, and workshops\n\nBuild champion communities\n\n - Create advocate networks and champion communities within customer organizations\n\n - Establish power user communities that drive peer-to-peer learning\n\n - Train internal customer trainers to scale enablement\n\n - Design innovative customer experiences that deepen engagement\n\nLead educational workshops & live events\n\n - Facilitate dynamic live and virtual training sessions tailored to diverse audiences\n\n - Partner with curriculum team while owning customization and delivery for your customers\n\n - Create memorable learning experiences that inspire action and drive adoption\n\nContinuously improve & collaborate\n\n - Refine materials based on customer feedback and adoption data\n\n - Work cross-functionally to understand evolving customer needs\n\n - Identify gaps and champion new training opportunities\n\n - Build deep relationships with customer stakeholders and executive sponsors\n   \n   \n\n⭐️ What you need\n\nCustomer success & activation expertise\n\n - At least 9 years of proven track record owning activation success and driving measurable adoption outcomes\n\n - Deep experience understanding customer use cases: you discover, map, and leverage specific workflows and business objectives\n\n - Experience implementing activation strategies: champion programs, office hours, dashboards, and workshops\n\n - Success building advocate networks and power user communities\n\n - Ability to connect platform usage to business outcomes and articulate ROI\n\nAI & technical proficiency\n\n - Ability to scope, design, and deliver custom solutions and demos tailored to customer use cases, working hands-on alongside business stakeholders\n\n - Comfortable understanding technical concepts and communicating them effectively to varied audiences\n\n - Ability to demonstrate use cases and articulate business value\n\nFacilitation & education skills\n\n - Expertise delivering virtual and live instructor-led workshops\n\n - Skilled at tailoring content and delivery to diverse audiences based on their use cases\n\n - Ability to partner effectively with curriculum teams while owning customization and delivery\n\nCollaboration & growth\n\n - Excellence building relationships with stakeholders at all levels\n\n - Strong program management skills and natural advisor mindset\n\n - Thrive in fast-paced environments; comfortable with experimentation\n\n - Self-aware, feedback-driven, and committed to continuous growth\n   \n   \n\nNote\n\nTravel Requirements: 25% domestic and international travel may be required.\n\n\n🍩 Benefits & perks (US Full-time employees)\n\n - Generous PTO, plus company holidays\n\n - Medical, dental, and vision coverage for you and your family\n\n - Paid parental leave for all parents (16 weeks)\n\n - Fertility and family planning support\n\n - Early-detection cancer testing through Galleri https://www.galleri.com/partner/writer\n\n - Flexible spending account and dependent FSA options\n\n - Health savings account for eligible plans with company contribution\n\n - Annual work-life stipends for:\n   \n   - Wellness stipend for gym, massage/chiropractor, personal training, etc.\n   \n   - Learning and development stipend\n\n - Company-wide off-sites and team off-sites\n\n - Competitive compensation, company stock options and 401k\n\nWRITER is an equal-opportunity employer and is committed to diversity. We don't make hiring or employment decisions based on race, color, religion, creed, gender, national origin, age, disability, veteran status, marital status, pregnancy, sex, gender expression or identity, sexual orientation, citizenship, or any other basis protected by applicable local, state or federal law. Under the San "
   },
   {
+   "id": "wd-nvidia-JR2030219",
+   "title": "Senior Technical Trainer and Content Developer, AI Compute Systems",
+   "company": "NVIDIA",
+   "location": "Singapore, Remote",
+   "locationLabel": "Remote (Singapore)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Singapore-Remote/Senior-Technical-Trainer-and-Content-Developer--AI-Compute-Systems_JR2030219",
+   "source": "Workday · NVIDIA",
+   "sourceType": "employer",
+   "postedAt": "2026-11-24T00:00:00.000Z",
+   "firstSeen": "2026-12-20T12:33:26.475Z",
+   "score": 66,
+   "tier": "good",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "People management",
+    "Semiconductor / EDA",
+    "Learning & training",
+    "Automation"
+   ],
+   "domains": [
+    "ai",
+    "learning",
+    "semi"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’",
+   "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. Can you bring up a GPU cluster, build a lab around it, and teach it to a room of engineers? NVIDIA's Education Services is hiring a Senior Technical Trainer and Content Developer to build and teach our compute curriculum for AI factories. We train the partner and customer engineers who bring NVIDIA AI clusters up and keep them running. Our courses cover deploying, operating and troubleshooting AI factories: NVIDIA DGX and HGX systems, cluster bring-up and validation, cluster management and scheduling, and GPU health and performance. This is a builder's role as much as a teaching one: development carries real weight. We build with AI tools every day, and we want engineers who do the same! What you'll be doing: Design, build and maintain our own courses: slides, lab guides, demos and assessments. Our hands-on labs run on on-prem GPU clusters and in simulated and emulated environments. We keep them reliable for every class. Working with subject-matter experts, we turn new products and reference designs into training, often before formal documentation exists. AI coding assistants and agents help us prototype labs, automate environments and draft content, within NVIDIA's guidelines. We verify their output with an engineer's rigor. We also lead instructor-led training, in person and remotely, and enable partner instructors to deliver our courses. In class we teach, run live demos on real and simulated systems, and resolve lab issues as they come up. Expect up to 20% travel to customer sites and events such as NVIDIA GTC. You will own this work end to end, from first prototype to classroom. What we need to see: We are looking for an engineer with deep technical experience and strong self-learning skills, who teaches clearly in English and writes well. Prior training, enablement, documentation or mentoring work all count. We also expect the basics of AI: training and inference, neural networks, deep learning, and why GPUs matter. 7+ years of hands-on data center experience deploying or operating HPC clusters or bringing up AI clusters, including troubleshooting them. Hardware depth: installing, administering and diagnosing servers and GPUs, and carrying out maintenance work such as firmware upgrades. Advanced Linux administration, with practical experience in cluster storage and performance optimization. Basic TCP/IP networking, cloud and Kubernetes knowledge, and the IT fluency to debug a lab end to end. Bachelor's degree in computer science, engineering or a related field, or equivalent experience. Ways to stand out from the crowd: Intensive, demonstrable work with AI tools such as Claude, Codex, Cursor, Gemini and open models, including agent skills and workflows. Hands-on labs, simulated or emulated, built for technical audiences, with DevOps and platform skills for lab automation: Git, Docker and containers, Kubernetes (for example Amazon EKS), Argo CD, Terraform, PostgreSQL, Bash or Python. NVIDIA DGX or HGX deployments and AI factory build-outs, reference designs and product lines. NVIDIA Mission Control, Run:ai and Slurm, GPU monitoring tools (DCGM, NVSM, nvidia-smi), benchmarks such as HPL, and AI workloads at scale. NVIDIA professional-level certifications in AI infrastructure or operations, and NVIDIA AI Enterprise software. Are you ready to build the training behind AI factories? Come build it with us!"
+  },
+  {
    "id": "ab-writer-8d73c429-203a-4375-9aba-5e9576e5fd98",
    "title": "AI adoption lead (West)",
    "company": "Writer",
@@ -4166,6 +4128,41 @@
    "visaEvidence": "",
    "snippet": "Datadog is looking for a Curriculum Manager to build and manage the product curriculum that teaches our global Sales and CS teams to understand, position, and demo Datadog’s products, from core observability to new launches and emerging products. Reporting to the Senior Manager, Sales Enablement Curriculum, you’ll work across a cross-functional Enablement team and Product Marketing to build learning experiences that ",
    "description": "Datadog is looking for a Curriculum Manager to build and manage the product curriculum that teaches our global Sales and CS teams to understand, position, and demo Datadog’s products, from core observability to new launches and emerging products. Reporting to the Senior Manager, Sales Enablement Curriculum, you’ll work across a cross-functional Enablement team and Product Marketing to build learning experiences that hold up in front of customers: objectives, practice, assessment, and the content that carries them. You’ll start from what sellers need to do with a product, not what the product can do, and make sure every learning experience ties to a real moment in the sales motion. You’ll own the product learning that role-specific journeys draw on, working alongside the curriculum managers who own those journeys. This is a builder's role. You'll decide how the learning actually works, and you'll own the quality of what ships. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the creativity it brings to the table. We operate as a hybrid workplace to ensure our Datadogs can create a work-life harmony that best fits them. Who you are: An owner: You take pride in your outputs and their outcomes. You take ownership from design through launch and everything that comes after it. A fast learner of complex products: You get up to speed on technical products quickly and explain them clearly to non-technical audiences. An innovator: You challenge the status quo, bring new ideas, and look for ways to improve what already exists. An agile problem solver: You shift between detail and big picture and keep pace with a fast-moving product portfolio, bringing a solutions-oriented mindset. A trusted advisor: You ask sharp questions, build relationships with PMMs, SMEs, and field leaders, and turn ambiguous concepts into something sellers can use. A clear communicator: You bring structure, clarity and polish to your work - written, verbal and visual. What you’ll do: Build product curriculum. Develop high-quality enablement content (instructor-led materials, facilitator guides, eLearning, job aids, AI role plays, certifications, and assessments) for individual contributors and their frontline leaders, built to instructional design and adult learning principles. Get the field ready: Work with Product Marketing Managers to turn launches, roadmap updates, messaging and positioning into learning that prepares Sales and CS to sell and support new products on day one, and keep it current as products evolve. Turn business problems into learning design. Partner with Enablement Program Managers, who diagnose the business problem and set the behavior-change goal, and with Strategy & Operations to identify the key behaviors and knowledge a program needs to shift. Design the learning that gets there. Build within the learner journey. Build product content that fits into the role-specific journeys, coordinating with the role-specific curriculum and Technical Sales Enablement teams to avoid duplication and gaps. Define good and measure it. Translate performance expectations into observable behaviors and proficiency standards. Own the learning objectives for your programs and design assessments that measure against them. Build programs that drive durable behavior change. Design practice, reinforcement and refresher paths into programs. Make technical depth usable. Work with PMM, Sales and CS, and other SMEs, to turn technical depth into content a seller can use with a customer. Partner with Technical Sales Enablement so product content stays consistent across the technical depth each role needs. Manage your build schedule so programs meet quality standards and timelines. Roll out with the field. Partner with Field Enablement Managers, the Operations team and test audiences, including Sales & CS, to pilot and launch new and updated programs. Maintain and improve what you build. Keep content accurate, current and consistent after launch. Use learner data and field feedback to find gaps in product knowledge and confidence, and improve programs. Use AI well. Use AI for scripting, storyboards, assessment drafting and learner-feedback analysis, and coach peers on responsible AI-assisted content creation. Your experience: 3–5 years in Enablement, Learning & Development, Sales/CS, Revenue Operations, Instructional Design or similar (bonus points for a combination) Proven track record designing and building enablement content with measurable learner impact, ideally product or technical training. Experience learning and teaching technical products to non-technical audiences (familiarity with observability, DevOps, or cloud is a plus). Working knowledge of adult learning principles and a learning design methodology (e.g. ADDIE or equivalent) Ability to design clean, intuitive learning materials across modalities (instructor-led, eLearning, simulation, job aids) blending instructional and visual design Ability to manage multi-week content projects independently and deliver quality on short timeframes Experience partnering with subject matter experts and stakeholders in a go-to-market organization Comfort using learner data - completion, assessment and feedback - to find gaps and improve programs Understanding of how products are positioned and sold in a high-velocity environment Bonus Points: Experience in Sales, Sales Engineering, Sales Operations or a technical enablement role, including familiarity with a sales methodology (e.g. Command of the Message, MEDDICC, Challenger) Experience working with Product Marketing or in a product enablement or launch readiness role Familiarity with the observability, DevOps or cloud space Experience building content that other people facilitate, using an LMS and content authoring tools Experience at a high-growth B2B SaaS or technology company, or formal grounding in instructional design and adult learning (e.g. ATD CPTD, CPLP) Datadog values peopl"
+  },
+  {
+   "id": "wd-nvidia-JR2030345",
+   "title": "Senior Technical Trainer and Content Developer, AI Data Centers",
+   "company": "NVIDIA",
+   "location": "US, CA, Santa Clara; US, TX, Austin; US, NC, Remote; US, TX, Remote; US, NC, Durham; US, MD, Remote",
+   "locationLabel": "Remote (US  CA  Santa Clara; US  TX  Austin; US  NC  ; US  TX  Remote; US  NC  Durham; US  MD  Remote)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Technical-Trainer-and-Content-Developer--AI-Data-Centers_JR2030345",
+   "source": "Workday · NVIDIA",
+   "sourceType": "employer",
+   "postedAt": "2026-11-25T00:00:00.000Z",
+   "firstSeen": "2026-12-20T12:33:26.475Z",
+   "score": 62,
+   "tier": "good",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "People management",
+    "Learning & training",
+    "Automation"
+   ],
+   "domains": [
+    "ai",
+    "learning",
+    "semi"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Can you help build the physical infrastructure behind an AI data center and teach the engineers and partners who bring it to life? NVIDIA’s Education Services team is hiring a Senior Technical Trainer and Content Developer to build and teach our AI data center curriculum. We train the partner and customer teams who turn AI data center designs into deployed infrastructure. Our courses cover mechanical, electrical, and",
+   "description": "Can you help build the physical infrastructure behind an AI data center and teach the engineers and partners who bring it to life? NVIDIA’s Education Services team is hiring a Senior Technical Trainer and Content Developer to build and teach our AI data center curriculum. We train the partner and customer teams who turn AI data center designs into deployed infrastructure. Our courses cover mechanical, electrical, and plumbing (MEP) systems; power and cooling; fiber cabling; equipment installation; and the coordination required to bring these systems together. This is a builder’s role as much as a teaching one: field experience, practical judgment, and content development carry real weight. What You’ll Be Doing: We design, build, and maintain our own courses: slides, lab guides, demos, and assessments. You’ll turn physical deployment practices into hands-on learning, including equipment installation, rack deployment, cabling, infrastructure readiness checks, and troubleshooting. Working with subject-matter experts, you’ll translate new products, reference designs, and DSX concepts into practical training, often before formal documentation exists. Develop curriculum around AI data center power and cooling requirements, including calculations for electrical loads, rack power density, cooling capacity, and liquid-cooling flow requirements. You’ll help learners understand how these requirements influence facility readiness, equipment placement, installation sequencing, and deployment decisions. Bring experience leading deployment teams in the field and coordinating work across disciplines. You’ll work with our partner ecosystem—including power and cooling suppliers, construction firms, installation contractors, and energy providers—to reflect real deployment practices, dependencies, and lessons learned in our training. We also lead instructor-led training, in person and remotely, and enable partner instructors to deliver our courses. In class, you’ll teach, lead practical demonstrations, and resolve lab issues as they come up. We use AI coding assistants and agents to help develop content, prototype learning activities, and automate supporting workflows within NVIDIA’s guidelines. We validate their output for technical accuracy and practical use. Expect up to 20% travel to customer sites, partner facilities, and events such as NVIDIA GTC. You will own this work end to end, from first prototype to classroom. What We Need to See: We are looking for a technically strong builder with deep field experience and strong self-learning skills, who teaches clearly in English and writes well. Prior training, enablement, documentation, or mentoring work all count. 12+ years of hands-on experience building, installing, or commissioning physical data center infrastructure, including high-density environments. Practical knowledge of MEP systems and how electrical distribution, cooling, liquid-cooling plumbing, and facility infrastructure support AI data center deployments. Physical installation experience with racks, servers, power distribution equipment, cooling connections, and fiber cabling, including cable routing, labeling, testing, and installation quality checks. Familiarity with AI data center architectures and DSX concepts, with an understanding of how compute requirements translate into physical infrastructure needs. Bachelor’s degree in mechanical engineering, electrical engineering, construction management, or a related field, or equivalent experience. Ways to Stand Out from the Crowd: Direct experience delivering high-density AI data centers, liquid-cooled deployments, or NVIDIA AI factory buildouts. Experience applying NVIDIA DSX concepts and reference designs to deployment planning, infrastructure sizing, or technical training. Hands-on experience with liquid-cooling infrastructure, including coolant distribution units, manifolds, piping connections, and leak testing. Demonstrable work with AI tools such as Claude, Codex, Gemini, and open models to develop and validate technical content, including agent skills and workflows. Familiarity with NVIDIA DGX and HGX systems and their physical installation, power, cooling, and connectivity requirements. Are you ready to build the training behind AI data centers? Come build it with us! Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 210,000 USD – 403,000 USD. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until November 29, 2026. This posting is for an existing vacancy. NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
   },
   {
    "id": "ab-openai-4dc968e0-933f-4081-a84f-c7597e92ad48",
@@ -4867,6 +4864,41 @@
    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. What Is The Role Elastic's Curriculum Engineering Infrastructure team builds and operates the platform behind our training, hands-on workshops, and certification program. That includes the cloud infrastructure, CI/CD, lab environments, certification systems, and observability that content teams, instructors, and field teams depend on. As a Principal Infrastructure Architect, you set technical direction across that platform, define the standards other engineers follow, and drive the architectural decisions that shape how it evolves. You stay hands-on. You write code, prototype solutions, and lead the highest-complexity work, and you raise the output of the whole team through your designs, reviews, and guidance. What You Will Be Doing You will shape how the platform is designed, built, and run, and work closely with the engineers, content teams, and leaders who depend on it. Technical direction. You will define and maintain standards for infrastructure as code, CI/CD pipeline structure, image builds, observability, and security. You will guide architectural design for significant platform changes, from concept through implementation. You will also help shape decisions that span platform areas, such as secrets management, identity and access, and monitoring. Delivery. You will take responsibility for the most complex and highest-risk work, support other engineers on novel problems, and manage significant projects end to end, including workstreams, sequencing, dependencies, and capacity. You will coordinate with partner teams on agreed dates and deliverables. You will lead technical triage and planning for the team, and document decisions and follow-through so work continues between cycles. Quality and enablement. You will set engineering quality standards for code review, testing, documentation, and security controls, and build onboarding materials that help engineers ramp on complex systems without your direct involvement. You will also: Advise content and instructional design teams on platform capabilities and technical feasibility Advise senior stakeholders on platform capacity, build-versus-buy tradeoffs, and vendor evaluation Identify technical debt and platform risks early, and build a prioritized roadmap to address them Mentor Architects and Engineers, conduct technical interviews, and contribute to hiring decisions What You Bring 8+ years of engineering experience with increasing scope and ownership, including 2+ years in a technical lead or architecture role Deep expertise in cloud infrastructure (GCP or AWS) and Infrastructure as Code (Terraform) Solid CI/CD design experience, including architecting GitHub Actions workflows or equivalent systems at scale Experience with secrets management systems (Vault, cloud-native KMS, or similar) Proficiency in Python and/or Go for automation and platform tooling A track record of using AI tools to accelerate development and debugging while owning the final outcome A record of setting technical direction and guiding adoption across a team Clear communication with technical and non-technical audiences, and skill at negotiating technical requirements Bonus Points Experience with identity and access management (IAM, workload identity federation, OIDC) Operational experience with Elasticsearch (cluster management, ingest pipelines) Experience in education platform, SaaS platform, or developer tooling infrastructure Elastic is an equal opportunity employer. Elastic provides equal employment opportunities to all applicants and employees and provides a work environment that is free of discrimination and harassment. Compensation for this role is in the form of base salary. This role does not have a variable compensation component. At Elastic, our compensation philosophy aims to provide fair, competitive and transparent remuneration. Salary ranges are established based on a combination of external market benchmarks, internal pay equity considerations, and the responsibilities and complexity associated with each role. This approach helps ensure consistency across comparable roles while remaining competitive within the relevant labour markets. The final compensation offered within the applicable range will be determined based on several objective factors, including relevant professional experience, level of skills and expertise, alignment with the role requirements, and the overall scope and complexity of the position. The typical starting salary range for this role is: €78.100 &mdash; €123.500 EUR The typical starting salary range for this role in Paris, France: €93.700 &mdash; €148.200 EUR Compensation for this role is in the form of base salary. This role does not have a variable compensation component. At Elastic, our compensation philosophy aims to provide fair, competitive and transparent remuneration. Salary ranges are established based on a combination of external market benchmarks, internal pay equity considerations, and the responsibilities and complexity associated with each role. This approach helps ensure consistency across comparable roles while remaining competitive within the relevant labour markets. The final compensation offered within the applicable range will be determined based on several objective factors, including relevant professional experience, level of skills and expertise, alignment with the role requireme"
   },
   {
+   "id": "wd-nvidia-JR2030101",
+   "title": "Senior Technical Trainer and Content Developer, AI Compute Systems",
+   "company": "NVIDIA",
+   "location": "Israel, Tel Aviv; Israel, Raanana; Israel, Yokneam",
+   "locationLabel": "Israel, Tel Aviv; Israel, Raanana; Israel, Yokneam",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Technical-Trainer-and-Content-Developer--AI-Compute-Systems_JR2030101",
+   "source": "Workday · NVIDIA",
+   "sourceType": "employer",
+   "postedAt": "2026-11-21T00:00:00.000Z",
+   "firstSeen": "2026-12-20T12:33:26.475Z",
+   "score": 49,
+   "tier": "fair",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "People management",
+    "Semiconductor / EDA",
+    "Learning & training",
+    "Automation"
+   ],
+   "domains": [
+    "ai",
+    "learning",
+    "semi"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’",
+   "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. Can you bring up a GPU cluster, build a lab around it, and teach it to a room of engineers? NVIDIA's Education Services is hiring a Senior Technical Trainer and Content Developer to build and teach our compute curriculum for AI factories. We train the partner and customer engineers who bring NVIDIA AI clusters up and keep them running. Our courses cover deploying, operating and troubleshooting AI factories: NVIDIA DGX and HGX systems, cluster bring-up and validation, cluster management and scheduling, and GPU health and performance. This is a builder's role as much as a teaching one: development carries real weight. We build with AI tools every day, and we want engineers who do the same! What you'll be doing: We design, build and maintain our own courses: slides, lab guides, demos and assessments. Our hands-on labs run on on-prem GPU clusters and in simulated and emulated environments. We keep them reliable for every class. Working with subject-matter experts, we turn new products and reference designs into training, often before formal documentation exists. AI coding assistants and agents help us prototype labs, automate environments and draft content, within NVIDIA's guidelines. We verify their output with an engineer's rigor. We also lead instructor-led training, in person and remotely, and enable partner instructors to deliver our courses. In class we teach, run live demos on real and simulated systems, and resolve lab issues as they come up. Expect up to 20% travel to customer sites and events such as NVIDIA GTC. You will own this work end to end, from first prototype to classroom. What we need to see: We are looking for an engineer with deep technical experience and strong self-learning skills, who teaches clearly in English and writes well. Prior training, enablement, documentation or mentoring work all count. We also expect the basics of AI: training and inference, neural networks, deep learning, and why GPUs matter. 8+ years of hands-on data center experience deploying or operating HPC clusters or bringing up AI clusters, including troubleshooting them. Hardware depth: installing, administering and diagnosing servers and GPUs, and carrying out maintenance work such as firmware upgrades. Advanced Linux administration, with practical experience in cluster storage and performance optimization. Basic TCP/IP networking, cloud and Kubernetes knowledge, and the IT fluency to debug a lab end to end. Bachelor's degree in computer science, engineering or a related field, or equivalent experience. Ways to stand out from the crowd: NVIDIA DGX or HGX deployments and AI factory build-outs, reference designs and product lines. NVIDIA Mission Control, Run:ai and Slurm. GPU monitoring tools (DCGM, NVSM, nvidia-smi), benchmarks such as HPL, and AI workloads at scale. NVIDIA professional-level certifications in AI infrastructure or operations, and NVIDIA AI Enterprise software. Hands-on labs, simulated or emulated, and training built for technical audiences. Are you ready to build the training behind AI factories? Come build it with us! Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/"
+  },
+  {
    "id": "gh-databricks-8824179002",
    "title": "GTM Product Enablement Lead",
    "company": "Databricks",
@@ -4899,6 +4931,37 @@
    "visaEvidence": "",
    "snippet": "FEQ427R548 The Impact You Will Have The pace of Data and AI is outrunning how most teams enable their field. Databricks ships at the edge of innovation, new products, frontier AI, deeper alliances, faster than any seller can absorb. The problem? Innovation the field can't explain simply doesn't drive adoption. In this role, you'll build the strategy, plan, process, and engine that turn our fast-moving products and GT",
    "description": "FEQ427R548 The Impact You Will Have The pace of Data and AI is outrunning how most teams enable their field. Databricks ships at the edge of innovation, new products, frontier AI, deeper alliances, faster than any seller can absorb. The problem? Innovation the field can't explain simply doesn't drive adoption. In this role, you'll build the strategy, plan, process, and engine that turn our fast-moving products and GTM alliances into enablement that drives revenue, making the complex simple. At Databricks, we're all builders. On the Global Sales Enablement team, partnering across Product, Marketing, GTM, Alliances, and the field, you'll put our newest products and partnerships into sellers' hands while they're still an edge over the competition. This is an individual-contributor role, you lead through cross-functional influence and what you build. What You'll Do Own the strategy, plan, process, and enablement engine, from onboarding through competitive readiness, over a 6 to 12 month horizon. Design the programs and sales plays that drive revenue, not just readiness: tie every motion to pipeline, consumption, and win rate, and choose the right motion for each goal. Turn our product priorities into field-ready enablement fast: positioning, demos, competitive readiness, and deal support, live within days of a launch. Enable the field to sell with and through our go-to-market partnerships and strategic alliances: co-sell plays, joint value props, and the partnership context that shapes a deal. Build and deliver at scale: AI pipelines, vibe coding, and automation for first drafts you curate for impact, plus the LMS and sales tooling to distribute, lift productivity, and track performance. Set the operating rhythm, cadence, metrics, and reviews, that others adopt, and keep a tight loop with the field and SMEs so friction and lost-deal patterns feed straight back into what you build. What Success Looks Like Within 6 to 12 months, the field is ready before every major launch or motion goes live, not a quarter after, measured by launch readiness and certification attainment across your target sales population. Your enablement moves the numbers that matter: more qualified use cases created, higher consumption, and measurable influence on deal velocity and win rate in competitive situations. Sellers actually use what you build. Adoption of your assets is high and rising, and reps reach for them in live customer conversations. Sales leaders treat you as their go-to enablement partner, and the operating rigor you instill becomes the standard beyond your own programs. Enablement stops being overhead and becomes a revenue lever the field can't sell without. What We Look For 7+ years in sales enablement, product marketing, or a GTM or alliances role for a technical data, AI, or cloud platform, with sharp instincts for what high-quality, revenue-driving enablement looks like. Deep fluency across data, AI, and the frontier-model landscape, with a gift for making complex technical concepts land for sellers. A fully hands-on, AI-native builder who personally builds and ships content, skills, apps, and processes with AI, and leads high-impact programs across motions and seller roles at scale without losing depth. Demonstrated expertise across multiple sales methodologies and the credibility to advise sales leaders on applying them. Exceptional cross-functional stakeholder management, with the EQ and exec presence to influence Directors and Senior Directors as a trusted advisor. A bias for action: you pilot fast, read the results, and iterate. Sound judgment in ambiguous, multi-priority situations, and you elevate the Culture Principles beyond your own work, helping others apply them at scale and through trade-offs. Nice to Have Value-selling methodology certification (Force Management / Command of the Message). Direct experience enabling a strategic alliance or cloud co-sell motion, and knowledge of how co-sell shapes enterprise deals. Experience at a high-growth data or AI infrastructure company during a major product launch. Experience building enablement or internal tools with AI (content pipelines, agents, AI role-plays). Pay Range Transparency Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected base salary range for non-commissionable roles or on-target earnings for commissionable roles. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipated utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . Zone 1 Pay Range $171,400 &mdash; $235,750 USD Zone 2 Pay Range $154,300 &mdash; $212,200 USD Zone 3 Pay Range $145,800 &mdash; $200,400 USD Zone 4 Pay Range $137,100 &mdash; $188,550 USD About Databricks Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . Our Commitment to Diversity and Inclusion At Databricks, "
+  },
+  {
+   "id": "wd-nvidia-JR2030532",
+   "title": "Senior Content Engineer, AI and Automation",
+   "company": "NVIDIA",
+   "location": "US, CA, Remote",
+   "locationLabel": "Remote (US  CA)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Content-Engineer--AI-and-Automation_JR2030532",
+   "source": "Workday · NVIDIA",
+   "sourceType": "employer",
+   "postedAt": "2026-12-02T12:31:05.851Z",
+   "firstSeen": "2026-12-20T12:33:26.475Z",
+   "score": 47,
+   "tier": "fair",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "Automation"
+   ],
+   "domains": [
+    "ai",
+    "semi"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "",
+   "description": ""
   },
   {
    "id": "apple-200684864",
