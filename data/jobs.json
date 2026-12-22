@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T15:39:57.624Z",
- "durationMs": 104907,
+ "generatedAt": "2026-12-22T00:44:42.255Z",
+ "durationMs": 56537,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -21,13 +21,13 @@
  "stats": {
   "sourcesTried": 193,
   "sourcesOk": 118,
-  "rawMatches": 161,
+  "rawMatches": 158,
   "alertJobs": 47,
-  "kept": 86,
+  "kept": 83,
   "dropped": {
    "score": 52,
-   "age": 10,
-   "dup": 13
+   "age": 9,
+   "dup": 14
   }
  },
  "sources": [
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 87
+   "ms": 13
   },
   {
    "source": "Ashby · jasper",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 94
+   "ms": 38
   },
   {
    "source": "Ashby · pitch",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 115
+   "ms": 29
   },
   {
    "source": "Ashby · speechify",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 101
+   "ms": 39
   },
   {
    "source": "Ashby · synthflow",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 94
+   "ms": 14
   },
   {
    "source": "Ashby · together-ai",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 39
+   "ms": 26
   },
   {
    "source": "Ashby · typeface",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 98
+   "ms": 13
   },
   {
    "source": "Greenhouse · ampere",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 45
+   "ms": 23
   },
   {
    "source": "Greenhouse · atlassian",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 48
+   "ms": 28
   },
   {
    "source": "Greenhouse · booking",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 42
+   "ms": 25
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 24
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 26
   },
   {
    "source": "Greenhouse · deepmind",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 40
+   "ms": 25
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 44
+   "ms": 26
   },
   {
    "source": "Greenhouse · grammarly",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 41
+   "ms": 24
   },
   {
    "source": "Greenhouse · groq",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 47
+   "ms": 21
   },
   {
    "source": "Greenhouse · huggingface",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 41
+   "ms": 26
   },
   {
    "source": "Greenhouse · miro",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 38
+   "ms": 33
   },
   {
    "source": "Greenhouse · mollie",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 45
+   "ms": 34
   },
   {
    "source": "Greenhouse · personio",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 37
+   "ms": 32
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 42
+   "ms": 26
   },
   {
    "source": "Greenhouse · sambanova",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 42
+   "ms": 28
   },
   {
    "source": "Greenhouse · shopify",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 36
+   "ms": 30
   },
   {
    "source": "Greenhouse · sifive",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 42
+   "ms": 31
   },
   {
    "source": "Greenhouse · spotify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 64
+   "ms": 37
   },
   {
    "source": "Greenhouse · transferwise",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 58
+   "ms": 37
   },
   {
    "source": "Greenhouse · udemy",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 76
+   "ms": 35
   },
   {
    "source": "Lever · kraken",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 19
+   "ms": 83
   },
   {
    "source": "Lever · mistral",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 47
+   "ms": 351
   },
   {
    "source": "Lever · scaler",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 19
+   "ms": 83
   },
   {
    "source": "Lever · simplilearn",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 18
+   "ms": 95
   },
   {
    "source": "Lever · unacademy",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 87
+   "ms": 163
   },
   {
    "source": "Lever · upgrad",
@@ -293,7 +293,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 9286
+   "ms": 87
   },
   {
    "source": "Workday · Adobe",
@@ -301,7 +301,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 18679
+   "ms": 19047
   },
   {
    "source": "Workday · AMD",
@@ -341,7 +341,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 20292
+   "ms": 19000
   },
   {
    "source": "Workday · Blackbaud",
@@ -389,7 +389,7 @@
    "scanned": 0,
    "found": 0,
    "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "ms": 1
   },
   {
    "source": "Workday · GlobalFoundries",
@@ -482,10 +482,10 @@
   {
    "source": "Workday · NVIDIA",
    "ok": false,
-   "scanned": 40,
+   "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 65614
+   "ms": 18371
   },
   {
    "source": "Workday · NXP",
@@ -636,336 +636,329 @@
    "ok": true,
    "scanned": 46,
    "found": 10,
-   "ms": 55
+   "ms": 51
   },
   {
    "source": "Ashby · openai",
    "ok": true,
-   "scanned": 902,
-   "found": 9,
-   "ms": 266
-  },
-  {
-   "source": "Greenhouse · databricks",
-   "ok": true,
-   "scanned": 741,
+   "scanned": 895,
    "found": 8,
-   "ms": 585
+   "ms": 332
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 7,
-   "ms": 769
+   "ms": 799
+  },
+  {
+   "source": "Greenhouse · databricks",
+   "ok": true,
+   "scanned": 730,
+   "found": 7,
+   "ms": 817
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
    "scanned": 318,
    "found": 6,
-   "ms": 76
+   "ms": 111
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
-   "scanned": 722,
+   "scanned": 729,
    "found": 6,
-   "ms": 959
+   "ms": 1082
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 290,
    "found": 5,
-   "ms": 3891
+   "ms": 4037
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
-   "scanned": 164,
+   "scanned": 168,
    "found": 5,
-   "ms": 161
+   "ms": 220
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 335,
+   "scanned": 338,
    "found": 5,
-   "ms": 424
+   "ms": 578
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 61,
    "found": 4,
-   "ms": 71
+   "ms": 83
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 333
+   "ms": 334
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 47,
    "found": 3,
-   "ms": 28
+   "ms": 78
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 315,
    "found": 3,
-   "ms": 283
+   "ms": 968
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
-   "scanned": 205,
+   "scanned": 201,
    "found": 2,
-   "ms": 118
+   "ms": 96
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
-   "scanned": 395,
+   "scanned": 394,
    "found": 2,
-   "ms": 1754
+   "ms": 431
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 158,
    "found": 2,
-   "ms": 122
+   "ms": 170
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
-   "scanned": 334,
+   "scanned": 338,
    "found": 2,
-   "ms": 180
+   "ms": 314
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 32,
    "found": 2,
-   "ms": 726
+   "ms": 684
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
-   "scanned": 75,
+   "scanned": 68,
    "found": 2,
-   "ms": 1225
+   "ms": 551
   },
   {
    "source": "Ashby · cognition",
    "ok": true,
-   "scanned": 181,
+   "scanned": 180,
    "found": 1,
-   "ms": 54
+   "ms": 113
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
-   "scanned": 138,
+   "scanned": 139,
    "found": 1,
-   "ms": 238
+   "ms": 253
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
    "scanned": 86,
    "found": 1,
-   "ms": 41
+   "ms": 66
   },
   {
    "source": "Ashby · elevenlabs",
    "ok": true,
-   "scanned": 81,
+   "scanned": 79,
    "found": 1,
-   "ms": 33
+   "ms": 34
   },
   {
    "source": "Ashby · helsing",
    "ok": true,
    "scanned": 152,
    "found": 1,
-   "ms": 130
+   "ms": 120
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 70,
    "found": 1,
-   "ms": 27
+   "ms": 103
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 151,
    "found": 1,
-   "ms": 49
+   "ms": 151
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
-   "scanned": 187,
+   "scanned": 196,
    "found": 1,
-   "ms": 176
+   "ms": 250
   },
   {
    "source": "Greenhouse · appian",
    "ok": true,
-   "scanned": 161,
+   "scanned": 160,
    "found": 1,
-   "ms": 123
+   "ms": 212
   },
   {
    "source": "Greenhouse · canonical",
    "ok": true,
    "scanned": 319,
    "found": 1,
-   "ms": 197
+   "ms": 285
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
    "scanned": 94,
    "found": 1,
-   "ms": 92
+   "ms": 84
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 557,
+   "scanned": 558,
    "found": 1,
-   "ms": 631
+   "ms": 1124
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
-   "scanned": 322,
+   "scanned": 329,
    "found": 1,
-   "ms": 407
+   "ms": 757
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
    "scanned": 152,
    "found": 1,
-   "ms": 155
+   "ms": 248
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
-   "scanned": 231,
+   "scanned": 230,
    "found": 1,
-   "ms": 370
+   "ms": 508
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
-   "scanned": 452,
+   "scanned": 449,
    "found": 1,
-   "ms": 475
+   "ms": 657
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
-   "scanned": 469,
+   "scanned": 467,
    "found": 1,
-   "ms": 302
+   "ms": 374
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
-   "scanned": 214,
+   "scanned": 216,
    "found": 1,
-   "ms": 184
+   "ms": 180
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
-   "scanned": 238,
+   "scanned": 239,
    "found": 1,
-   "ms": 286
+   "ms": 347
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 736,
+   "scanned": 732,
    "found": 1,
-   "ms": 506
-  },
-  {
-   "source": "Greenhouse · toast",
-   "ok": true,
-   "scanned": 313,
-   "found": 1,
-   "ms": 188
+   "ms": 715
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
-   "scanned": 102,
+   "scanned": 108,
    "found": 1,
-   "ms": 123
+   "ms": 254
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
    "scanned": 83,
    "found": 1,
-   "ms": 95
+   "ms": 108
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 39,
    "found": 1,
-   "ms": 305
+   "ms": 678
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 18,
    "found": 1,
-   "ms": 44
+   "ms": 415
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 154,
    "found": 1,
-   "ms": 7204
+   "ms": 5565
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 1,
-   "ms": 810
+   "ms": 763
   },
   {
    "source": "SmartRecruiters · Canva",
    "ok": true,
    "scanned": 24,
    "found": 1,
-   "ms": 900
+   "ms": 746
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 224,
+   "ms": 362,
    "samples": []
   },
   {
@@ -973,7 +966,7 @@
    "ok": true,
    "scanned": 16,
    "found": 0,
-   "ms": 276,
+   "ms": 253,
    "samples": []
   },
   {
@@ -981,7 +974,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 20,
+   "ms": 42,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -994,7 +987,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 15,
+   "ms": 13,
    "samples": []
   },
   {
@@ -1002,7 +995,7 @@
    "ok": true,
    "scanned": 7,
    "found": 0,
-   "ms": 107,
+   "ms": 16,
    "samples": [
     "Site Reliability Engineer",
     "Machine Learning Engineering Manager ",
@@ -1013,14 +1006,14 @@
   {
    "source": "Ashby · langchain",
    "ok": true,
-   "scanned": 101,
+   "scanned": 100,
    "found": 0,
-   "ms": 34,
+   "ms": 149,
    "samples": [
     "Web Lead",
     "Software Engineering Manager, Enterprise Readiness & Identity",
     "Enterprise Account Executive (San Francisco Bay Area)",
-    "JavaScript Engineer (Open Source Team) "
+    "Senior Fullstack Engineer,  AI Observability & Evals Platform"
    ]
   },
   {
@@ -1028,15 +1021,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 129,
+   "ms": 24,
    "samples": []
   },
   {
    "source": "Ashby · linear",
    "ok": true,
-   "scanned": 32,
+   "scanned": 33,
    "found": 0,
-   "ms": 20,
+   "ms": 48,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1049,7 +1042,7 @@
    "ok": true,
    "scanned": 76,
    "found": 0,
-   "ms": 39,
+   "ms": 53,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "GTM (German-speaking) Talent Pool",
@@ -1062,7 +1055,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 18,
+   "ms": 14,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1070,22 +1063,22 @@
   {
    "source": "Ashby · notion",
    "ok": true,
-   "scanned": 172,
+   "scanned": 175,
    "found": 0,
-   "ms": 128,
+   "ms": 96,
    "samples": [
     "Head of Global Security Assurance",
     "Software Engineer, Developer Platform",
-    "Business Development Representative, New York",
-    "Business Development Representative, San Francisco"
+    "Enterprise Business Development Representative",
+    "Business Development Representative, New York"
    ]
   },
   {
    "source": "Ashby · parloa",
    "ok": true,
-   "scanned": 30,
+   "scanned": 28,
    "found": 0,
-   "ms": 21,
+   "ms": 43,
    "samples": [
     "Enterprise Account Executive - Turkey",
     "Senior IS&T Governance Partner",
@@ -1098,7 +1091,7 @@
    "ok": true,
    "scanned": 9,
    "found": 0,
-   "ms": 20,
+   "ms": 15,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1109,9 +1102,9 @@
   {
    "source": "Ashby · posthog",
    "ok": true,
-   "scanned": 5,
+   "scanned": 6,
    "found": 0,
-   "ms": 44,
+   "ms": 27,
    "samples": [
     "Talent Partner",
     "AI Research Engineer",
@@ -1122,9 +1115,9 @@
   {
    "source": "Ashby · ramp",
    "ok": true,
-   "scanned": 183,
+   "scanned": 181,
    "found": 0,
-   "ms": 264,
+   "ms": 114,
    "samples": [
     "Paid Growth Lead, International",
     "Organic Growth Lead, International",
@@ -1137,7 +1130,7 @@
    "ok": true,
    "scanned": 33,
    "found": 0,
-   "ms": 26,
+   "ms": 31,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Senior/Product Marketing Manager - Security",
@@ -1150,7 +1143,7 @@
    "ok": true,
    "scanned": 36,
    "found": 0,
-   "ms": 31,
+   "ms": 26,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1161,9 +1154,9 @@
   {
    "source": "Ashby · sierra",
    "ok": true,
-   "scanned": 192,
+   "scanned": 191,
    "found": 0,
-   "ms": 47,
+   "ms": 113,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1176,7 +1169,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 23,
+   "ms": 28,
    "samples": [
     "Senior AI Systems Engineer",
     "Senior Technical Success Manager",
@@ -1187,9 +1180,9 @@
   {
    "source": "Ashby · supabase",
    "ok": true,
-   "scanned": 83,
+   "scanned": 84,
    "found": 0,
-   "ms": 62,
+   "ms": 55,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1200,22 +1193,22 @@
   {
    "source": "Ashby · synthesia",
    "ok": true,
-   "scanned": 13,
+   "scanned": 14,
    "found": 0,
-   "ms": 18,
+   "ms": 15,
    "samples": [
     "Senior Performance Copywriter, Web",
+    "Engineering Director",
     "Senior Product Marketing Manager, Sessions",
-    "Senior Product Marketing Manager, API",
-    "Staff SecOps Security Engineer "
+    "Senior Product Marketing Manager, API"
    ]
   },
   {
    "source": "Ashby · temporal",
    "ok": true,
-   "scanned": 103,
+   "scanned": 98,
    "found": 0,
-   "ms": 37,
+   "ms": 59,
    "samples": [
     "Technical Executive Communications, Director",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1228,15 +1221,15 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 16,
+   "ms": 24,
    "samples": []
   },
   {
    "source": "Greenhouse · acquia",
    "ok": true,
-   "scanned": 5,
+   "scanned": 4,
    "found": 0,
-   "ms": 53,
+   "ms": 50,
    "samples": [
     "Cloud Financial Analyst (FinOps)",
     "Global Account Manager",
@@ -1249,7 +1242,7 @@
    "ok": true,
    "scanned": 11,
    "found": 0,
-   "ms": 44,
+   "ms": 95,
    "samples": [
     "Account Executive, Corporate",
     "Account Executive, Strategic",
@@ -1262,7 +1255,7 @@
    "ok": true,
    "scanned": 20,
    "found": 0,
-   "ms": 50,
+   "ms": 35,
    "samples": [
     "Associate, Phone Support - DACH ",
     "CRM Campaign Manager",
@@ -1273,9 +1266,9 @@
   {
    "source": "Greenhouse · brex",
    "ok": true,
-   "scanned": 278,
+   "scanned": 283,
    "found": 0,
-   "ms": 128,
+   "ms": 140,
    "samples": [
     "Account Executive, Mid Market",
     "Account Executive, Mid Market",
@@ -1286,9 +1279,9 @@
   {
    "source": "Greenhouse · celonis",
    "ok": true,
-   "scanned": 246,
+   "scanned": 252,
    "found": 0,
-   "ms": 151,
+   "ms": 204,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1299,14 +1292,14 @@
   {
    "source": "Greenhouse · coinbase",
    "ok": true,
-   "scanned": 222,
+   "scanned": 219,
    "found": 0,
-   "ms": 170,
+   "ms": 152,
    "samples": [
     "Accounting Intern",
     "Analyst II, Treasury Operations",
     "Analyst, Privacy (Privacy Assessments)",
-    "Analytics Engineer Intern"
+    "Associate Manager, SOX and Internal Controls"
    ]
   },
   {
@@ -1314,7 +1307,7 @@
    "ok": true,
    "scanned": 16,
    "found": 0,
-   "ms": 54,
+   "ms": 70,
    "samples": [
     "DACH Senior Solution Engineer (f/m/d)",
     "DACH Senior Solution Engineer (f/m/d)",
@@ -1327,7 +1320,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 40,
+   "ms": 28,
    "samples": []
   },
   {
@@ -1335,7 +1328,7 @@
    "ok": true,
    "scanned": 34,
    "found": 0,
-   "ms": 56,
+   "ms": 53,
    "samples": [
     "Analytics Engineer",
     "Associate GenAI Engineer",
@@ -1346,9 +1339,9 @@
   {
    "source": "Greenhouse · dropbox",
    "ok": true,
-   "scanned": 78,
+   "scanned": 80,
    "found": 0,
-   "ms": 100,
+   "ms": 200,
    "samples": [
     "Account Executive, Growth",
     "APJ Communications Lead",
@@ -1361,7 +1354,7 @@
    "ok": true,
    "scanned": 19,
    "found": 0,
-   "ms": 43,
+   "ms": 49,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1372,9 +1365,9 @@
   {
    "source": "Greenhouse · grafanalabs",
    "ok": true,
-   "scanned": 105,
+   "scanned": 104,
    "found": 0,
-   "ms": 103,
+   "ms": 199,
    "samples": [
     "AI Staff Application Security Engineer | Germany | Remote",
     "AI Staff Application Security Engineer | Ireland | Remote",
@@ -1387,7 +1380,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 88,
+   "ms": 127,
    "samples": [
     "Anti Money Laundering Investigations Manager",
     "Benefits Account Executive I, Broker Sales",
@@ -1398,9 +1391,9 @@
   {
    "source": "Greenhouse · hellofresh",
    "ok": true,
-   "scanned": 335,
+   "scanned": 331,
    "found": 0,
-   "ms": 152,
+   "ms": 132,
    "samples": [
     " Accounts Payable Specialist",
     "Analytics and AI Automation Lead",
@@ -1411,9 +1404,9 @@
   {
    "source": "Greenhouse · lightmatter",
    "ok": true,
-   "scanned": 83,
+   "scanned": 80,
    "found": 0,
-   "ms": 65,
+   "ms": 86,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1424,9 +1417,9 @@
   {
    "source": "Greenhouse · lucidsoftware",
    "ok": true,
-   "scanned": 18,
+   "scanned": 16,
    "found": 0,
-   "ms": 43,
+   "ms": 66,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Success Specialist",
@@ -1439,7 +1432,7 @@
    "ok": true,
    "scanned": 37,
    "found": 0,
-   "ms": 75,
+   "ms": 56,
    "samples": [
     "Business Development Associate",
     "Customer Engineer",
@@ -1452,7 +1445,7 @@
    "ok": true,
    "scanned": 64,
    "found": 0,
-   "ms": 68,
+   "ms": 82,
    "samples": [
     "Anaplan Support Analyst",
     "Android Engineer",
@@ -1465,7 +1458,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 48,
+   "ms": 45,
    "samples": [
     "AFC Analyst ",
     "AFC Operations Team Lead (Italian Speaker)",
@@ -1476,9 +1469,9 @@
   {
    "source": "Greenhouse · netskope",
    "ok": true,
-   "scanned": 129,
+   "scanned": 130,
    "found": 0,
-   "ms": 135,
+   "ms": 112,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1491,7 +1484,7 @@
    "ok": true,
    "scanned": 40,
    "found": 0,
-   "ms": 60,
+   "ms": 135,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
@@ -1502,22 +1495,22 @@
   {
    "source": "Greenhouse · pagerduty",
    "ok": true,
-   "scanned": 43,
+   "scanned": 44,
    "found": 0,
-   "ms": 76,
+   "ms": 191,
    "samples": [
     "Account Manager (US)",
-    "AI/Data Product Manager ",
     "Business Development Representative - ATL",
-    "Business Development Representative - SF"
+    "Business Development Representative - SF",
+    "Channel Account Manager, East role"
    ]
   },
   {
    "source": "Greenhouse · samsara",
    "ok": true,
-   "scanned": 311,
+   "scanned": 317,
    "found": 0,
-   "ms": 238,
+   "ms": 346,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
@@ -1528,9 +1521,9 @@
   {
    "source": "Greenhouse · scaleai",
    "ok": true,
-   "scanned": 152,
+   "scanned": 150,
    "found": 0,
-   "ms": 173,
+   "ms": 190,
    "samples": [
     "Account Executive, Air Force",
     "Account Executive, Army",
@@ -1541,9 +1534,9 @@
   {
    "source": "Greenhouse · sigmacomputing",
    "ok": true,
-   "scanned": 74,
+   "scanned": 72,
    "found": 0,
-   "ms": 65,
+   "ms": 109,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1554,9 +1547,9 @@
   {
    "source": "Greenhouse · smartsheet",
    "ok": true,
-   "scanned": 80,
+   "scanned": 79,
    "found": 0,
-   "ms": 81,
+   "ms": 89,
    "samples": [
     "AI ML Ops- Senior Engineer I",
     "AI ML Ops Software Engineer (Bangalore Hybrid)",
@@ -1567,9 +1560,9 @@
   {
    "source": "Greenhouse · sumologic",
    "ok": true,
-   "scanned": 27,
+   "scanned": 26,
    "found": 0,
-   "ms": 48,
+   "ms": 93,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1580,9 +1573,9 @@
   {
    "source": "Greenhouse · tenstorrent",
    "ok": true,
-   "scanned": 140,
+   "scanned": 139,
    "found": 0,
-   "ms": 75,
+   "ms": 97,
    "samples": [
     "Accounting Lead - Cost ",
     "Accounting Manager ",
@@ -1591,16 +1584,29 @@
    ]
   },
   {
+   "source": "Greenhouse · toast",
+   "ok": true,
+   "scanned": 322,
+   "found": 0,
+   "ms": 203,
+   "samples": [
+    "Account Manager - Charleston, SC",
+    "Account Manager - Fort Worth, TX",
+    "Account Manager - Myrtle Beach, SC",
+    "Account Manager - New Orleans, LA"
+   ]
+  },
+  {
    "source": "Greenhouse · yugabyte",
    "ok": true,
-   "scanned": 21,
+   "scanned": 20,
    "found": 0,
-   "ms": 60,
+   "ms": 41,
    "samples": [
     "Developer Community Manager",
     "Director, HR",
     " Director of Engineering, Core Database",
-    "Enterprise Account Executive, Midwest"
+    "Enterprise Account Executive, South Central US"
    ]
   },
   {
@@ -1608,7 +1614,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 66,
+   "ms": 89,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1621,7 +1627,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 2229,
+   "ms": 550,
    "samples": [
     "area collections manager -jaipur - Recoveries",
     "area collections manager chennai- flows",
@@ -1634,7 +1640,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 98,
+   "ms": 730,
    "samples": []
   },
   {
@@ -1642,7 +1648,7 @@
    "ok": true,
    "scanned": 63,
    "found": 0,
-   "ms": 2435,
+   "ms": 1230,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1653,9 +1659,9 @@
   {
    "source": "Lever · paytm",
    "ok": true,
-   "scanned": 187,
+   "scanned": 188,
    "found": 0,
-   "ms": 249,
+   "ms": 677,
    "samples": [
     "Account Director - Agentic AI Enterprise Sales",
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
@@ -1668,7 +1674,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 196,
+   "ms": 401,
    "samples": []
   },
   {
@@ -1676,7 +1682,7 @@
    "ok": true,
    "scanned": 30,
    "found": 0,
-   "ms": 1066,
+   "ms": 1134,
    "samples": [
     "Analyst II - SIEM/SecOps",
     "Associate / Sr. Associate- People Experience",
@@ -1689,7 +1695,7 @@
    "ok": true,
    "scanned": 44,
    "found": 0,
-   "ms": 20752,
+   "ms": 21090,
    "samples": [
     "Senior Software Engineer - Full Stack",
     "Senior Software Engineer - Disrtibuted System",
@@ -1702,20 +1708,20 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 660,
+   "ms": 604,
    "samples": []
   },
   {
    "source": "SmartRecruiters · Experian",
    "ok": true,
-   "scanned": 79,
+   "scanned": 78,
    "found": 0,
-   "ms": 650,
+   "ms": 661,
    "samples": [
+    "JADE and .NET Software Engineer",
     "Senior Sales & Account Manager (m/f/d)",
     "Senior Sales & Account Manager (m/f/d)",
-    "Senior Software Engineer",
-    "Staff AI Platform Engineer"
+    "Senior Software Engineer"
    ]
   },
   {
@@ -1723,7 +1729,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 843,
+   "ms": 452,
    "samples": []
   },
   {
@@ -1731,7 +1737,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 1092,
+   "ms": 489,
    "samples": []
   },
   {
@@ -1739,7 +1745,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 801,
+   "ms": 497,
    "samples": []
   },
   {
@@ -1747,7 +1753,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 989,
+   "ms": 658,
    "samples": []
   },
   {
@@ -1755,7 +1761,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 845,
+   "ms": 767,
    "samples": []
   },
   {
@@ -1763,7 +1769,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 590,
+   "ms": 531,
    "samples": []
   },
   {
@@ -1771,7 +1777,7 @@
    "ok": true,
    "scanned": 133,
    "found": 0,
-   "ms": 724,
+   "ms": 547,
    "samples": [
     "Development Tester",
     "Testeur.euse de développement",
@@ -1784,7 +1790,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 697,
+   "ms": 728,
    "samples": []
   },
   {
@@ -1792,7 +1798,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 618,
+   "ms": 608,
    "samples": []
   }
  ],
@@ -3863,18 +3869,18 @@
    "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nAs Harvey's first Content Designer, you'll shape how people understand, interact with, and trust our product. You'll lead content design across interfaces and AI responses, defining everything from terminology and interaction patterns to how Harvey expresses itself.\n\nWorking closely with product designers, engineers, PMs, and AI researchers, you'll bring clarity and consistency to experiences across the Harvey ecosystem. You'll lay the foundations for our content practice and develop the tools and guidance that help teams put content principles into practice as they design and ship.\n\nWe're looking for someone who combines strong writing craft with systems thinking and a clear point of view on AI experiences.\n\n\n\n\nWHAT YOU'LL DO\n\n - Define Harvey's voice, tone, and content principles across interfaces and AI responses.\n\n - Lead content design of key experiences, from initial concept through polished execution.\n\n - Develop AI-assisted tools and guidance that help teams apply content standards as they build.\n\n - Champion a high design bar, helping the team make thoughtful, intentional decisions at every step.\n   \n   \n\n\nWHAT YOU HAVE\n\n - 8+ years (Staff) in content design, UX writing, or content strategy, with a portfolio that demonstrates your best work.\n\n - Ability to translate complex concepts into clear, intuitive language for expert audiences.\n\n - Deep understanding of voice, tone, and content systems, with a strong sense of writing craft.\n\n - Ability to design AI experiences and use AI-assisted tools to scale content quality.\n\n - Ability to move between content details and broader strategy, building a content practice while maintaining a high pace of execution and quality bar.\n\n - Ability to clearly articulate system decisions and tradeoffs to designers, engineers, and cross-functional partners\n\n - Strong opinions, loosely held, being comfortable challenging conventions and evolving best practices as the discipline changes\n\n - Comfort operating in ambiguous problem spaces and bringing structure where it doesn't yet exist\n\n - Excellent communication and storytelling skills to articulate content decisions and rationale.\n\n\n\n\nCOMPENSATION\n\n$195,500- 264,500 USD \n\n\n\n\nDEPENDING ON YOUR LOCATION, AN APPLICANT PRIVACY NOTICE MAY APPLY TO YOU. YOU CAN FIND ALL OF OUR APPLICANT PRIVACY NOTICES HERE https://harveyai.notion.site/Harvey-Candidate-Privacy-Notices-319ac3fcdd7a803bb807d5094f249922?pvs=74.\n\n\n\n#LI-MV1\n\n\n\n\n\nWe are an AI company and we use AI to improve all of our processes, including in the recruitment process. While we do use AI to help improve efficiency in our recruitment process, we do not rely on AI to make any automated decisions and ensure that a human reviews AI output.\n\nHarvey is an equal opportunity employer and does not discriminate on the basis of race, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition, or any other basis protected by law.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made by emailing accommodations@harvey.ai"
   },
   {
-   "id": "gh-databricks-8964093002",
+   "id": "gh-databricks-8964086002",
    "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
    "company": "Databricks",
-   "location": "Amsterdam, Netherlands; London, United Kingdom",
-   "locationLabel": "Amsterdam, Netherlands; London, United Kingdom",
+   "location": "Paris, France; London, United Kingdom",
+   "locationLabel": "Paris, France; London, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964093002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002",
    "source": "Greenhouse · databricks",
    "sourceType": "employer",
-   "postedAt": "2026-11-27T15:44:00.000Z",
-   "firstSeen": "2026-12-21T05:51:52.198Z",
+   "postedAt": "2026-11-27T15:41:17.000Z",
+   "firstSeen": "2026-12-22T00:44:42.255Z",
    "score": 65,
    "tier": "good",
    "reasons": [
@@ -3925,76 +3931,6 @@
    "visaEvidence": "",
    "snippet": "",
    "description": ""
-  },
-  {
-   "id": "gh-toast-8406832",
-   "title": "Senior Manager, Training Delivery",
-   "company": "Toast",
-   "location": "Remote; Remote - USA",
-   "locationLabel": "Remote (; Remote   USA)",
-   "fit": "remote-restricted",
-   "remote": true,
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8406832",
-   "source": "Greenhouse · toast",
-   "sourceType": "employer",
-   "postedAt": "2026-12-16T19:07:57.000Z",
-   "firstSeen": "2026-12-16T21:11:22.344Z",
-   "score": 63,
-   "tier": "good",
-   "reasons": [
-    "Learning & training leadership"
-   ],
-   "skills": [
-    "GenAI / LLM",
-    "People management",
-    "Learning & training",
-    "Governance / standards"
-   ],
-   "domains": [
-    "ai",
-    "learning"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. About this roll* The Sr. Manager, Training leads a global Training organization across all Care lines of business (SMB, Enterprise, International, and Escalations), training Toast agents and BPO partners across the U.S., India, Irela",
-   "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. About this roll* The Sr. Manager, Training leads a global Training organization across all Care lines of business (SMB, Enterprise, International, and Escalations), training Toast agents and BPO partners across the U.S., India, Ireland, and other sites. It sets the Training strategy and AI-enabled roadmap, including a New Hire program redesigned around AI role-play so agents are proficient before they reach live customers. It also owns Speed to Competency for all of Care, using post-training performance to keep improving curriculum and delivery. Training strategy and high-bar execution sets the standard for how fast and consistently new agents reach competency, directly impacting the team’s ability to deliver exceptional customer experiences better and faster. A day in the life (responsibilities) Establishes training governance and standards for B2B Customer Care and BPO partners, and shapes Care readiness criteria and evaluation. Strategy Set the Training strategy, annual plan, and AI-enabled delivery roadmap, aligned to Customer Success and Internal Enablement priorities. Own the New Hire Strategy for all Care campaigns, partnering with Learning Architects and Enablement Program Managers. Lead the curriculum redesign around AI role-play so agents are proficient before they reach live customers, and evaluate, pilot, and scale AI training tools with partners. Delivery Lead, coach, and develop a global Training organization of Trainers (employees and contractors), structured by line of business and region, and build their capability in AI-assisted enablement. Responsible for strategy and results of training delivery of new hire, everboarding, upskilling, and process-change training across all Care lines of business, including Train-the-Trainer readiness and governance for BPO partners or other Care teams not yet explicitly supported by Internal Enablement. Plan Trainer capacity, utilization, and the employee, contractor, and geographic mix as volumes shift across campaigns and sites. Business Impact Own Speed to Competency across Care: set thresholds with Care Operations, report in the Weekly Business Review, and track 30/60/90-day performance using transcripts, QA, and Care metrics (CSAT, TTR, AHT, first-time pass rate). Feed performance findings back into curriculum and delivery, and build dashboards with Analytics that show training impact beyond completion rates. Partnership Partner with Care Operations, BPO Operations, Workforce Management, Quality, Talent Acquisition, and site leaders, and represent Training in planning with Director- and Senior Director-level stakeholders. Do you have the right ingredients? (Requirements) 9+ years in training, enablement, or learning design in SaaS, fintech, or high-growth tech, ideally supporting customer care or contact center operations. 5+ years of people management, including hiring, performance management, and developing trainers or senior individual contributors. Experience designing and maintaining onboarding or new hire curriculum across multiple lines of business, campaigns, or geographies. Deep expertise in instructional design and adult learning methodology (ADDIE, SAM), with experience applying it to program strategy and curriculum redesign. Experience leading distributed or global teams across time zones, including BPO or outsourced partners. Experience managing training capacity and utilization against demand and making clear priority trade-offs. Strong data and analytical skills: defining measures such as time to proficiency and reporting post-training performance and impact to senior leaders. Working knowledge of AI in learning, including AI role-play, transcript analytics, and AI-assisted content creation, and a bias to adopt and teach new tools. Ability to influence senior stakeholders, navigate ambiguity, and lead change, working at both the strategic and hands-on level. Willingness to travel nationally and internationally. Bachelor's degree or equivalent experience. Nice to have Experience evaluating, piloting, and scaling AI training tools, such as AI voice role-play agents. Experience owning time-to-proficiency or post-training performance measurement across multiple campaigns or sites. Experience leading a team through a role redesign or major operating model change. Experience with Train-the-Trainer programs, BPO training governance, or teams in India or other international sites. Familiarity with LMS administration and tools such as Hex or Looker; familiarity with restaurant operations or hospitality AI at Toast At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it’s a core part of our culture. Our Total Rewards Philosophy We strive to provide competitive compensation and benefits programs that help to attract, retain, and motivate the best and brightest people in our industry. Our total rewards package goes beyond great earnings potential and provides the means to a healthy lifestyle with the flexibility to meet Toasters’ changing needs. Learn more about our benefits at https://careers.toasttab.com/toast-benefits . The base salary range for this role is listed below. The starting salary will be determined based on skills, experience, and geographic location. In addition to base salary, our total rewards components include cash compensation (overtime, bonus/commissions if eligible), equity, and benefits. You can learn mo"
-  },
-  {
-   "id": "ab-harvey-fb47e267-ce85-4fcd-9bbe-bda79afd341b",
-   "title": "Learning Experience Designer, Agentic Content",
-   "company": "Harvey",
-   "location": "New York",
-   "locationLabel": "New York",
-   "fit": "elsewhere",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/harvey/fb47e267-ce85-4fcd-9bbe-bda79afd341b",
-   "source": "Ashby · harvey",
-   "sourceType": "employer",
-   "postedAt": "2026-12-15T23:26:27.789Z",
-   "firstSeen": "2026-12-16T08:40:38.705Z",
-   "score": 63,
-   "tier": "good",
-   "reasons": [
-    "AI content/knowledge title"
-   ],
-   "skills": [
-    "MCP / agentic AI",
-    "GenAI / LLM",
-    "People management",
-    "Learning & training",
-    "Governance / standards",
-    "Automation"
-   ],
-   "domains": [
-    "ai",
-    "learning"
-   ],
-   "pinned": false,
-   "visa": "unknown",
-   "visaEvidence": "",
-   "snippet": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scali",
-   "description": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOur team moves fast, takes ownership, and is deeply committed to the mission — operating with intensity, staying close to our customers, and pushing each other for excellence. We live by three values: Decisiveness, Simplicity, and Job's Not Finished. We act quickly on clear judgment over perfect information, we believe simplicity is what scales, and we're never satisfied with where we are. If you want to do the best work of your career alongside people who share that drive, we'd love to build with you.\n\nAt Harvey, the future of professional services is being written today — and we’re just getting started.\n\n\n\n\nROLE OVERVIEW\n\nWe're hiring a learning experience designer who builds the agentic workflows that generate and localize multimedia courses, training plans, interactive resources and assessments and that enable our Education team’s work to scale. Harvey reaches more customers, enters new markets, and adds product surfaces every quarter, and our learning content has to reach all of them at the same pace. You'll design and produce automated workflows that uphold the best practices of learning theory and visual design, and personalize their output to meet our customers’ needs.\n\nYour experience in learning design and in applied, scalable practice means that you'll work from our learning architecture and standards and industry best practices rather than a detailed brief. Given a persona, a feature, and a desired work-related outcome, you'll scope the course, build it, measure it, and improve it with minimal direction. You identify and pick up new tools quickly and start on the next problem without waiting to be asked.\n\n\n\n\n\n\n\nWHAT YOU'LL DO\n\n\n\n\nDESIGN AND BUILD LEARNING\n\n - Design and produce Harvey Academy courses, short videos, and in-product walkthroughs for associates, partners, in-house counsel, and administrators.\n\n - Write measurable learning objectives and build assessments that ask learners to complete real tasks in Harvey and test their real-world skills.\n\n - Apply evidence-based learning design (e.g., multimedia principles, worked examples, and retrieval practice) and visual design principles (hierarchy, typography, layout, and the Harvey brand system) to every asset.\n\n - Produce video and audio that’s on brand and as needed: scripts, storyboards, screen capture, voiceover, editing, and captions.\n\n - Meet localization and accessibility standards in every asset you publish.\n\n\nBUILD AND EVOLVE AGENTIC WORKFLOWS\n\n - Start your content design by mapping out agentic workflows where agents draft scripts, storyboards, assessment items, and make course updates from a variety of content and data sources, and you determine where and when HITL review is required to ensure quality standards are met.\n\n - Design, write and maintain the skills, templates, and evaluation sets those agents use, and revise them as the product changes and as course performance data and feedback come in. Develop content design and maintenance rubrics to ensure your agents understand and uphold our quality standard.\n\n - Measure agent output continually, find where it falls short, and fix the source.\n\n - Extend your workflows to new surfaces and markets, including updates triggered by product releases and agent-drafted translations.\n\n\nPUBLISH, MEASURE, AND IMPROVE\n\n - Publish and maintain content in our tooling and platforms, and keep each asset current as Harvey ships new features every week.\n\n - Use completion, assessment, and product usage data to decide what to fix.\n\n - Work in short, fast cycles. Pilot a small version, share results with the team, and change course if the data prompts it.\n\n\nCOLLABORATE\n\n - Partner with Product, Product Marketing, Customer Success, Support, and Legal Engineering on subject-matter review and release readiness.\n\n - Build and document your workflows for scale so other designers (within our team and others) can reuse and extend them.\n\n\n\n\n\nWHAT YOU HAVE\n\n - 6-7 years designing and producing multimedia learning and credentialing content for a technical product, and a portfolio of courses, videos, and assessments to show\n\n - Demonstrated hands-on experience in building agentic workflows that accelerate, optimize and/or scale content design and development without sacrificing quality. This might include SME, course outline, audio script, storyboard, or localization agents.\n\n - Strong visual design and production skills with tools such as Figma, Camtasia, Adobe, Parta.io http://Parta.io, Claude, Cursor, Lokalise\n\n - Command of instructional design frameworks, and the judgment to match the format to the learning problem\n\n - Experience writing course & credential content with measurable objectives, defensible items, and clear pass criteria\n\n - Technical fluency to configure tools and build simple automations\n\n - Comfort learn and experimenting with new tools quickly and the initiative to find the tools you need\n\n - Clear writing, and the ability to explain a technical workflow to a lawyer and a legal workflow to an engineer\n\n\n\n\nNICE TO HAVE\n\n - Experience teaching lawyers or other professionals, or working in legal education, a law firm, or a legal technology company.\n\n - Scripting or coding skills (e.g., Python, HTML or CSS) for interactive content or production automation\n\n - Experience with localization workflows, translation memory, or multilingual content\n\n\n\n\n\nCOMPENSATION\n\n$112,000 - $154,000 USD\n\n\n"
   },
   {
    "id": "gh-gitlab-8922693002",
@@ -4192,18 +4128,18 @@
    "description": ""
   },
   {
-   "id": "gh-fivetran-8214589003",
+   "id": "gh-fivetran-8214600003",
    "title": "Manager, Technical Enablement",
    "company": "Fivetran",
-   "location": "Remote, New York, United States, AMER; USA - New York (dbt)",
-   "locationLabel": "Remote (New York  United States  AMER; USA   New York  dbt)",
+   "location": "Remote, Texas, United States, AMER; USA - New York (dbt)",
+   "locationLabel": "Remote (Texas  United States  AMER; USA   New York  dbt)",
    "fit": "remote-restricted",
    "remote": true,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8214589003",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
    "source": "Greenhouse · fivetran",
    "sourceType": "employer",
-   "postedAt": "2026-11-23T23:07:12.000Z",
-   "firstSeen": "2026-12-21T15:39:57.624Z",
+   "postedAt": "2026-11-23T23:12:59.000Z",
+   "firstSeen": "2026-12-22T00:44:42.255Z",
    "score": 58,
    "tier": "good",
    "reasons": [
@@ -4300,18 +4236,18 @@
    "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We’re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be. You’ll work with curious, talented people who challenge and support one another, take real ownership and care deeply about the impact of their work. Together, we’re helping millions of people around the world build a lasting learning habit - and having fun along the way. About the role... At Duolingo, we teach millions of people around the world to use a new language in real life. Come shape how they learn. As Director of Learning Design, you’ll co-lead a product area within Duolingo’s Language Learning Pillar alongside its Product Management and Engineering leads. You’ll bring the learning perspective to decisions about what we build, how we teach, and how we know it’s working. This role is based in our New York or Pittsburgh office. 🧠 You will... Lead learning strategy. Define what learners should be able to do and use learning science, language pedagogy, learner insights, and product data to translate those goals into priorities for the shared product roadmap. Build and test better ways to teach. Partner with Product, Design, Engineering, and Data to connect instruction, practice, assessment, and progression into a coherent learning experience. Define what success looks like, test ideas, and use the results to improve what we build. Make thoughtful use of AI. Guide teams in using AI to generate learning content and make learning more effective and personalized. Set quality standards and ensure AI outputs meet them. Develop learning design talent. Coach learning design managers and individual contributors to strengthen their craft, sharpen their product judgment, and turn pedagogical expertise into experiences learners enjoy. ✅ You have... Depth in language learning design: Experience designing consumer language learning products with proven impact at scale. Product sense and creative judgment. A feel for what makes a learning experience simple and motivating, and experience turning learning goals into roadmaps and leading cross-functional initiatives from concept through launch and iteration. People leadership: Experience leading multi‑disciplinary teams; experience managing managers and setting high bars for craft and delivery. Operational rigor: Proficiency in large-scale content operations, QA processes, and tooling to maintain quality across multiple languages; ideally, experience with human‑in‑the‑loop AI workflows. Outstanding communication: Clear, kind, and persuasive across audiences, including executive and cross‑functional. Ability to work from or relocate to New York, NY or Pittsburgh, PA on a hybrid (4+1) schedule. ⭐ Exceptional candidates will have... Experience building AI-powered learning experiences such as adaptive instruction, personalized practice, or conversational learning. Deep familiarity with Duolingo and thoughtful ideas for making it more effective and engaging. The offered salary is dependent upon several factors, including work experience, skills, and internal peer comparisons. The posted range is subject to change in the future. For this role, base salary is supplemented by equity compensation. We encourage you to talk with your recruiter for more information related to compensation for this role! Salary Range: $196,000 &mdash; $294,000 USD Benefits: Take a peek at how we care for our employees' holistic well-being with our benefits here . Job Alerts: Sign up for job alerts here . Accommodations: We will do everything we can within reason to make sure that your interview takes place in an environment that fairly and accurately assesses your skills. If you need assistance or accommodation, please contact accommodations@duolingo.com . Equal Employment Opportunity: Duolingo is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. Fraud Warning: Unfortunately, there is a rise in scammers pretending to be real Duolingo employees. Duolingo and our employees will never ask for your Social Security number, bank details, or passport info, and we’ll never ask you to deposit a check, purchase equipment, or exchange money during the interview process. Real Duolingo employees always use an email that ends in @duolingo.com or @recruiting.duolingo.com. Stay alert and double-check these details before sharing any information. By applying for this position your data will be processed as per the Duolingo Applicant Privacy Notice ."
   },
   {
-   "id": "gh-intercom-8155306",
+   "id": "gh-intercom-8337122",
    "title": "Senior Customer Education Manager, Live Programs",
    "company": "Fin",
-   "location": "London, England; London, Greater London, England, United Kingdom",
-   "locationLabel": "London, England; London, Greater London, England, United Kingdom",
+   "location": "Dublin, Ireland; London, Greater London, England, United Kingdom",
+   "locationLabel": "Dublin, Ireland; London, Greater London, England, United Kingdom",
    "fit": "elsewhere",
    "remote": false,
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8155306",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8337122",
    "source": "Greenhouse · intercom",
    "sourceType": "employer",
-   "postedAt": "2026-10-30T16:51:30.000Z",
-   "firstSeen": "2026-12-21T15:39:57.624Z",
+   "postedAt": "2026-10-30T16:51:32.000Z",
+   "firstSeen": "2026-12-22T00:44:42.255Z",
    "score": 55,
    "tier": "fair",
    "reasons": [
@@ -5006,41 +4942,6 @@
    "visaEvidence": "",
    "snippet": "",
    "description": ""
-  },
-  {
-   "id": "ab-openai-3942de32-739a-409a-841c-828af04bad83",
-   "title": "Content Designer",
-   "company": "Openai",
-   "location": "San Francisco",
-   "locationLabel": "Remote (San Francisco) · visa sponsorship",
-   "fit": "global-visa",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
-   "source": "Ashby · openai",
-   "sourceType": "employer",
-   "postedAt": "2026-12-18T19:22:37.829Z",
-   "firstSeen": "2026-12-18T22:07:33.178Z",
-   "score": 40,
-   "tier": "fair",
-   "reasons": [
-    "Technical writing",
-    "Visa sponsorship offered"
-   ],
-   "skills": [
-    "GenAI / LLM",
-    "AI evaluation / quality",
-    "Governance / standards",
-    "Content strategy",
-    "API / SDK docs"
-   ],
-   "domains": [
-    "ai"
-   ],
-   "pinned": false,
-   "visa": "yes",
-   "visaEvidence": "ybrid work model of 3 days in the office per week and offer relocation assistance to new employees. In this role, you will: - Shape conten",
-   "snippet": "About the team\n\nOpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. The ChatGPT team works across research, engineering, product, and design to bring OpenAI’s technology to the world. We serve a diverse audience of users who are already using ChatGPT daily in their lives and work.\n\nWe seek to learn from deployment and distribute the benefits of AI, while ensuring that ",
-   "description": "About the team\n\nOpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. The ChatGPT team works across research, engineering, product, and design to bring OpenAI’s technology to the world. We serve a diverse audience of users who are already using ChatGPT daily in their lives and work.\n\nWe seek to learn from deployment and distribute the benefits of AI, while ensuring that this powerful tool is used responsibly and safely. Safety is more important to us than unfettered growth.\n\nAbout the role\n\nWe’re looking for a Content Designer to join OpenAI’s Content Design team, bringing deep expertise in prompt engineering and AI evaluation alongside strong content design craft and product judgment.\n\nYou’ll combine editorial judgment, product strategy, and technical implementation to build prompts, evaluations, and tools that help us create and improve content and messaging at scale. Your primary focus will be experiences that help people discover ChatGPT’s value, get started, and stay engaged—including notifications—with contributions to broader Content Design work as team needs evolve.\n\nThis role is based in San Francisco, CA. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.\n\nIn this role, you will:\n\n - Shape content strategy for experiences that help people discover ChatGPT’s value, get started, and return to meaningful uses of the product.\n\n - Design, implement, and iterate on prompt frameworks that guide AI-generated product content and messaging.\n\n - Define content quality standards and build evaluation systems, datasets, and reviewer guidance that combine human judgment with automated assessments.\n\n - Shape tools and workflows for generating, reviewing, and improving content across experiments and product experiences.\n\n - Analyze model outputs and evaluation results to diagnose problems and improve content systems as models, products, and user needs evolve.\n\n - Partner with product, engineering, design, research, and data science to connect content quality with user understanding, trust, engagement, and retention.\n\n - Document reusable approaches and coach other Content Designers in developing prompts, defining evaluation criteria, and interpreting results.\n\nYou might thrive in this role if you:\n\n - Bring 5+ years of experience in content design, content engineering, or a related discipline, with a track record of delivering work across complex product areas.\n\n - Have hands-on experience developing prompts for shipped generative AI experiences and understand model capabilities, limitations, and failure patterns.\n\n - Have designed and implemented content evaluation frameworks—and validated how reliably they assess quality.\n\n - Have hands-on experience using code and APIs to build repeatable generation and evaluation workflows, and can partner with Engineering to integrate them into production.\n\n - Bring strong writing, editorial judgment, and content strategy skills that you can apply across product experiences.\n\n - Can turn qualitative and quantitative evidence into clear recommendations and demonstrate how your work improved content quality, team effectiveness, or product outcomes.\n\n - Collaborate effectively across technical and nontechnical teams, bringing structure and clarity to ambiguous problems and evolving requirements.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. \n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\n"
   },
   {
    "id": "li-4490736388",
