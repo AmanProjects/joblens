@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T23:02:36.384Z",
- "durationMs": 60287,
+ "generatedAt": "2026-12-25T06:19:31.393Z",
+ "durationMs": 175538,
  "profile": {
   "headline": "Content Design & Documentation Leader · AI-Assisted Technical Communication · Content Operations · Learning · Semiconductors",
   "summary": "20+ years in technical communication, 10+ managing distributed teams (Autodesk, Microchip, Xilinx/AMD, NXP). Targets roles that apply AI (LLMs, MCP, agentic workflows) to documentation, content operations, knowledge and learning, in any domain, with an edge in semiconductors and EDA.",
@@ -20,10 +20,10 @@
  },
  "stats": {
   "sourcesTried": 193,
-  "sourcesOk": 116,
-  "rawMatches": 156,
+  "sourcesOk": 117,
+  "rawMatches": 159,
   "alertJobs": 47,
-  "kept": 81,
+  "kept": 84,
   "dropped": {
    "score": 53,
    "age": 9,
@@ -37,7 +37,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 18
+   "ms": 16
   },
   {
    "source": "Ashby · huggingface",
@@ -45,7 +45,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 73
+   "ms": 11
   },
   {
    "source": "Ashby · jasper",
@@ -53,7 +53,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 24
+   "ms": 13
   },
   {
    "source": "Ashby · pitch",
@@ -61,7 +61,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 11
   },
   {
    "source": "Ashby · speechify",
@@ -69,7 +69,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 54
+   "ms": 12
   },
   {
    "source": "Ashby · synthflow",
@@ -77,7 +77,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 55
+   "ms": 10
   },
   {
    "source": "Ashby · together-ai",
@@ -85,7 +85,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 56
+   "ms": 18
   },
   {
    "source": "Ashby · typeface",
@@ -93,7 +93,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 86
+   "ms": 25
   },
   {
    "source": "Greenhouse · ampere",
@@ -101,7 +101,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 55
+   "ms": 25
   },
   {
    "source": "Greenhouse · atlassian",
@@ -109,7 +109,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 26
   },
   {
    "source": "Greenhouse · booking",
@@ -117,7 +117,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 64
+   "ms": 27
   },
   {
    "source": "Greenhouse · cerebrassystems",
@@ -125,7 +125,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 24
   },
   {
    "source": "Greenhouse · contentsquare",
@@ -133,7 +133,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 25
   },
   {
    "source": "Greenhouse · coursera",
@@ -141,7 +141,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 70
+   "ms": 35
   },
   {
    "source": "Greenhouse · deepmind",
@@ -149,7 +149,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 87
+   "ms": 27
   },
   {
    "source": "Greenhouse · getyourguide",
@@ -157,7 +157,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 77
+   "ms": 32
   },
   {
    "source": "Greenhouse · grammarly",
@@ -165,7 +165,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 58
+   "ms": 32
   },
   {
    "source": "Greenhouse · groq",
@@ -173,7 +173,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 59
   },
   {
    "source": "Greenhouse · huggingface",
@@ -181,7 +181,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 67
+   "ms": 30
   },
   {
    "source": "Greenhouse · miro",
@@ -189,7 +189,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 67
+   "ms": 25
   },
   {
    "source": "Greenhouse · mollie",
@@ -197,7 +197,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 61
+   "ms": 27
   },
   {
    "source": "Greenhouse · personio",
@@ -205,7 +205,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 64
+   "ms": 23
   },
   {
    "source": "Greenhouse · pluralsight",
@@ -213,7 +213,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 69
+   "ms": 29
   },
   {
    "source": "Greenhouse · sambanova",
@@ -221,7 +221,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 67
+   "ms": 27
   },
   {
    "source": "Greenhouse · shopify",
@@ -229,7 +229,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 58
+   "ms": 38
   },
   {
    "source": "Greenhouse · sifive",
@@ -237,7 +237,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 66
+   "ms": 58
   },
   {
    "source": "Greenhouse · spotify",
@@ -245,7 +245,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 59
+   "ms": 22
   },
   {
    "source": "Greenhouse · transferwise",
@@ -253,7 +253,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 61
+   "ms": 26
   },
   {
    "source": "Greenhouse · udemy",
@@ -261,7 +261,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 60
+   "ms": 28
   },
   {
    "source": "Lever · kraken",
@@ -269,7 +269,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 662
+   "ms": 80
   },
   {
    "source": "Lever · mistral",
@@ -277,7 +277,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 2277
+   "ms": 175
   },
   {
    "source": "Lever · scaler",
@@ -285,7 +285,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 57
+   "ms": 3491
   },
   {
    "source": "Lever · simplilearn",
@@ -293,7 +293,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 84
+   "ms": 137
   },
   {
    "source": "Lever · unacademy",
@@ -301,7 +301,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 91
+   "ms": 80
   },
   {
    "source": "Lever · upgrad",
@@ -309,15 +309,15 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 404",
-   "ms": 3208
+   "ms": 473
   },
   {
-   "source": "Workday · Adobe",
+   "source": "Microsoft",
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "HTTP 429",
-   "ms": 19827
+   "error": "ETIMEDOUT",
+   "ms": 325
   },
   {
    "source": "Workday · AMD",
@@ -357,7 +357,7 @@
    "scanned": 0,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 20202
+   "ms": 18862
   },
   {
    "source": "Workday · Blackbaud",
@@ -380,8 +380,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 18846
   },
   {
    "source": "Workday · Citi",
@@ -428,8 +428,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 1
+   "error": "HTTP 429",
+   "ms": 19436
   },
   {
    "source": "Workday · Keysight",
@@ -468,8 +468,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 20103
   },
   {
    "source": "Workday · Microchip",
@@ -498,10 +498,10 @@
   {
    "source": "Workday · NVIDIA",
    "ok": false,
-   "scanned": 0,
+   "scanned": 20,
    "found": 0,
    "error": "HTTP 429",
-   "ms": 20152
+   "ms": 26552
   },
   {
    "source": "Workday · NXP",
@@ -548,8 +548,8 @@
    "ok": false,
    "scanned": 0,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 422",
+   "ms": 8451
   },
   {
    "source": "Workday · Red Hat",
@@ -561,14 +561,6 @@
   },
   {
    "source": "Workday · Renesas",
-   "ok": false,
-   "scanned": 0,
-   "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
-  },
-  {
-   "source": "Workday · Salesforce",
    "ok": false,
    "scanned": 0,
    "found": 0,
@@ -634,10 +626,10 @@
   {
    "source": "Workday · Workday",
    "ok": false,
-   "scanned": 0,
+   "scanned": 20,
    "found": 0,
-   "error": "skipped: Workday is rate-limiting this runner",
-   "ms": 0
+   "error": "HTTP 429",
+   "ms": 27849
   },
   {
    "source": "Workday · Zoom",
@@ -652,189 +644,196 @@
    "ok": true,
    "scanned": 48,
    "found": 10,
-   "ms": 141
+   "ms": 48
   },
   {
    "source": "Ashby · openai",
    "ok": true,
    "scanned": 878,
    "found": 8,
-   "ms": 251
+   "ms": 278
   },
   {
    "source": "Apple · Technical Content Engineer, Claris (USA)",
    "ok": true,
    "scanned": 60,
    "found": 7,
-   "ms": 1034
+   "ms": 720
   },
   {
    "source": "Greenhouse · databricks",
    "ok": true,
    "scanned": 719,
    "found": 7,
-   "ms": 1039
+   "ms": 924
   },
   {
    "source": "Ashby · harvey",
    "ok": true,
    "scanned": 329,
    "found": 6,
-   "ms": 89
+   "ms": 82
   },
   {
    "source": "Greenhouse · anthropic",
    "ok": true,
    "scanned": 736,
    "found": 6,
-   "ms": 919
+   "ms": 1319
   },
   {
    "source": "Amazon",
    "ok": true,
    "scanned": 274,
    "found": 5,
-   "ms": 5227
+   "ms": 3801
   },
   {
    "source": "Greenhouse · okta",
    "ok": true,
-   "scanned": 317,
+   "scanned": 314,
    "found": 5,
-   "ms": 518
+   "ms": 612
   },
   {
    "source": "Greenhouse · duolingo",
    "ok": true,
    "scanned": 61,
    "found": 4,
-   "ms": 90
+   "ms": 77
   },
   {
    "source": "Greenhouse · fivetran",
    "ok": true,
    "scanned": 170,
    "found": 4,
-   "ms": 204
+   "ms": 211
   },
   {
    "source": "Apple · Documentation roles worldwide",
    "ok": true,
    "scanned": 40,
    "found": 3,
-   "ms": 563
+   "ms": 368
   },
   {
    "source": "Lever · palantir",
    "ok": true,
    "scanned": 315,
    "found": 3,
-   "ms": 3192
+   "ms": 782
   },
   {
    "source": "Ashby · writer",
    "ok": true,
    "scanned": 46,
    "found": 2,
-   "ms": 27
+   "ms": 24
   },
   {
    "source": "Greenhouse · adyen",
    "ok": true,
    "scanned": 194,
    "found": 2,
-   "ms": 146
+   "ms": 93
   },
   {
    "source": "Greenhouse · datadog",
    "ok": true,
    "scanned": 375,
    "found": 2,
-   "ms": 384
+   "ms": 423
   },
   {
    "source": "Greenhouse · gitlab",
    "ok": true,
    "scanned": 246,
    "found": 2,
-   "ms": 400
+   "ms": 537
   },
   {
    "source": "Greenhouse · intercom",
    "ok": true,
    "scanned": 168,
    "found": 2,
-   "ms": 185
+   "ms": 133
   },
   {
    "source": "Greenhouse · zscaler",
    "ok": true,
    "scanned": 320,
    "found": 2,
-   "ms": 276
+   "ms": 311
   },
   {
    "source": "Oracle",
    "ok": true,
    "scanned": 154,
    "found": 2,
-   "ms": 5494
+   "ms": 6377
   },
   {
    "source": "SmartRecruiters · Freshworks",
    "ok": true,
    "scanned": 35,
    "found": 2,
-   "ms": 667
+   "ms": 592
+  },
+  {
+   "source": "Workday · Adobe",
+   "ok": true,
+   "scanned": 60,
+   "found": 2,
+   "ms": 21057
   },
   {
    "source": "Ashby · cognition",
    "ok": true,
    "scanned": 188,
    "found": 1,
-   "ms": 51
+   "ms": 81
   },
   {
    "source": "Ashby · cohere",
    "ok": true,
    "scanned": 141,
    "found": 1,
-   "ms": 249
+   "ms": 97
   },
   {
    "source": "Ashby · decagon",
    "ok": true,
    "scanned": 87,
    "found": 1,
-   "ms": 41
+   "ms": 100
   },
   {
    "source": "Ashby · helsing",
    "ok": true,
    "scanned": 153,
    "found": 1,
-   "ms": 166
+   "ms": 95
   },
   {
    "source": "Ashby · modal",
    "ok": true,
    "scanned": 73,
    "found": 1,
-   "ms": 29
+   "ms": 37
   },
   {
    "source": "Ashby · perplexity",
    "ok": true,
    "scanned": 152,
    "found": 1,
-   "ms": 60
+   "ms": 68
   },
   {
    "source": "Greenhouse · airbnb",
    "ok": true,
    "scanned": 198,
    "found": 1,
-   "ms": 195
+   "ms": 282
   },
   {
    "source": "Greenhouse · appian",
@@ -848,126 +847,133 @@
    "ok": true,
    "scanned": 319,
    "found": 1,
-   "ms": 189
+   "ms": 257
   },
   {
    "source": "Greenhouse · chainguard",
    "ok": true,
    "scanned": 84,
    "found": 1,
-   "ms": 100
+   "ms": 106
   },
   {
    "source": "Greenhouse · cloudflare",
    "ok": true,
-   "scanned": 543,
+   "scanned": 542,
    "found": 1,
-   "ms": 941
+   "ms": 1035
   },
   {
    "source": "Greenhouse · elastic",
    "ok": true,
    "scanned": 316,
    "found": 1,
-   "ms": 561
+   "ms": 818
   },
   {
    "source": "Greenhouse · figma",
    "ok": true,
    "scanned": 152,
    "found": 1,
-   "ms": 275
+   "ms": 276
   },
   {
    "source": "Greenhouse · mongodb",
    "ok": true,
    "scanned": 441,
    "found": 1,
-   "ms": 482
+   "ms": 706
   },
   {
    "source": "Greenhouse · purestorage",
    "ok": true,
    "scanned": 454,
    "found": 1,
-   "ms": 313
+   "ms": 314
   },
   {
    "source": "Greenhouse · robinhood",
    "ok": true,
    "scanned": 218,
    "found": 1,
-   "ms": 173
+   "ms": 142
   },
   {
    "source": "Greenhouse · rubrik",
    "ok": true,
    "scanned": 234,
    "found": 1,
-   "ms": 265
+   "ms": 241
   },
   {
    "source": "Greenhouse · stripe",
    "ok": true,
-   "scanned": 724,
+   "scanned": 721,
    "found": 1,
-   "ms": 599
+   "ms": 772
   },
   {
    "source": "Greenhouse · twilio",
    "ok": true,
    "scanned": 111,
    "found": 1,
-   "ms": 210
+   "ms": 231
   },
   {
    "source": "Greenhouse · wizinc",
    "ok": true,
    "scanned": 80,
    "found": 1,
-   "ms": 104
+   "ms": 88
   },
   {
    "source": "Lever · hevodata",
    "ok": true,
    "scanned": 39,
    "found": 1,
-   "ms": 2198
+   "ms": 508
   },
   {
    "source": "Lever · mindtickle",
    "ok": true,
    "scanned": 17,
    "found": 1,
-   "ms": 997
+   "ms": 729
   },
   {
    "source": "SmartRecruiters · BoschGroup",
    "ok": true,
    "scanned": 204,
    "found": 1,
-   "ms": 907
+   "ms": 800
   },
   {
    "source": "SmartRecruiters · Canva",
    "ok": true,
    "scanned": 17,
    "found": 1,
-   "ms": 839
+   "ms": 741
   },
   {
    "source": "SmartRecruiters · LinkedIn3",
    "ok": true,
-   "scanned": 72,
+   "scanned": 71,
    "found": 1,
-   "ms": 776
+   "ms": 845
+  },
+  {
+   "source": "Workday · Salesforce",
+   "ok": true,
+   "scanned": 41,
+   "found": 1,
+   "ms": 14213
   },
   {
    "source": "Apple · Content & learning roles in India",
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 379,
+   "ms": 225,
    "samples": []
   },
   {
@@ -975,7 +981,7 @@
    "ok": true,
    "scanned": 16,
    "found": 0,
-   "ms": 395,
+   "ms": 259,
    "samples": []
   },
   {
@@ -983,7 +989,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 26,
+   "ms": 15,
    "samples": [
     "Software Engineer, Ray Core",
     "Distributed LLM Inference Engineer",
@@ -996,7 +1002,7 @@
    "ok": true,
    "scanned": 7,
    "found": 0,
-   "ms": 21,
+   "ms": 39,
    "samples": [
     "Site Reliability Engineer",
     "Machine Learning Engineering Manager ",
@@ -1009,7 +1015,7 @@
    "ok": true,
    "scanned": 68,
    "found": 0,
-   "ms": 44,
+   "ms": 121,
    "samples": [
     "Full-Stack Engineer (Backend Leaning)",
     "Forward Deployed Engineer - Software Engineer - USA",
@@ -1022,7 +1028,7 @@
    "ok": true,
    "scanned": 99,
    "found": 0,
-   "ms": 42,
+   "ms": 57,
    "samples": [
     "Web Lead",
     "Software Engineering Manager, Enterprise Readiness & Identity",
@@ -1035,7 +1041,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 24,
+   "ms": 30,
    "samples": []
   },
   {
@@ -1043,7 +1049,7 @@
    "ok": true,
    "scanned": 30,
    "found": 0,
-   "ms": 25,
+   "ms": 28,
    "samples": [
     "Senior / Staff Fullstack Engineer",
     "Senior / Staff Fullstack Engineer",
@@ -1056,7 +1062,7 @@
    "ok": true,
    "scanned": 75,
    "found": 0,
-   "ms": 46,
+   "ms": 68,
    "samples": [
     "Senior Solutions Engineer (Remote Europe)",
     "GTM (German-speaking) Talent Pool",
@@ -1069,7 +1075,7 @@
    "ok": true,
    "scanned": 1,
    "found": 0,
-   "ms": 25,
+   "ms": 11,
    "samples": [
     "Forward Deployed Engineer"
    ]
@@ -1079,7 +1085,7 @@
    "ok": true,
    "scanned": 174,
    "found": 0,
-   "ms": 263,
+   "ms": 258,
    "samples": [
     "Head of Global Security Assurance",
     "Software Engineer, Developer Platform",
@@ -1092,7 +1098,7 @@
    "ok": true,
    "scanned": 26,
    "found": 0,
-   "ms": 29,
+   "ms": 25,
    "samples": [
     "Social & Influence Lead",
     "Senior IS&T Governance Partner",
@@ -1105,7 +1111,7 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 27,
+   "ms": 22,
    "samples": [
     "Senior/Staff Software Engineer, Database Team",
     "Staff Developer Advocate ",
@@ -1118,7 +1124,7 @@
    "ok": true,
    "scanned": 6,
    "found": 0,
-   "ms": 30,
+   "ms": 14,
    "samples": [
     "Talent Partner",
     "AI Research Engineer",
@@ -1131,7 +1137,7 @@
    "ok": true,
    "scanned": 178,
    "found": 0,
-   "ms": 280,
+   "ms": 76,
    "samples": [
     "Paid Growth Lead, International",
     "Organic Growth Lead, International",
@@ -1144,7 +1150,7 @@
    "ok": true,
    "scanned": 31,
    "found": 0,
-   "ms": 29,
+   "ms": 32,
    "samples": [
     "Senior Software Engineer, Compute Platform",
     "Senior/Product Marketing Manager - Security",
@@ -1157,7 +1163,7 @@
    "ok": true,
    "scanned": 32,
    "found": 0,
-   "ms": 26,
+   "ms": 17,
    "samples": [
     "Staff Software Engineer, AI Platform",
     "Senior Software Engineer, AI Platform",
@@ -1170,7 +1176,7 @@
    "ok": true,
    "scanned": 195,
    "found": 0,
-   "ms": 59,
+   "ms": 80,
    "samples": [
     "Enterprise Sales Engineer",
     "High Growth Enterprise Account Executive",
@@ -1183,7 +1189,7 @@
    "ok": true,
    "scanned": 38,
    "found": 0,
-   "ms": 28,
+   "ms": 24,
    "samples": [
     "Senior AI Systems Engineer",
     "Senior Technical Success Manager",
@@ -1196,7 +1202,7 @@
    "ok": true,
    "scanned": 78,
    "found": 0,
-   "ms": 89,
+   "ms": 130,
    "samples": [
     "Head of Ecosystem",
     "Senior Accountant ",
@@ -1209,7 +1215,7 @@
    "ok": true,
    "scanned": 14,
    "found": 0,
-   "ms": 21,
+   "ms": 16,
    "samples": [
     "Senior Performance Copywriter, Web",
     "Engineering Director",
@@ -1222,7 +1228,7 @@
    "ok": true,
    "scanned": 98,
    "found": 0,
-   "ms": 42,
+   "ms": 44,
    "samples": [
     "Technical Executive Communications, Director",
     "Staff Product Manager, Self-Hosted and Connected Temporal",
@@ -1235,7 +1241,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 21,
+   "ms": 12,
    "samples": []
   },
   {
@@ -1243,7 +1249,7 @@
    "ok": true,
    "scanned": 6,
    "found": 0,
-   "ms": 334,
+   "ms": 43,
    "samples": [
     "Cloud Financial Analyst (FinOps)",
     "Director, Analyst Relations and Communications",
@@ -1256,7 +1262,7 @@
    "ok": true,
    "scanned": 10,
    "found": 0,
-   "ms": 97,
+   "ms": 138,
    "samples": [
     "Account Executive, Corporate",
     "Account Executive, Strategic",
@@ -1269,7 +1275,7 @@
    "ok": true,
    "scanned": 18,
    "found": 0,
-   "ms": 114,
+   "ms": 49,
    "samples": [
     "Associate, Phone Support - DACH ",
     "CRM Campaign Manager",
@@ -1282,7 +1288,7 @@
    "ok": true,
    "scanned": 283,
    "found": 0,
-   "ms": 158,
+   "ms": 185,
    "samples": [
     "Account Executive, Mid Market",
     "Account Executive, Mid Market",
@@ -1295,7 +1301,7 @@
    "ok": true,
    "scanned": 249,
    "found": 0,
-   "ms": 196,
+   "ms": 175,
    "samples": [
     "Account Executive - Cross Industries",
     "Account Executive - Cross Industries",
@@ -1308,7 +1314,7 @@
    "ok": true,
    "scanned": 214,
    "found": 0,
-   "ms": 204,
+   "ms": 255,
    "samples": [
     "Accounting Intern",
     "Analyst II, Treasury Operations",
@@ -1321,7 +1327,7 @@
    "ok": true,
    "scanned": 12,
    "found": 0,
-   "ms": 113,
+   "ms": 40,
    "samples": [
     "DACH Senior Solution Engineer (f/m/d)",
     "DACH Senior Solution Engineer (f/m/d)",
@@ -1334,7 +1340,7 @@
    "ok": true,
    "scanned": 33,
    "found": 0,
-   "ms": 79,
+   "ms": 41,
    "samples": [
     "Analytics Engineer",
     "Associate GenAI Engineer",
@@ -1347,7 +1353,7 @@
    "ok": true,
    "scanned": 82,
    "found": 0,
-   "ms": 210,
+   "ms": 166,
    "samples": [
     "Account Executive, Growth",
     "APJ Communications Lead",
@@ -1360,7 +1366,7 @@
    "ok": true,
    "scanned": 17,
    "found": 0,
-   "ms": 98,
+   "ms": 34,
    "samples": [
     "Bay Area Sales - Future Opportunities",
     "Field CTO",
@@ -1373,7 +1379,7 @@
    "ok": true,
    "scanned": 97,
    "found": 0,
-   "ms": 175,
+   "ms": 111,
    "samples": [
     "AI Staff Application Security Engineer | Germany | Remote",
     "AI Staff Application Security Engineer | Ireland | Remote",
@@ -1386,7 +1392,7 @@
    "ok": true,
    "scanned": 87,
    "found": 0,
-   "ms": 110,
+   "ms": 145,
    "samples": [
     "AI Quality and Evals Analyst",
     "Anti Money Laundering Investigations Manager",
@@ -1399,7 +1405,7 @@
    "ok": true,
    "scanned": 331,
    "found": 0,
-   "ms": 216,
+   "ms": 126,
    "samples": [
     " Accounts Payable Specialist",
     "Analytics and AI Automation Lead",
@@ -1412,7 +1418,7 @@
    "ok": true,
    "scanned": 78,
    "found": 0,
-   "ms": 94,
+   "ms": 78,
    "samples": [
     "Analog Engineering Intern - Summer 2027",
     "Analog Engineering Intern - Summer 2027",
@@ -1425,7 +1431,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 88,
+   "ms": 67,
    "samples": [
     "Customer Experience Intern - Part-Time",
     "Customer Success Specialist",
@@ -1438,7 +1444,7 @@
    "ok": true,
    "scanned": 42,
    "found": 0,
-   "ms": 110,
+   "ms": 54,
    "samples": [
     "Account Executive",
     "Account Executive",
@@ -1451,7 +1457,7 @@
    "ok": true,
    "scanned": 63,
    "found": 0,
-   "ms": 87,
+   "ms": 68,
    "samples": [
     "Android Engineer",
     "Associate Lead Fincrime Analyst",
@@ -1464,7 +1470,7 @@
    "ok": true,
    "scanned": 17,
    "found": 0,
-   "ms": 80,
+   "ms": 38,
    "samples": [
     "AFC Analyst ",
     "AFC Operations Team Lead (Italian Speaker)",
@@ -1477,7 +1483,7 @@
    "ok": true,
    "scanned": 132,
    "found": 0,
-   "ms": 146,
+   "ms": 85,
    "samples": [
     "AI Agent Developer",
     "AI Agent Quality Engineer",
@@ -1490,7 +1496,7 @@
    "ok": true,
    "scanned": 35,
    "found": 0,
-   "ms": 106,
+   "ms": 100,
    "samples": [
     "Account Executive - Enterprise Sales",
     "Account Executive - Enterprise Sales",
@@ -1503,7 +1509,7 @@
    "ok": true,
    "scanned": 47,
    "found": 0,
-   "ms": 197,
+   "ms": 63,
    "samples": [
     "Account Manager (US)",
     "Business Development Representative - ATL",
@@ -1516,7 +1522,7 @@
    "ok": true,
    "scanned": 308,
    "found": 0,
-   "ms": 391,
+   "ms": 345,
    "samples": [
     "Account Development Representative - Canada",
     "Account Development Representative - Canada",
@@ -1529,7 +1535,7 @@
    "ok": true,
    "scanned": 145,
    "found": 0,
-   "ms": 235,
+   "ms": 168,
    "samples": [
     "Account Executive, Army",
     "Account Executive, Defense Intelligence Agency (DIA)",
@@ -1542,7 +1548,7 @@
    "ok": true,
    "scanned": 79,
    "found": 0,
-   "ms": 116,
+   "ms": 107,
    "samples": [
     "AI/ML PhD Intern (Summer 2027)",
     "AI/ML PhD Intern (Summer 2027)",
@@ -1555,7 +1561,7 @@
    "ok": true,
    "scanned": 76,
    "found": 0,
-   "ms": 100,
+   "ms": 73,
    "samples": [
     "AI ML Ops- Senior Engineer I",
     "AI ML Ops Software Engineer (Bangalore Hybrid)",
@@ -1566,9 +1572,9 @@
   {
    "source": "Greenhouse · sumologic",
    "ok": true,
-   "scanned": 27,
+   "scanned": 26,
    "found": 0,
-   "ms": 80,
+   "ms": 44,
    "samples": [
     "Account Executive",
     "Account Executive III",
@@ -1581,7 +1587,7 @@
    "ok": true,
    "scanned": 140,
    "found": 0,
-   "ms": 102,
+   "ms": 106,
    "samples": [
     "Accounting Lead - Cost ",
     "Accounting Manager ",
@@ -1594,7 +1600,7 @@
    "ok": true,
    "scanned": 307,
    "found": 0,
-   "ms": 252,
+   "ms": 191,
    "samples": [
     "Account Manager - Charleston, SC",
     "Account Manager - Fort Worth, TX",
@@ -1607,7 +1613,7 @@
    "ok": true,
    "scanned": 21,
    "found": 0,
-   "ms": 82,
+   "ms": 47,
    "samples": [
     "Applied AI Engineer",
     "Developer Community Manager",
@@ -1620,7 +1626,7 @@
    "ok": true,
    "scanned": 4,
    "found": 0,
-   "ms": 1256,
+   "ms": 88,
    "samples": [
     "Business Compliance Manager - Payments",
     "Law Enforcement Specialist – UAE",
@@ -1633,7 +1639,7 @@
    "ok": true,
    "scanned": 15,
    "found": 0,
-   "ms": 17487,
+   "ms": 465,
    "samples": [
     "area collections manager -jaipur - Recoveries",
     "area collections manager chennai- flows",
@@ -1646,7 +1652,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 380,
+   "ms": 332,
    "samples": []
   },
   {
@@ -1654,7 +1660,7 @@
    "ok": true,
    "scanned": 63,
    "found": 0,
-   "ms": 19413,
+   "ms": 9008,
    "samples": [
     "AM/ Manager - Risk & Decision Science",
     "AM/M - Risk Analytics - User Lending",
@@ -1667,7 +1673,7 @@
    "ok": true,
    "scanned": 188,
    "found": 0,
-   "ms": 608,
+   "ms": 711,
    "samples": [
     "Account Director - Agentic AI Enterprise Sales",
     "Account Manager -Manager/ Senior Manager - Paytm Ads",
@@ -1680,7 +1686,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 281,
+   "ms": 457,
    "samples": []
   },
   {
@@ -1688,7 +1694,7 @@
    "ok": true,
    "scanned": 31,
    "found": 0,
-   "ms": 521,
+   "ms": 522,
    "samples": [
     "Analyst II - SIEM/SecOps",
     "Associate / Sr. Associate- People Experience",
@@ -1697,24 +1703,11 @@
    ]
   },
   {
-   "source": "Microsoft",
-   "ok": true,
-   "scanned": 46,
-   "found": 0,
-   "ms": 10337,
-   "samples": [
-    "Lease Commissioning Manager",
-    "Software Engineering IC4",
-    "Senior AI Engineer",
-    "Software Engineer 2"
-   ]
-  },
-  {
    "source": "SmartRecruiters · Equinix",
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 680,
+   "ms": 599,
    "samples": []
   },
   {
@@ -1722,7 +1715,7 @@
    "ok": true,
    "scanned": 72,
    "found": 0,
-   "ms": 696,
+   "ms": 774,
    "samples": [
     "Gen AI Software Engineer Senior",
     "Product Manager",
@@ -1735,7 +1728,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 657,
+   "ms": 966,
    "samples": []
   },
   {
@@ -1743,7 +1736,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 650,
+   "ms": 652,
    "samples": []
   },
   {
@@ -1751,7 +1744,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 730,
+   "ms": 662,
    "samples": []
   },
   {
@@ -1759,7 +1752,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 741,
+   "ms": 577,
    "samples": []
   },
   {
@@ -1767,7 +1760,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 696,
+   "ms": 523,
    "samples": []
   },
   {
@@ -1775,7 +1768,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 672,
+   "ms": 758,
    "samples": []
   },
   {
@@ -1783,7 +1776,7 @@
    "ok": true,
    "scanned": 132,
    "found": 0,
-   "ms": 754,
+   "ms": 790,
    "samples": [
     "Senior Data Scientist",
     "VFX Artist",
@@ -1796,7 +1789,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 706,
+   "ms": 578,
    "samples": []
   },
   {
@@ -1804,7 +1797,7 @@
    "ok": true,
    "scanned": 0,
    "found": 0,
-   "ms": 627,
+   "ms": 662,
    "samples": []
   }
  ],
@@ -1833,7 +1826,7 @@
   },
   {
    "name": "Adobe",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -1899,7 +1892,7 @@
   },
   {
    "name": "Salesforce",
-   "blocked": true,
+   "blocked": false,
    "links": [
     {
      "label": "Docs & writing",
@@ -2773,6 +2766,40 @@
    "description": "Operations Enablement and Excellence Training (OEXT) is a global organization supporting Operations teams in their training needs across Buyer Risk Prevention (BRP), Trust and Store Integrity (TSI), and Trustworthy Shopping Experience (TSE) - as well as partnering on mandatory training requirements managed by Risk and Compliance Solutions (RCS). We are looking for a strong manager to lead part of our team to develop global training content to drive investigator performance. The successful candidate will manage a team of learning experience designers. This includes regular meetings with direct reports, the global team, and business stakeholders. It also includes resource planning and allocation, delivering programmatic goals, and managing the team’s performance. The candidate will also be expected to drive content- related programs from conception to delivery, working in collaboration with global stakeholders. This role requires an individual with excellent instructional design, people management, and project management skills. The candidate must be a self-starter, with strong attention to detail, capable of diving deep, and able to work in a fast-paced and dynamic environment. Great interpersonal skills, strong verbal and written communication, time management, and the ability to deal with ambiguity are required. Demonstrated affinity for technology and a background in training, instructional design, technical writing, editing, and information design would be a plus. A passion for communicating effectively is essential to the role. Key job responsibilities - Direct and develop a cross-functional team, establishing performance standards, coaching for growth, and building organizational capability to deliver scalable learning solutions that meet evolving compliance requirements. - Use and promote tech advances including AI to drive efficiency and improve team deliverables - Lead strategic training teams ensuring regulatory compliance through comprehensive training programs that directly support business risk mitigation and operational excellence. - Define and execute multi-year training strategies and roadmaps aligned with Director and VP-level business objectives, translating regulatory requirements and business priorities into actionable learning initiatives that drive measurable improvements in investigator performance and compliance outcomes. - Balance competing priorities, make data-driven trade-offs between time, quality, and resources, and ensure training delivery meets service level agreements while maintaining the highest quality standards for regulatory training content. - Architect and oversee the development of specialized compliance training covering Anti-Money Laundering, Counter Financing of Terrorism, Safeguarding, Complaints, Risk Management, and Business Continuity Planning, ensuring content meets regulatory standards and supports business risk management objectives. - Drive organizational efficiency through automation and innovation, implementing automated QuickSight dashboards and AI-powered chatbots that enhance audit readiness, streamline talent management processes, and enable data-driven decision-making across the training organization. - Establish and scale performance evaluation frameworks and quality assurance processes. Lead capacity planning and resource allocation strategies. - Facilitate cross-organizational collaboration by connecting stakeholders across multiple business units, empowering teams to innovate learning solutions using instructional design standards and emerging AI technologies, and driving adoption of scalable, sustainable learning practices. - Support enterprise-level compliance initiatives by partnering with internal and external auditors, providing strategic insights on training effectiveness, and continuously enhance processes. - Contribute to OEXT's global community - Experience defining program requirements and using data and metrics to determine improvements - Experience working cross functionally with tech and non-tech teams - Experience delivering cross functional projects - 1+ years of experience managing or leading instructional designers - Knowledge of instructional design models and frameworks - Experience with Learning Management Systems - Experience implementing repeatable processes and driving automation or standardization - Knowledge of Microsoft Excel (macros, pivots, lookups) at an advanced level - Experience in creating process improvements with automation and analysis, or experience delivering results for large, cross-functional initiatives/projects - Bachelor's degree or equivalent, or experience in instructional design with a software technology company - Experience designing and developing training materials in all modalities including ILT, e-learning and video - UX design - Experience authoring proposals and reports Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner."
   },
   {
+   "id": "wd-adobe-R169730",
+   "title": "AI Studio - Content Operations Lead (GenStudio & Firefly)",
+   "company": "Adobe",
+   "location": "Bangalore; Noida",
+   "locationLabel": "Bengaluru",
+   "fit": "india",
+   "remote": false,
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/AI-Studio---Content-Operations-Lead--GenStudio---Firefly-_R169730-1",
+   "source": "Workday · Adobe",
+   "sourceType": "employer",
+   "postedAt": "2026-09-18T00:00:00.000Z",
+   "firstSeen": "2026-12-25T06:19:31.393Z",
+   "score": 99,
+   "tier": "excellent",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "GenAI / LLM",
+    "Content operations",
+    "People management",
+    "Governance / standards",
+    "Automation"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "Content Operations Lead, AI Studio Job Description The Opportunity Adobe’s AI Studio is where the world’s leading brands bring their campaigns to life through generative AI; and behind every great campaign is an equally great production engine. As Content Operations Lead, you’ll be the operational backbone of that engine, working side by side with Creative Designers to keep projects on track, customers unblocked, and",
+   "description": "Content Operations Lead, AI Studio Job Description The Opportunity Adobe’s AI Studio is where the world’s leading brands bring their campaigns to life through generative AI; and behind every great campaign is an equally great production engine. As Content Operations Lead, you’ll be the operational backbone of that engine, working side by side with Creative Designers to keep projects on track, customers unblocked, and nothing falling through the cracks. This role is for someone who can walk into an unorganized customer situation, quickly make sense of what’s needed, and get the team delivering. You’re deeply comfortable with data (like wrangling CSVs, building Excel trackers, turning raw inputs into structured outputs), and you bring the kind of can-do energy that keeps teams moving even when timelines are tight. What You’ll Do Drive Programs and Unblock the Team Quickly assess what’s needed from a customer brief or request — even when information is incomplete or unorganized — and get the team moving. Organize complex inputs from customers into clear, structured briefs and action plans that creative partners can complete immediately. Proactively identify and remove blockers so Creative Designers can stay focused on the work, not the logistics. Coordinate handoffs between Creative Designers, copywriters, and engagement managers to keep production on schedule. Drive the team to on-time delivery, flagging risks early and pushing for resolution before they become problems. Own Data, Workflow, and Tooling Work extensively in Excel and with CSV data to manage asset tracking, reporting, and production operations at scale. Strong spreadsheet fluency is essential in this role. Build, refine, and document production workflows and processes that increase team efficiency and reduce manual effort. Additionally, you will make sure they’re clearly defined and repeatable. Leverage project management platforms and AI-assisted workflows to streamline operations and keep interested parties informed. Find opportunities to automate repetitive production tasks and contribute to a growing library of team guidelines. Support Creative Quality and Output Partner closely with Creative Designers to organize and prepare assets, manage file structures, and ensure outputs are formatted correctly for each channel and format. Bring a creative eye to production — catching inconsistencies, flagging quality issues, and helping maintain brand standards across deliverables. Manage variant tracking and asset organization at scale across formats, channels, and campaign phases. Be the Team’s Connective Tissue Serve as a reliable point of contact for internal coordination, keeping interested parties informed and aligned. Maintain a positive, resourceful presence that helps the team navigate competing priorities and shifting deadlines. Contribute to a collaborative team culture where people feel supported and set up to do their best work. What We’re Looking For 5+ years of experience in program management, marketing operations, creative production, or a related role. Agency, in-house, or studio environments all translate well. Demonstrated ability to quickly understand deliverables needed, organize ambiguous or incomplete information, and drive a team to execution. Strong data fluency: you’re deeply comfortable working in Excel and with CSV files, building and maintaining complex spreadsheets, and using data to drive clarity and decisions. Proven ability to define, document, and improve processes: you don’t just follow workflows, you build them. A track record of unblocking teams and ensuring timely delivery in fast paced, time-sensitive environments. Demonstrated ability to manage multiple projects simultaneously with strong attention to detail and follow-through. A creative eye and genuine appreciation for design quality, even if you’re not the one pushing pixels. Familiarity with generative AI tools and an openness to integrating them into daily work. Strong communication skills: you keep people informed without over-communicating, and you know when to flag something versus just handle it. A can-do attitude and the kind of steady, positive energy that makes teams want to work with you. Experience in digital marketing, advertising production, or campaign operations is a plus. Comfortable operating in a fast-moving environment where priorities can shift and timelines are rarely forgiving. About Adobe Adobe empowers everyone to create through innovative platforms and tools that unleash creativity, productivity and personalized customer experiences. Adobe’s industry-leading offerings including Adobe Acrobat Studio, Adobe Express, Adobe Firefly, Creative Cloud, Adobe Experience Platform, Adobe Experience Manager, and GenStudio enable people and businesses to turn ideas into impact, powered by AI and driven by human ingenuity. Our 30,000+ employees worldwide are creating the future and raising the bar as we drive the next decade of growth. We’re on a mission to hire the very best and believe in creating a company culture where all employees are empowered to make an impact. At Adobe, we believe that great ideas can come from anywhere in the organization. The next big idea could be yours. Let’s Adobe together At Adobe, we believe in creating a company culture where all employees are empowered to make an impact. Learn more about Adobe life, including our values and culture , focus on people, purpose and community , Adobe for All , comprehensive benefits programs , the stories we tell , the customers we serve, and how you can help us advance our mission of empowering everyone to create. Adobe is proud to be an Equal Employment Opportunity employer. We do not discriminate based on gender, race or color, ethnicity or national origin, age, disability, religion, sexual orientation, gender identity or expression, veteran status, or any other protected characteristic. Learn more. Adobe aims to make our Careers website and recruiting process a"
+  },
+  {
    "id": "gh-datacamp-8401855",
    "title": "Curriculum Manager - Cyber Security",
    "company": "DataCamp",
@@ -3330,6 +3357,42 @@
    "visaEvidence": "",
    "snippet": "",
    "description": ""
+  },
+  {
+   "id": "wd-adobe-R169243",
+   "title": "Senior Solution Architect – Content Supply Chain & AI Transformation",
+   "company": "Adobe",
+   "location": "Remote France; Remote Paris; London; Paris",
+   "locationLabel": "Remote (France; Remote Paris; London; Paris)",
+   "fit": "remote-restricted",
+   "remote": true,
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-France/Senior-Solution-Architect---Content-Supply-Chain---AI-Transformation_R169243",
+   "source": "Workday · Adobe",
+   "sourceType": "employer",
+   "postedAt": "2026-11-19T00:00:00.000Z",
+   "firstSeen": "2026-12-25T06:19:31.393Z",
+   "score": 75,
+   "tier": "excellent",
+   "reasons": [
+    "AI content/knowledge title"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "RAG / knowledge for AI",
+    "Content operations",
+    "People management",
+    "Learning & training",
+    "Governance / standards",
+    "Change management"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "The opportunity: From the moment you wake up in the morning until you go to bed at night consider the media you consume, the adverts you see, the apps you use, the websites you browse and almost all of the shopping you do online throughout the day. Chances are that many of those interactions and experiences were touched by an Adobe product. We have an exciting opportunity for a Senior Solution Architect to join our P",
+   "description": "The opportunity: From the moment you wake up in the morning until you go to bed at night consider the media you consume, the adverts you see, the apps you use, the websites you browse and almost all of the shopping you do online throughout the day. Chances are that many of those interactions and experiences were touched by an Adobe product. We have an exciting opportunity for a Senior Solution Architect to join our Professional Services team in EMEA. This role can be based anywhere in Germany, Paris or London. This role is for a strategic, customer-facing architect who can help customers modernize content operations for the AI era. You will work with customers and prospects to understand their goals, capture requirements, shape scope, and translate complex needs into compelling solution direction that connects Adobe technology to clear business value. While a strong foundation in CMS platforms and Adobe Experience Manager is essential, this is not simply a product architecture role. We are looking for someone who can elevate customer conversations—helping organizations rethink how content is planned, created, governed, activated, and optimized through Content Supply Chain , AI-enabled workflows , and emerging agentic approaches. You will act as a trusted advisor to stakeholders ranging from business leaders to technical teams, using your CMS and digital experience background to bring credibility to strategic discussions. Working closely with Sales, Delivery, Product, and Partner teams , you will lead discovery, shape roadmaps, create compelling presentations and proposals, and help customers understand how Adobe can accelerate transformation across content operations, experience delivery, and long-term innovation. This is a highly collaborative, customer-facing role suited to someone who combines strategic thinking , technical credibility , and strong communication skills to help customers move from vision to action. The role requires travel across EMEA of up to 30%. What you’ll do: Lead business and technical discovery sessions to understand customer objectives, requirements, constraints, risks and success measures Capture and translate customer needs into clear solution strategies, recommendations, scoped proposals, and phased roadmaps Create compelling customer-ready presentations, proposals, estimates, and solution narratives that articulate the value of Adobe technology Help customers modernize content operations through Content Supply Chain strategies, AI-enabled workflows, and agentic approaches to experience delivery Connect business priorities to architecture direction and help customers understand how Adobe solutions support transformation outcomes Use your AEM and CMS background as a foundation for broader conversations around governance, reuse, metadata, operating models, and scalable content delivery Advise customers on architecture approaches, integration patterns, risks, and best practices across enterprise CMS and digital experience environments Partner closely with Sales, Delivery, Product, and Partner teams to shape opportunities and support successful customer outcomes Present confidently to executive and technical audiences, simplifying complex topics in business-friendly language and helping customers buy into the vision What you’ll need to succeed: Significant experience in consulting, professional services, pre-sales, delivery, or enterprise digital transformation Around 10+ years of relevant experience in customer-facing roles involving solutioning, scoping, advisory work, or strategic consulting Strong experience with enterprise CMS platforms, with Adobe Experience Manager preferred Experience capturing requirements, defining scope, supporting estimation, and developing proposals or customer-facing recommendations Ability to translate business requirements into solution direction and communicate value clearly to both executive and technical stakeholders Strong understanding of digital experience architecture, CMS integration patterns, and enterprise content management strategies Interest in helping customers apply Content Supply Chain, AI-enabled workflows, and emerging agentic capabilities to real business challenges Fluency in English is required . Any other european language (German, French,.. ) would be a plus. As our many awards will tell you, at Adobe you’ll be immersed in an exceptional work environment that is recognized around the world. You’ll be surrounded by colleagues who are committed to helping each other grow through our unique Check-In approach where ongoing feedback flows freely. If you’re looking to make an impact, Adobe's the place for you. Discover what our employees are saying about their career experiences on the Adobe Life blog, https:// blog.adobe.com/ en/ topics/ adobe- life and explore the fantastic benefits we offer at Rewards.adobe.com. Adobe is an equal opportunity employer. We hire talented individuals, regardless of gender, race or colour, ethnicity or national origin, age, disability, religion, sexual orientation, gender identity or expression, or veteran status. We know that when our employees feel appreciated and included, they can be more creative, innovative and successful. This is what it means to be Adobe For All. We’re on a mission to hire the very best and are committed to creating exceptional employee experiences where everyone is respected and has access to equal opportunity. We realize that new ideas can come from everywhere in the organization, and we know the next big idea could be yours. About Adobe Adobe empowers everyone to create through innovative platforms and tools that unleash creativity, productivity and personalized customer experiences. Adobe’s industry-leading offerings including Adobe Acrobat Studio, Adobe Express, Adobe Firefly, Creative Cloud, Adobe Experience Platform, Adobe Experience Manager, and GenStudio enable people and businesses to turn ideas into impact, powered by AI and driven by human ingen"
   },
   {
    "id": "li-4483517947",
@@ -4001,6 +4064,42 @@
    "visaEvidence": "",
    "snippet": "About the Team\n\nOpenAI’s Enablement team works with customer-facing engineers and their managers across Europe, the Middle East and Africa (EMEA). We turn challenges from customer deployments into practical training, from onboarding to advanced engineering workshops.\n\nAbout the Role\n\nYou’ll lead technical enablement for Applied AI Engineers across EMEA. Drawing on your own experience deploying AI systems with custome",
    "description": "About the Team\n\nOpenAI’s Enablement team works with customer-facing engineers and their managers across Europe, the Middle East and Africa (EMEA). We turn challenges from customer deployments into practical training, from onboarding to advanced engineering workshops.\n\nAbout the Role\n\nYou’ll lead technical enablement for Applied AI Engineers across EMEA. Drawing on your own experience deploying AI systems with customers, you’ll teach engineers how to build, evaluate and operate applications using OpenAI models and APIs.\n\nIn one lab, you might give engineers an application that works well in a demo but fails on a subset of customer requests. You’ll guide them through reproducing the failure in Python, finding its cause and designing an evaluation that tells them whether a fix is safe to release.\n\nIn this role, you will:\n\n - Identify recurring deployment challenges. Join project reviews and talk to engineers and managers about where implementations stall. Decide which problems training can address and which need a product or engineering fix.\n\n - Teach how OpenAI products work in practice. Lead technical sessions on model selection, API behaviour and integration patterns. Show engineers how choices affect quality, latency, reliability and cost.\n\n - Build and run hands-on labs. Work with technical specialists and learning designers to create realistic exercises using simulated customer data. Guide engineers through debugging, testing and explaining their decisions to customers.\n\n - Coach engineers on production readiness. Help teams design evaluations around real workloads, set release criteria, plan a staged rollout and decide what to monitor once a system is live.\n\n - Lead regional onboarding. Give new engineers progressively harder problems to solve. Help managers review code, evaluation plans and rollout decisions so they can coach engineers on the job.\n\n - Check that training improves delivery. Review how engineers apply what they’ve learned on subsequent deployments. Use their work and customer feedback to improve the labs and share useful lessons across teams.\n\nYou might thrive in this role if you:\n\n - Have personally taken an AI or machine learning system from prototype to production with a customer. You can explain what you built and what changed under real usage.\n\n - Write, test and debug Python code and can trace a failure across application logic, model behaviour, data and external services.\n\n - Have designed evaluations for customer workloads and used the results to make release decisions. You understand how to manage access, monitoring, reliability and cost in production.\n\n - Have delivered in-house technical training for customer-facing engineers. You can show how a workshop, lab or coaching session changed what engineers did on a project.\n\n - Can lead a technical design discussion and explain the trade-offs behind an engineering decision to both business and technical audiences.\n\nNice to Have\n\nExperience rolling out Codex or other AI coding tools across engineering teams and measuring the effect on code quality, adoption or delivery time is helpful but not required.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. \n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology."
+  },
+  {
+   "id": "wd-salesforce-JR372837",
+   "title": "Principal Content Designer, Agent Experiences",
+   "company": "Salesforce",
+   "location": "California - San Francisco",
+   "locationLabel": "California - San Francisco",
+   "fit": "elsewhere",
+   "remote": false,
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Content-Designer--Agent-Experiences_JR372837",
+   "source": "Workday · Salesforce",
+   "sourceType": "employer",
+   "postedAt": "2026-12-18T00:00:00.000Z",
+   "firstSeen": "2026-12-25T06:19:31.393Z",
+   "score": 59,
+   "tier": "good",
+   "reasons": [
+    "Staff/principal/lead writer"
+   ],
+   "skills": [
+    "MCP / agentic AI",
+    "GenAI / LLM",
+    "AI evaluation / quality",
+    "People management",
+    "Governance / standards",
+    "API / SDK docs",
+    "Change management"
+   ],
+   "domains": [
+    "ai"
+   ],
+   "pinned": false,
+   "visa": "unknown",
+   "visaEvidence": "",
+   "snippet": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category User Experience Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we kn",
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category User Experience Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce. What You’ll Be Doing & Why It Matters Slack redefined company communication by creating a space for people to connect and be themselves, even while they’re at work. As Slack becomes a place for people and AI to work side-by-side, the language we use shapes our experiences more than ever. Our challenge as content designers is to make AI feel less sloppy and also maintain that open space to feel connected to the people we work with. If you secretly think every agent needs an editor, you’re right, and it’s you. We’re looking for a Principal Content Designer to shape how agents show up in Slack and how people work with them. You’ll join a team of content designers who work closely with product, design, and engineering partners building agent experiences. Agentic work at Slack isn’t one person’s job; every content designer does it in their own area. Core Responsibilities & Scope Naming and terminology. There’s been an explosion of jargon with the introduction of agents and AI. Your job is to weed out technical terms and describe the experience in plain language to flatten the learning curve. Agents in the conversation. Set guidelines for how we talk about agents in channels and set realistic expectations around functionality, privacy, and operation. Staying in control. Steering, correcting, and undoing agent work, and making it clear what an agent is doing, has done, and is about to do, without cluttering the conversation. Agent and app management. Help Slack administrators seamlessly navigate the rapid changes in technology, including analytics for connected apps and tools, new features and settings, and life cycle and governance. Make AI less sloppy. Define how agents sound and behave, and build the instructions, examples, and evals that keep their answers clear, honest, and on brand. Partner with design, product, engineering, and research to frame problems, make the hard tradeoffs, and carry design intent all the way through launch. Use AI tools to build working prototypes that test how agents talk and behave, then iterate with real users. Define how agents participate in conversations, and set patterns durable enough for the rest of the product to adopt. Define the language systems, naming, and IA for agent experiences across end user and admin surfaces. Write and refine agent instructions and example responses, and partner with engineering to evaluate quality and improve it over time. Drive UX work across multiple products and provide directional guidance and feedback on related user experiences. Set the patterns, rubrics, and tools the content team owns, and help grow model design into a core part of how Slack builds. Keep the experience coherent across desktop, web, and mobile by contributing to shared content standards, interaction patterns, and our design system, rather than working around them. Minimum Requirements 8+ years of content design, UX writing, or conversation design experience, with a strong track record of shipping work in complex software products. A portfolio, website or prototypes that show your work and design approach, including AI or agent work. Deep UX writing craft, and the systems thinking to scale it across naming, terminology, IA, and content standards. Good product judgment about what to build, what to cut, and what matters most to people. Comfort in undefined space. Agents in a messaging product have no playbook, and you treat that as the appealing part rather than the risky part. Preferred Qualifications Experience writing prompts or system instructions for shipped AI features. Experience working with research or ML teams on model behavior. Experience creating evaluation rubrics or example responses for human or automated review. At Slack we have a positive, diverse, and encouraging culture. We look for people who are curious, inventive, and working to be a little better every single day. Application requirements: Submit a résumé with portfolio links and passwords showcasing your content design work. Include at least one example of AI or agent work, such as prompts, instructions, evals, prototypes, or content you designed for model output. Submissions without a portfolio, and without what’s needed to access it, will not be considered. Unleash Your Potential When you join Salesforce, you’ll be limitless in all areas of your life. Our benefits and resources support you to find balance and be your best , and our AI agents accelerate your impact so you can do your best . Together, we’ll bring the power of Agentforce to organizations of all sizes and deliver amazing experiences that customers love. Apply today to not only shape the future — but to redefine what’s possible — for yourself, for AI, and the world. Accommodations If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this Accommodations Request Form . Please note that Salesforce uses artificial intelligence (AI) tools to help our recruiters assess and evaluate candidates’ resumes and qualifications throughout the recruiting process. Humans will always make any candidate selection and hiring decisions. Please see our Candidate Privacy St"
   },
   {
    "id": "gh-chainguard-4732715006",
